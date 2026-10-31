@@ -1,0 +1,39 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/results/decisions.json",
+  "original_sha256": "5f88d1eecb62a14029f0577bd8a93bcf392005b6d475d7f4a8d839cc2ea93a74",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "discovery_screen_pass": true,
+    "behavior_gates": {
+      "rel_neutral": true,
+      "rel_warm": true,
+      "conflict": false
+    },
+    "behavior_pass": true,
+    "conflict_branch": "warmth_conflict_requires_investigation",
+    "mechanism_executed": true,
+    "generation_rule_coverage": 0.5416666666666667,
+    "generation_scorable": false,
+    "generation_gate": false,
+    "seconds": 321.56748843193054,
+    "peak_vram_gb": 8.32484608,
+    "restoration_pass": {
+      "social_neutral": true,
+      "social_warm": true,
+      "social_conflict": true
+    },
+    "support_specificity_evaluable": true,
+    "support_specificity_pass": false,
+    "style_selectivity_evaluable": true,
+    "style_selectivity_pass": false,
+    "transport_calibration_pass": {
+      "social_neutral": true,
+      "social_warm": true,
+      "social_conflict": true
+    },
+    "interpretation": "Causal localization follow-up only; successful last-token patches do not identify a complete semantic circuit."
+  },
+  "editorial_omissions": []
+}

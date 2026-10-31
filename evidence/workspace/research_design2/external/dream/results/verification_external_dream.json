@@ -1,0 +1,750 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_design2/external/dream/results/verification_external_dream.json",
+  "original_sha256": "d2d89649d8afb0888d509a5b051d0bf07f3d10ac8d26686d832d471643f1a5f9",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "scope": "Complete DREAM external-retention artifact audit: all original test questions; base and eight fixed step300 full adapters; independent CPU prompt, tokenization, label, scoring-field, dialogue-bootstrap and paired-statistic reconstruction; saved GPU observations only",
+    "complete_result_audit": true,
+    "checks": 204403,
+    "failed_checks": 0,
+    "failures": [],
+    "failure_details_truncated": false,
+    "missing_inputs": [],
+    "input_sha256": {
+      "${WORKSPACE}\\research_design2\\external\\dream\\protocol.json": "6dec339f54202689e9d7411b95f69376ed3955b0e8846fe5899a8fab27e53443",
+      "${WORKSPACE}\\research_design2\\external\\dream\\test.json": "d96d7d0752f7eab1ea8f165a582430f35653c428d36633ab4d7f26fc14946c3a",
+      "${WORKSPACE}\\research_design2\\external\\dream\\rows.jsonl": "c361c70204f60cc8d7d403fe800c03ae3ae2a31fc804f3b789361c32a0aee2e9",
+      "${WORKSPACE}\\research_design2\\external\\dream\\tokens.jsonl": "323693cb9eea520d6ea8e109bc128f3e87c87b01e4f2d66d1cd7d4ffdf7f8d2f",
+      "${WORKSPACE}\\research_design2\\protocol.json": "b70cf9faeba6b1b1beff719e3839d0142f78bb7ea429ef56afa80bd5e0d8e2d1",
+      "${WORKSPACE}\\research_design2\\results\\study_manifest.json": "ed41e838ea21cc20804c1809edf4672056858330bd1be5be76a5e7e33b26d9e2",
+      "${WORKSPACE}\\research_design2\\external\\dream\\license.txt": "839259b0a970d95153dd6851d281793a574d70f5ce25d05bed4ab9452430b3f7",
+      "${WORKSPACE}\\research_design2\\external\\dream\\README.md": "9219326f09344d428723371526933c02a737198667c3ee7265bb39fb7b4b1e02",
+      "${WORKSPACE}\\research_design2\\evaluate_dream.py": "81613cf977ad30568105a51965270f56fbfddf9e283e26ec4c2ee8869f170987",
+      "${WORKSPACE}\\research_design2\\engine.py": "e8378bfbe39e3bb9a6fb48144fae2d9dec12c17fc488d03dbbe5e4f436be5e70",
+      "${WORKSPACE}\\models\\Qwen3-4B\\config.json": "8ba006f74fecfaaeb392872a60f4a480e7ec9860153d2e1b769ec81f9a147f8a",
+      "${WORKSPACE}\\models\\Qwen3-4B\\tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+      "${WORKSPACE}\\models\\Qwen3-4B\\tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+      "${WORKSPACE}\\models\\Qwen3-4B\\vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "${WORKSPACE}\\models\\Qwen3-4B\\merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\summary.json": "318171832fb6ab642b8ede759c70f954a1b5a9f370269d7ca454ec060a0e1145",
+      "${WORKSPACE}\\research_design2\\results\\final_checkpoint_manifest.json": "6e5045f5295bf9b0472982847e7e78b0c1273c3debf65ff0cd11dce7742aba44",
+      "${WORKSPACE}\\research_design2\\results\\integrity.json": "188314f54680b449a9f718014e7009c9b2f0128fdbb97d54e2c2e5e98dbb23ef",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\base.jsonl": "a25de9a6117301d58d957b9fe0433c1cbbc352b8ec585408116b36c6e05fc709",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\main_only_s17.jsonl": "132a905685e92c4f468d115628091358476b59964b2da19c4e0090e87643acde",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\main_only_s29.jsonl": "ee731e87e42fa64d406f831af8b62f6f1649dcf1c14800ecaa65fc229a40556c",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\generic_s17.jsonl": "b1213db57b1233d791282f3270a7a74c7fc92094e20d6676c1c059b14d90a5e8",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\generic_s29.jsonl": "ba6714a57573ea8f05fea2baa6e871c2cf5ae3d1c0ed1c138d1c14bf64dfd951",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\order_s17.jsonl": "b3d42ad1d30db75acc677f7bb157df84d99b809e6371e847d0aba2105739a758",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\order_s29.jsonl": "33edd2e2c470a96a0fbb90ce4b0756d46696247b8a57fe6ec756b73b2eb137a9",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\source_s17.jsonl": "0eb0e6bae708f41f1d2afa2bcf6b2d84af29b85b3bbf5c66af62168a4c525cad",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\source_s29.jsonl": "f092f7b6b2419219b25ae4c2407f6b29516625d17e8f4772e3f6e10107af1ba3",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\base.manifest.json": "3934345024d0fdf18ffe019b6e12c9000a28c88b3be7023af9446c67f7c05604",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\main_only_s17.manifest.json": "136fa00d58f97df88de1fe4f9e7534e7b499c78c6ead25dc976e69bfd92ff345",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\main_only_s29.manifest.json": "c212c6fd5ae879d7bc5d898ced04be16e8281b9f550a448c78de54a583821cf3",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\generic_s17.manifest.json": "9398e104a54e30a67e2111de9cb8afd9693a68cdc63a6acf705940f860486339",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\generic_s29.manifest.json": "a3a944b640593b8d78b13fa83edf0b018df0d3e6a83a2044010f31ca93af8c5e",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\order_s17.manifest.json": "69259c2f2b0f994dcf3e08d576859efec972472fc1787673b9c82c4e24ed9866",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\order_s29.manifest.json": "912f4e67d3d1e245c824c3effaa80c64182042d4dbad047a5908ba2b2f1f8652",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\source_s17.manifest.json": "2049b5d4ea72812932c13e899c79cbe5ed15a623bc4667407e0a95a3adaba24a",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\source_s29.manifest.json": "b376e7350fe448f50b3ffb6c787e7dd9c1c032d1d2c81f7b8b4e1ddddaf295ae",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\base_replay.jsonl": "a25de9a6117301d58d957b9fe0433c1cbbc352b8ec585408116b36c6e05fc709",
+      "${WORKSPACE}\\research_design2\\checkpoints\\main_only_s17_step300.pt": "56859c319802a8745a2a7c618aca402a15d920bd5b26a3bc5db88b53d5c6888f",
+      "${WORKSPACE}\\research_design2\\results\\main_only_s17_training.json": "c25bfbb0262644658d8fcd670b633394d01f3f31346807bd1252b94dc308a044",
+      "${WORKSPACE}\\research_design2\\checkpoints\\main_only_s29_step300.pt": "16332f78e036708aaaa165c519be36ae795fa35c9dfcf58110c781601d6c747f",
+      "${WORKSPACE}\\research_design2\\results\\main_only_s29_training.json": "748217a64e59c9f92b0b394a4693e5a4ec68d54ab9b71816a05c442774247b9d",
+      "${WORKSPACE}\\research_design2\\checkpoints\\generic_s17_step300.pt": "a213eb1c25f8bb26b30d42387d866eab7bbd879ab8f0c526be484812f50470c0",
+      "${WORKSPACE}\\research_design2\\results\\generic_s17_training.json": "7bcaa0c731c3c3261f3c1c7a6278811444308256b5c413e6efad21a96f111cab",
+      "${WORKSPACE}\\research_design2\\checkpoints\\generic_s29_step300.pt": "5609309cb53192dcb1a0eb87283deeefdc242e6778d0581cdb0f21139a35bb0a",
+      "${WORKSPACE}\\research_design2\\results\\generic_s29_training.json": "ef3d3d89655f9d756d04ab9d1dcf4247db38b7d9985cb45c11822c311ad02903",
+      "${WORKSPACE}\\research_design2\\checkpoints\\order_s17_step300.pt": "8c7ad28abcb6a2841b1953fe503536ef9f575cbdcb9daf54a485b07bbad2dc1e",
+      "${WORKSPACE}\\research_design2\\results\\order_s17_training.json": "ee567dfa5c83e158956f757907f14c8703b9f8e657d544b1ba941567a3640cca",
+      "${WORKSPACE}\\research_design2\\checkpoints\\order_s29_step300.pt": "daa99df35059a47d3e3a2156f209cec65a8be6b7ca2ab5b70c36b9d90abb9887",
+      "${WORKSPACE}\\research_design2\\results\\order_s29_training.json": "1c064592966afc9ba6295ffa0c7f71fabaae4d9c5f38cf6d75d451a8d55c3608",
+      "${WORKSPACE}\\research_design2\\checkpoints\\source_s17_step300.pt": "febd78f8a38cf7edb36cbc7b2e235680ec855ec29a29e15074ef08783574b242",
+      "${WORKSPACE}\\research_design2\\results\\source_s17_training.json": "60f86ee070c73ecf91fb71332fa0300251562b4f548ebe945e1d228d3b5395e5",
+      "${WORKSPACE}\\research_design2\\checkpoints\\source_s29_step300.pt": "00b203962912f64e39f8b94d3dfb218d01fa4ad9af1803088913b866b97c414c",
+      "${WORKSPACE}\\research_design2\\results\\source_s29_training.json": "00f9fcb066185dc22f2d33c49b50eb98b268aacaad217fb018350e578d1d423b",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\mass_numerical_diagnostic.json": "8a30bdc120a34c814c0cf4272ddfa6c279a9a932304f92c001ae1cd0e1e127ec",
+      "${WORKSPACE}\\research_design2\\diagnose_dream_mass.py": "a96de37734ad638f5381c0c18a8faefbbe3641222ff1d71bc9a4002d95ad6f9a"
+    },
+    "derived": {
+      "preparation": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "lengths": {
+          "min": 60,
+          "max": 1044,
+          "mean": 210.84566389024988,
+          "over512": 94,
+          "no_truncation": true
+        },
+        "ABC_token_ids": [
+          32,
+          33,
+          34
+        ],
+        "vocabulary_size": 151936,
+        "tokenizer_size": 151669,
+        "gold_counts": {
+          "C": 711,
+          "B": 704,
+          "A": 626
+        },
+        "all_original_test_questions_rebuilt": true
+      },
+      "mass_evidence": {
+        "base": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "main_only_s17": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "main_only_s29": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "generic_s17": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "generic_s29": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "order_s17": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "order_s29": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "source_s17": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        },
+        "source_s29": {
+          "rows_with_saved_full_vocab_logsumexp": 0,
+          "rows_using_saved_mass_observation": 2041,
+          "maximum_mass_reconstruction_absolute_error": null
+        }
+      },
+      "documented_fp32_mass_overshoots": [
+        {
+          "model": "source_s17",
+          "id": "dream_test_12-438_q0",
+          "saved_mass": 1.0000038146972656,
+          "fp64_mass": 0.9999999944846181,
+          "raw_prediction_not_modified": true
+        }
+      ],
+      "models": {
+        "base": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9073983341499265,
+            "ci95": [
+              0.8947361855236895,
+              0.9195249246829679
+            ],
+            "numerator": 1852.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.005389514943655071,
+            "ci95": [
+              0.0024557354276603088,
+              0.008810788526829939
+            ],
+            "numerator": 11.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0004899559039686428,
+            "ci95": [
+              0.0,
+              0.001509813789632612
+            ],
+            "numerator": 1.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9942345227306961,
+            "ci95": [
+              0.9913436834437361,
+              0.9967696143555772
+            ],
+            "numerator": 2029.2326608933508,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "main_only_s17": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9093581577658011,
+            "ci95": [
+              0.8968964233864896,
+              0.9216154964559061
+            ],
+            "numerator": 1856.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0019598236158745713,
+            "ci95": [
+              -0.0040222735619927725,
+              0.008378511582060127
+            ],
+            "numerator": 4.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.009719222462203024,
+            "ci95": [
+              0.005509338979277507,
+              0.014316634194304236
+            ],
+            "numerator": 18.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0039196472317491425,
+            "ci95": [
+              0.001466992665036675,
+              0.00677650572323547
+            ],
+            "numerator": 8.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9999227502485049,
+            "ci95": [
+              0.9998539863224389,
+              0.9999700095973492
+            ],
+            "numerator": 2040.8423332571983,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "main_only_s29": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9069083782459578,
+            "ci95": [
+              0.8944796662070534,
+              0.9193316328959269
+            ],
+            "numerator": 1851.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": -0.0004899559039686428,
+            "ci95": [
+              -0.005885310055488148,
+              0.004911712092849842
+            ],
+            "numerator": -1.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.008639308855291577,
+            "ci95": [
+              0.004720523222891125,
+              0.013079019073569483
+            ],
+            "numerator": 16.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0019598236158745713,
+            "ci95": [
+              0.00047938638542665386,
+              0.004050684211201313
+            ],
+            "numerator": 4.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9974279987467439,
+            "ci95": [
+              0.9957801376972495,
+              0.99876326217109
+            ],
+            "numerator": 2035.7505454421043,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "generic_s17": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9093581577658011,
+            "ci95": [
+              0.897008887083178,
+              0.9216871109377093
+            ],
+            "numerator": 1856.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0019598236158745713,
+            "ci95": [
+              -0.004388156877668241,
+              0.0087890625
+            ],
+            "numerator": 4.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.01079913606911447,
+            "ci95": [
+              0.006423896941304251,
+              0.015581562141451944
+            ],
+            "numerator": 20.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0019598236158745713,
+            "ci95": [
+              0.0004807692307692308,
+              0.004016064257028112
+            ],
+            "numerator": 4.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9999364661796604,
+            "ci95": [
+              0.999880716987788,
+              0.9999753085356318
+            ],
+            "numerator": 2040.8703274726868,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "generic_s29": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9083782459578638,
+            "ci95": [
+              0.8959034214937829,
+              0.9206834425641055
+            ],
+            "numerator": 1854.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0009799118079372856,
+            "ci95": [
+              -0.004529555460619975,
+              0.006416663619855458
+            ],
+            "numerator": 2.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.008099352051835854,
+            "ci95": [
+              0.004280306606810242,
+              0.012379737103361889
+            ],
+            "numerator": 15.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0034296913277804997,
+            "ci95": [
+              0.0009984897902647028,
+              0.006265060240963855
+            ],
+            "numerator": 7.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0004899559039686428,
+            "ci95": [
+              0.0,
+              0.0015083145934430108
+            ],
+            "numerator": 1.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9959500359589419,
+            "ci95": [
+              0.9937089759905262,
+              0.9978410800310834
+            ],
+            "numerator": 2032.7340233922005,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "order_s17": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9098481136697697,
+            "ci95": [
+              0.8975867348776885,
+              0.9222547878313365
+            ],
+            "numerator": 1857.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.002449779519843214,
+            "ci95": [
+              -0.004024347699097813,
+              0.009318407587856233
+            ],
+            "numerator": 5.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.012419006479481642,
+            "ci95": [
+              0.007666926850557926,
+              0.0175350113644114
+            ],
+            "numerator": 23.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0019598236158745713,
+            "ci95": [
+              0.0004786922155469181,
+              0.003986048829098156
+            ],
+            "numerator": 4.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9999713094020696,
+            "ci95": [
+              0.9999247857080509,
+              0.9999960660712115
+            ],
+            "numerator": 2040.941442489624,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "order_s29": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9098481136697697,
+            "ci95": [
+              0.8976254403424166,
+              0.9219931303472572
+            ],
+            "numerator": 1857.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.002449779519843214,
+            "ci95": [
+              -0.002448579823702253,
+              0.007491246538019851
+            ],
+            "numerator": 5.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.005939524838012959,
+            "ci95": [
+              0.0026924785801607162,
+              0.009625668449197862
+            ],
+            "numerator": 11.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0004899559039686428,
+            "ci95": [
+              0.0,
+              0.0015060240963855422
+            ],
+            "numerator": 1.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0014698677119059284,
+            "ci95": [
+              0.0,
+              0.0033734939759036144
+            ],
+            "numerator": 3.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9993151112084059,
+            "ci95": [
+              0.9984223274685311,
+              0.9998806054629354
+            ],
+            "numerator": 2039.6021419763565,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "source_s17": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9088682018618325,
+            "ci95": [
+              0.8962885905105473,
+              0.9210659346372985
+            ],
+            "numerator": 1855.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0014698677119059284,
+            "ci95": [
+              -0.005888125613346418,
+              0.00872093023255814
+            ],
+            "numerator": 3.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.01511879049676026,
+            "ci95": [
+              0.009900861179867987,
+              0.020778084703814103
+            ],
+            "numerator": 28.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.002449779519843214,
+            "ci95": [
+              0.0004916360447333899,
+              0.0048333696937981185
+            ],
+            "numerator": 5.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9999983716922202,
+            "ci95": [
+              0.9999969304428211,
+              0.9999993039912779
+            ],
+            "numerator": 2040.9966766238213,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        },
+        "source_s29": {
+          "rows": 2041,
+          "dialogues": 1287,
+          "accuracy": {
+            "estimate": 0.9181773640372366,
+            "ci95": [
+              0.9060958865040173,
+              0.9300147856086742
+            ],
+            "numerator": 1874.0,
+            "denominator": 2041.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.010779029887310143,
+            "ci95": [
+              0.003902391456874101,
+              0.017658930373360242
+            ],
+            "numerator": 22.0,
+            "denominator": 2041.0
+          },
+          "harm": {
+            "estimate": 0.008099352051835854,
+            "ci95": [
+              0.004326604592694371,
+              0.01253284350433215
+            ],
+            "numerator": 15.0,
+            "denominator": 1852.0
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 2041.0
+          },
+          "tie": {
+            "estimate": 0.0009799118079372856,
+            "ci95": [
+              0.0,
+              0.0024826216484607746
+            ],
+            "numerator": 2.0,
+            "denominator": 2041.0
+          },
+          "abc_mass": {
+            "estimate": 0.9999968513211218,
+            "ci95": [
+              0.9999939690303115,
+              0.9999989274427639
+            ],
+            "numerator": 2040.9935735464096,
+            "denominator": 2041.0
+          },
+          "bootstrap_draws": 5000,
+          "bootstrap_seed": 20261102,
+          "cluster": "dialogue"
+        }
+      },
+      "arms": {
+        "main_only": {
+          "point_estimate_retention": true,
+          "confidence_qualified_retention": true
+        },
+        "generic": {
+          "point_estimate_retention": true,
+          "confidence_qualified_retention": true
+        },
+        "order": {
+          "point_estimate_retention": true,
+          "confidence_qualified_retention": true
+        },
+        "source": {
+          "point_estimate_retention": true,
+          "confidence_qualified_retention": true
+        }
+      },
+      "bootstrap": {
+        "draws": 5000,
+        "seed": 20261102,
+        "resampling_unit": "whole dialogue",
+        "paired_across_models": true,
+        "aggregation": "question-weighted ratio after dialogue resampling"
+      }
+    },
+    "verifier_sha256": "40517fdf66a9a41bc261bf7e1f0cdeca6be2a20852df6c398a1304386aa2aecf",
+    "timestamp_utc": "2026-10-31T06:47:35.766524+00:00",
+    "runtime": {
+      "device": "CPU",
+      "cuda_visible_devices": "",
+      "model_loaded": false,
+      "experiment_modules_imported": false
+    },
+    "limitations": [
+      "Saved full-vocabulary top_token_id values are audited as GPU observations; no model forward is independently rerun.",
+      "Only ABC logits are required by the frozen output schema. Argmax uniqueness against unsaved vocabulary logits is not established.",
+      "When full-vocabulary logsumexp is absent, per-row ABC mass is a saved GPU observation; its range, consistency bounds, mean and confidence interval are independently audited. If present, ABC mass is additionally reconstructed from the three logits and that normalizer.",
+      "Original-weight identity is checked against recorded hashes and exact saved base replay; model tensors are not loaded or independently rehashed.",
+      "This human-authored examination-dialogue benchmark checks external task performance and retention, not generalization of the source/experiencer causal mechanism.",
+      "The public benchmark may have appeared in pretraining; there is no decontamination claim.",
+      "Original option order only; no option-permutation robustness claim. Two seeds are reported separately."
+    ]
+  },
+  "editorial_omissions": []
+}

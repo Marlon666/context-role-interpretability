@@ -1,0 +1,43 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_design2/results/analysis_preregistration.json",
+  "original_sha256": "81cd66bd984bb01a147e456db0a9951d6b64dce4ca2717ca8b1515f23963a471",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "frozen_at_utc": "2026-10-31T05:16:09.287384+00:00",
+    "test_predictions_existed": false,
+    "frozen": {
+      "protocol_version": 2,
+      "sources": {
+        "protocol.json": "b70cf9faeba6b1b1beff719e3839d0142f78bb7ea429ef56afa80bd5e0d8e2d1",
+        "metrics.py": "9ef8e3d92193ea105ba280a99388ccb4721a0acb7edaeffba58f20f827311e71",
+        "analyze_study.py": "3749adb6e452275bf272c439f0a4261403ed2e9cd6cdc5a7185b7817a9e63ae1"
+      },
+      "thresholds": {
+        "main_practical_gain": 0.1,
+        "source_practical_drop": 0.1,
+        "answer_stage_source_drop": 0.1,
+        "context_rescue_fraction": 0.5,
+        "frontier_main_tolerance": 0.03,
+        "hybrid_main_gain": 0.05,
+        "prevention_main_tolerance": 0.03,
+        "generic_retention_tolerance": 0.03
+      },
+      "bootstrap_draws": 5000,
+      "statistics_seed": 20261101,
+      "interpretations": {
+        "main_mean": "Equal-weight cross-support/cross-factual; row counts are checked equal within every base before pooling.",
+        "small_statistical_tradeoff": "Three directional paired CIs: main gain positive, source accuracy change negative, and all-cross source owner-intrusion change positive. Component nonworsening is separately reported.",
+        "practical_tradeoff": "Small statistical tradeoff plus >=10pp main gain, >=10pp source drop and neither main component declining.",
+        "strongest_prevention_comparator": "Same seed and split; maximum cross-main mean among main_only, generic, order. All three pairwise gaps retained.",
+        "retention_tolerances": "Within3pp and generic no>3pp use point estimates; all paired CIs are also reported. Generic retention compares source-trained full model to base.",
+        "challenge_generic": "Not measured. Challenge prevention evaluates role metrics; overall transfer requires all three role-split decisions and primary generic retention.",
+        "both_seeds": "Every replicated gate is an AND over seeds17 and29; seeds are never pooled or selected.",
+        "selection": "No new selection. Every arm/spec/checkpoint/challenge mandated by protocol is retained.",
+        "selective_stage_claim": "Two separately reported tracks (context_only and answer_only), each requiring the bounded stage account and that same hybrid beating its predeclared eligible scale comparators. No whichever-hybrid-wins aggregate."
+      }
+    }
+  },
+  "editorial_omissions": []
+}

@@ -1,0 +1,182 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/cross_story_protocol_initial_before_native_result.json",
+  "original_sha256": "b95497c273761043cd2b274a3525e2b82cb224fd531c4c89445e5fc879d4e26d",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "rams-native-cross-story-paired-donor-dev-v1",
+    "status": "DESIGN_FIXED_BEFORE_CROSS_STORY_OUTPUTS_PENDING_INDEPENDENT_DATA_AND_CODE_AUDIT",
+    "stage": "DEV_FIRST_NO_TEST_NEURAL_OUTPUTS_IN_THIS_PROTOCOL",
+    "question_zh": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "narrow_claim": "Test whether an internal query-state difference induced by changing the requested role in one real story can selectively change which human-labelled role filler is extracted from another real story. The recipient story, output candidates and gold target remain the recipient's. This is controlled transfer of query-dependent information, not proof of a unique abstract role variable, humanlike understanding or a new extraction algorithm.",
+    "design_information_boundary": "The author consulted ordinary task DEV scores, existing protocols, primary literature and annotation-only TRAIN/DEV coverage. No new native-patching result or cross-story neural output was read to choose these rules. The selected layer value is supplied later by the already fixed native-screen selection algorithm, not optimized on this experiment.",
+    "dependencies": {
+      "training_protocol": "research_rams_roles/protocol.json",
+      "training_protocol_sha256": "5ca5cc9a145af0143acaff578a06ff9f692e9728d702bf7f19c1f81506a91a8d",
+      "native_screen_protocol": "research_rams_roles/causal_protocol.json",
+      "native_screen_protocol_sha256": "95b17d638826237e77687afdb01458f48b83a338f494e89a2c9013dd7fe7d7f3",
+      "annotation_coverage": "research_rams_roles/cross_story_coverage.json",
+      "annotation_coverage_sha256": "36e02a0d1364384d3de386dc82de86411f6990db5ff7eec63eb4ed9342009f96",
+      "annotation_code": "research_rams_roles/cross_story_coverage.py",
+      "annotation_code_sha256": "4fad20725e059e3c70411f2d3ebe069a6a642b0b8d41ab194554ac3be5a70dd9",
+      "train_bank": "research_rams_roles/cross_story_annotation_bank_train.jsonl",
+      "train_bank_sha256": "623a63d4925ced17dd9130c1d4f8269fc5be9ad59a424ab66a2a14018406ede4",
+      "selected_annotation_pairs": "research_rams_roles/cross_story_annotation_pairs_train_donors_cross_story_answer_surfaces_disjoint.jsonl",
+      "selected_annotation_pairs_sha256": "8971c2c55c832a26977e356e4c1295f3d5d7a8d72cc52dc97d1a4b7533c4126b",
+      "audit_boundary": "Coverage artifacts are CPU feasibility results, not neural evidence. Independently verify their alignment, canonical source URLs, hashes and exact pair selection before freezing the executable manifest. A discovered schema defect must be repaired before outputs; do not silently change a rule after seeing effects."
+    },
+    "entry_conditions": {
+      "ability": "The original full-task TRAIN/DEV pilot must pass both its predeclared accuracy/roleblind gates and independent audit.",
+      "native_screen": "The native same-story causal DEV screen must pass its own predeclared gate and audit. Read only its algorithmically selected internal layer1..5 to set L. If no layer qualifies, this exact cross-story protocol does not automatically choose a substitute layer; preserve the failure and define any new experiment separately.",
+      "checkpoint": "Use the identical seed17 full-arm checkpoint and DEV-selected threshold used by the native screen. Snapshot their hashes and the inherited layer in the cross-story execution manifest before the first cross-story forward pass.",
+      "no_search": "There is one inherited layer, one full replacement strength and one deterministically selected donor per stratum. No cross-story layer sweep, interpolation search, donor cherry-picking, new training or threshold fitting is permitted in this screen."
+    },
+    "data_and_pair_construction": {
+      "recipient_pool": "All eligible official DEV event-role pairs constructed from the existing preparation, before reading any recipient model answer. TEST inputs, labels and neural outputs are not consumed here.",
+      "donor_pool": "A fixed bank of all eligible official TRAIN event-role pairs, built only from annotations and prepared inputs. Do not select TRAIN donors by accuracy, confidence or intervention outcome. TRAIN donors were seen during model training; report this limitation explicitly.",
+      "event_pair_eligibility": "Within each story, use two different canonical roles of one event/trigger. Each role has exactly one original gold link entry, and the two gold spans are distinct and nonoverlapping. Require equal role-subtoken counts, identical active role-prefix positions, identical within-story attention masks, equal role capacity and identical input IDs outside active role positions. Complete task training/evaluation still preserves all omitted multivalue/null examples.",
+      "same_schema_across_stories": "Recipient R and donor D must have the same event type and the exact same canonical role pair, capacity and active role positions. Their passage lengths, trigger strings and other context may differ. Within each story, roleA and roleB questions share the identical passage/window and all non-role fields.",
+      "window": "For each event-role pair choose its first existing prepared window, in ascending window_index, that completely contains both gold spans. R and D choose their windows separately by this same annotation-only rule. Never choose a later window because its model output is better.",
+      "different_story": "Require different canonical source URLs and different normalized complete event-window text digests; exact URL comparison is additionally preserved. Use the already audited canonical-URL mapping without changing its normalization. If canonicalization introduces newly identified same-source matches, reject them and recompute selection before any cross-story output.",
+      "different_answer_surface": "The sets of normalized complete gold answer strings from R and D must be disjoint. Normalize by joining the original RAMS words with one space, then Unicode casefold and strip; do not use an LLM or a name recognizer. This blocks literal shared gold answers, not aliases or all shared real-world referents.",
+      "canonical_unordered_id": "Order the two roles lexicographically. A pair ID contains split, doc_key, canonical role strings and selected window_index. Select a donor once for this unordered pair/stratum and reuse it for both directed role switches.",
+      "answer_order": "For the lexicographically first role P and second role Q, assign sign+1 if P's gold span starts before Q's and-1 otherwise. opposite_order means R and D have different signs; same_order means equal signs. The classification remains the same when evaluating the reverse query direction.",
+      "donor_choice": "For each eligible R unordered pair and each stratum separately, filter the fixed TRAIN bank by all preceding rules. Choose the candidate minimizing the unsigned little-endian integer from the first8 bytes of SHA256('|'.join([31337,R_pair_id,stratum,D_pair_id])); break any tie by donor pair ID. No prediction enters this selection.",
+      "missing_stratum": "If no opposite-order donor exists, retain the recipient in the coverage table but do not manufacture one. It may still enter the same-order diagnostic. Conversely, absence of a same-order donor does not exclude a valid opposite-order case. Do not restrict the primary population to recipients having both strata.",
+      "directions": "For each selected unordered pair, evaluate R_roleA with D_roleA/D_roleB and the reverse R_roleB with D_roleB/D_roleA. Keep both directions and all strata associated with the same recipient source together during uncertainty estimation.",
+      "primary_stratum": "opposite_order",
+      "secondary_stratum": "same_order, plus a paired comparison of order strata restricted to recipients for which both were available; report its coverage separately."
+    },
+    "annotation_only_feasibility": {
+      "train_bank_unordered_pairs": 6833,
+      "dev_base_unordered_pairs": 891,
+      "opposite_order": {
+        "unordered_recipients": 881,
+        "directed_recipients": 1762,
+        "recipient_source_urls": 240,
+        "selected_donor_source_urls": 559,
+        "event_types": 101,
+        "maximum_reuses_of_one_donor_pair": 4
+      },
+      "same_order": {
+        "unordered_recipients": 881,
+        "directed_recipients": 1762,
+        "recipient_source_urls": 242,
+        "selected_donor_source_urls": 586,
+        "event_types": 102,
+        "maximum_reuses_of_one_donor_pair": 3
+      },
+      "recipients_with_both_strata": 872,
+      "status": "CPU_FEASIBILITY_ONLY_PENDING_INDEPENDENT_CANONICAL_SOURCE_AND_ALIGNMENT_AUDIT",
+      "unexecuted_alternative": "DEV-donor coverage is saved separately as an alternative and will not be silently mixed into the TRAIN-bank experiment. An unseen-donor study is a proposed later phase."
+    },
+    "native_state_interventions": {
+      "precision_and_execution": "FP32 eval/no_grad with dropout disabled and TF32 disabled, same original attention implementation and unchanged model weights. L denotes the output of native transformer block L as in the prior screen. Hook only active role-prefix states and resume all remaining native computation with R's original attention mask.",
+      "natural_runs": "Cache natural R_A, R_B, D_A and D_B at L, along with their raw logits. Natural R_B supplies the correct answer reference in R. Donor answer correctness is recorded descriptively but never controls donor inclusion or the primary analysis.",
+      "same_role_reference": "C_A: start from R_A and replace its active role-prefix states at L with the states from D_A. All other R states and the output decoder remain unchanged.",
+      "cross_role_target": "C_B: start from the same R_A run and replace those same positions with D_B states. The gold target is R's existing roleB span, not D's roleB name, span index or answer order.",
+      "paired_role_delta": "delta=h_D_B[role_positions]-h_D_A[role_positions]. This difference uses the same donor story and differs in its requested role. Do not substitute h_D_B-h_R_A for the matched-random norm.",
+      "random_reference_control": "For four fixed replicate seeds[103,211,307,401], generate standard-normal FP32 tensors with the exact role-site shape, scaled to Frobenius norm||delta||. Replace R_A role states with h_D_A plus this random tensor, then continue native computation. Thus C_A is the common reference for both the true donor role difference and the random alternative. Zero delta uses an exact zero random increment.",
+      "random_seed_rule": "Use NumPy default_rng seeded by the first8 SHA256 digest bytes interpreted little-endian, from '|'.join([directed_recipient_pair_id,donor_pair_id,stratum,L,replicate_seed]). All seeds and generated norms are recorded. Do not normalize each role token separately.",
+      "self_replay_restore": "At the inherited layer, self-patching R_A with its own cached role states, one identity-hook replay per batch and an unmodified forward after hook cleanup must reproduce the natural R_A raw logits to max absolute difference<=1e-5 and its exact decoded Counter. Every hook uses try/finally cleanup. Save raw sanity outputs.",
+      "schema_invariants": "Do not copy donor context states, donor position IDs, donor attention masks, donor answer indices, event labels or decoder metadata. Role-token positions align across stories, while story content and candidate output spans remain entirely R's.",
+      "norm_diagnostics": "Record ||D_A-R_A||, ||D_B-R_A||, ||D_B-D_A|| and per-token norms at the patched sites, plus each random increment norm and final random-minus-recipient norm. Matching D_B-D_A does not imply that the complete donor-state replacement is on the recipient's natural activation distribution.",
+      "same_story_reference": "If compatible raw outputs from the prior native screen exist for the same checkpoint/layer/window, reuse the R_A<-R_B query-patch result as a descriptive reference. Its presence is not a new selection variable or an additional success gate. If unavailable, report missing rather than silently creating a different window."
+    },
+    "outcomes": {
+      "span_score": "For recipient span x, S(x)=max_k[start_k[x_start]+end_k[x_end]-start_k[CLS]-end_k[CLS]], k in{0,1}. Use mapped recipient subtoken endpoints and raw FP32 logits. These scores are not calibrated probabilities.",
+      "margin": "M=S(R_goldB)-S(R_goldA). Report natural recipient/donor-related runs and every intervention's raw margin. Do not divide by a natural margin gap.",
+      "primary_role_contrast": "On all opposite-order eligible directed cases, mean[M(C_B)-M(C_A)]. This is the causal effect of substituting the roleB rather than roleA state from the identical donor story at a fixed site/layer.",
+      "primary_specificity_contrast": "On the same cases, mean[M(C_B)-mean_r M(random_r)], with random_r constructed around D_A using the D_B-D_A norm. Report this separately from the C_B-C_A contrast rather than combining them into a single optimized score.",
+      "exact_B_success": "Use the unchanged local-window decoder, previously chosen threshold, same-sentence valid spans, two-slot multiplicity and recipient role capacity. Success means the complete predicted Counter is exactly{R_goldB:1}; inclusion with extra answers does not count. Report C_B-C_A and C_B-random paired success-rate differences.",
+      "same_role_retention": "On the subset where natural R_A and R_B each exactly match their own single gold Counter, measure the fraction for which C_A still exactly returns R_goldA. This directly detects whether a donor-story replacement destroys the previously correct recipient answer.",
+      "populations": "Report every outcome first on all annotation-eligible cases. Also report the predeclared recipient-both-correct subset, including independent source counts and its fraction. Do not require the donor's natural questions to be correct for primary analyses; a both-donor-correct subset is an explicitly labelled secondary diagnostic only.",
+      "additional": "Report natural accuracy for all four questions, exact R_goldA retention, exact B success versus unchanged R_A, null rate, extra-span rate, donor-question natural accuracy, query/role/event-type strata, donor reuse, and all intervention norms. Never present these local paired-window results as full RAMS F1.",
+      "order_comparison": "Report primary opposite-order and diagnostic same-order results separately. Among recipients supporting both, compute paired opposite-minus-same order contrasts. A positive same-order result cannot substitute for an opposite-order failure.",
+      "copy_opportunity": "Because output is extractive, a donor name absent from R cannot be produced. Count whether either donor gold surface is present anywhere in the recipient passage and report any corresponding copy diagnostic only on those opportunities. Surface disjointness of the four annotated gold answers does not imply absence from the rest of the passage; zero copying without opportunity is structurally uninformative."
+    },
+    "uncertainty": {
+      "bootstrap": "Use2000 recipient canonical-source-URL cluster bootstrap replicates with seed1729. Within a draw keep all events, role pairs, directions, strata and interventions of a sampled recipient source together.",
+      "estimand": "Intervals are conditional on this fixed TRAIN donor bank, deterministic donor assignment, selected checkpoint and inherited layer. They quantify recipient-source variability for this fixed transfer procedure; they do not marginalize over sampled donor stories or generalize to a new donor population.",
+      "donor_reuse": "Disclose the donor reuse histogram and maximum, selected donor source counts and the TRAIN-versus-DEV split. Do not count repeated donors as independent replications. A later donor-bank sensitivity or unseen-donor experiment is required for claims robust to donor sampling.",
+      "dev_status": "Report paired95percent percentile intervals for all primary contrasts. They remain developmental evidence because the model and inherited layer were selected using DEV. Passing the point-estimate planning gates is not a held-out significance claim; wide intervals or intervals spanning zero must appear in the conclusion."
+    },
+    "decision": {
+      "status": "PREDECLARED_PROJECT_PLANNING_GATE_NOT_CS230_OR_PUBLICATION_RUBRIC",
+      "population": "opposite_order recipient-both-correct subset for behavior/retention gates, with all-opposite-order eligible cases for raw margin gates",
+      "minimum_both_correct_directed_cases": 100,
+      "minimum_both_correct_recipient_source_urls": 50,
+      "minimum_same_role_A_retention": 0.75,
+      "minimum_exact_B_gain_cross_role_minus_same_role": 0.1,
+      "minimum_exact_B_gain_cross_role_minus_random": 0.05,
+      "margin_requirements": "Both all-eligible opposite-order mean margin contrasts C_B-C_A and C_B-random must be strictly positive. Report all-eligible exact-B rate differences as well; material degradation outside the both-correct subset prevents a broad success interpretation even if the numerical screen passes.",
+      "go": "All implementation checks, minimum support and the preceding retention/behavior/margin gates must pass. Then retain cross-story paired-donor transfer as a feasible mechanism question for a separately frozen multi-seed/TEST study. Do not retune L using these results or claim abstract role understanding.",
+      "insufficient_support": "If the annotation-eligible population exists but natural recipient-both-correct support is below the fixed minimum, label the screen inconclusive and improve extraction competence or prospectively revise the design; do not lower the minimum after seeing outcomes.",
+      "same_role_reference_fails": "If C_A retains less than75percent of otherwise correct R_A answers, donor-story replacement is too disruptive for the desired selective role interpretation. Analyze norms, context dependence and error types; a positive C_B-C_A alone is insufficient.",
+      "score_only_or_random_like": "If margins shift but exact goldB behavior does not meet the fixed gains, or matched random changes perform similarly, do not call the transfer useful or role-selective. Preserve the null result and explain which prediction failed.",
+      "only_same_order_works": "If only same-order donors pass, the design does not support transfer independent of answer order. Position-related or schema-related shortcuts are hypotheses for a new experiment, not proven explanations from this pattern alone.",
+      "negative_cross_story": "A positive same-story effect plus a failed cross-story transfer is a meaningful bounded finding: the tested state replacement does not transfer under these controls. It may reflect story-specific answer information, distributed/redundant computation, incompatible states or donor limitations; it does not prove the model has no role representation.",
+      "no_guarantee": "These practical thresholds decide whether to spend effort on confirmation. They are not statistical laws, CS230 grade boundaries or publication acceptance standards."
+    },
+    "artifacts": {
+      "before_outputs": [
+        "Frozen protocol and executable hashes",
+        "Fixed TRAIN donor bank and selected-pair hashes",
+        "Recipient and donor original word/subtoken spans, role sites and chosen windows",
+        "All pair exclusion reasons and sequential coverage",
+        "Canonical source audit and donor reuse table",
+        "Inherited checkpoint/layer/threshold and source selection-result hashes"
+      ],
+      "after_outputs": [
+        "Losslessly stored raw FP32 logits for all natural/intervened/sanity runs",
+        "Deterministic noise seeds and norm diagnostics",
+        "All local decoded Counters and raw margins",
+        "All-population and natural-correct subset coverage",
+        "Opposite/same-order summaries and paired subset comparison",
+        "Conditional bootstrap samples/intervals",
+        "Every planning-gate value including failures"
+      ],
+      "rerun_policy": "Retain implementation failures and superseded output manifests. Any code fix after outputs is documented and rerun on the same fixed pairs/settings; no silent donor, layer, stratum or threshold changes."
+    },
+    "novelty_and_limits": {
+      "existing_interchange_method": {
+        "source": "https://arxiv.org/abs/2106.02997",
+        "overlap": "Interchange interventions are an established method for checking causal abstractions. Swapping hidden states across examples is not itself a new method."
+      },
+      "existing_rams_analysis": {
+        "source": "https://aclanthology.org/2020.blackboxnlp-1.1/",
+        "overlap": "BERTering RAMS already studies event-role information in BERT attention heads, including lexical and cross-sentence analyses."
+      },
+      "existing_prompt_causal_debiasing": {
+        "source": "https://link.springer.com/chapter/10.1007/978-981-97-9434-8_8",
+        "preprint": "https://arxiv.org/abs/2210.01561",
+        "overlap": "Lin, Zhou and Chen study EAE prompt formulations and causal debiasing. Therefore do not claim the first causal role/prompt analysis in EAE. The current experiment concerns native hidden-state transfer under fixed trained weights, rather than a new prompt-distribution debiasing method."
+      },
+      "existing_latent_role_model": {
+        "source": "https://aclanthology.org/2023.findings-acl.817/",
+        "overlap": "SCPRG introduces latent role guidance and contextual modules with interpretability analyses; role representations and attention-based role analysis are not new here."
+      },
+      "bounded_increment": "The prospective incremental contribution is a paired same-donor control, two existing human-labelled role answers, recipient-story targets, opposite answer-order contrasts, explicit model-state interventions and preserved negative results in a trained native extractor. Whether it yields an informative reproducible result remains unknown. No first-ever claim follows from this limited literature search.",
+      "not_excluded": [
+        "Changing role words can convey lexical query identity rather than an abstract role variable",
+        "Opposite answer order does not eliminate named-entity type shortcuts, answer-type priors or event-schema cues",
+        "Different answer surfaces do not ensure different real-world entities or eliminate aliases",
+        "TRAIN donor states may benefit from memorized training stories",
+        "Whole query-state replacement mixes multiple features and may be off the natural activation distribution",
+        "Supplied gold trigger/type and local paired-window analysis limit the task scope"
+      ],
+      "next_month_strengthening": "If the screen is viable, independently confirm with additional training seeds and an untouched TEST protocol; then test a separately fixed unseen-donor bank, coarse-answer-type-matched role pairs and role paraphrases. These additions address different limitations and should not be portrayed as already completed. A learned low-rank/DAS approach is an optional new method with separately fitted TRAIN/DEV rules, not a rescue to declare this full-state swap successful.",
+      "cs230": {
+        "source": "https://cs230.stanford.edu/project/",
+        "assessment": "A real supervised deep-learning model, substantial training, mature-method baselines, explicit hypotheses and controlled component analysis form a plausible course project. Algorithm novelty is low, and empirical analysis novelty is modest and result-dependent. No grade or publication is guaranteed, and students must own and understand the final analysis."
+      }
+    }
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.question_zh",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

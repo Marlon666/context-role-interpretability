@@ -1,0 +1,55 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/mechanistic_v2/protocol.json",
+  "original_sha256": "cde971222082d1991ae37ecbbd70bee278a1cc3ef4baee1ff03fd04b4a9ecca2",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "version": "2.0-frozen-before-component-results",
+    "goal": "Automatic causal component screening in existing empathy classifiers; no new human annotation or empathy-understanding claim",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "models": "Existing response_context checkpoints; no new fine-tuning",
+    "discovery": "192 deterministic examples from existing validation split, including at most 96 automatically aligned rationale examples",
+    "confirmation": "All 452 existing natural test examples, new donor interventions; original aggregate test performance was already inspected in v1, not a pristine new benchmark",
+    "context_interventions": "Two independently sampled different-source, length-near context donors per original example; identical response tokens and positions; no transferred labels",
+    "response_control": "Mask deterministic 20% of response tokens, positions and context unchanged; a lexical perturbation control, not a semantic counterfactual",
+    "recovery": "delta=m(A)-m(B); e_forward=m(B patched from A)-m(B); e_reverse=m(A)-m(A patched from B). F=1-mean(0.5*((delta-e_forward)^2+(delta-e_reverse)^2))/mean(delta^2). No clipping, may be negative. Not an additive share of a causal circuit.",
+    "signal_gate": "RMS(delta_context)/SD(m_original)>=0.10; otherwise ratio-based judgment inconclusive",
+    "D1_heads": {
+      "hypothesis": "A small set of attention-head outputs at CLS selectively transmits context-induced score changes",
+      "discovery": "Exact bidirectional patches of all 72 heads at CLS; choose six by discovery F, no test selection",
+      "continue": "F_context>=0.50; F_context-minus-average-matched-random>=0.10 with 98.33% paired group-bootstrap CI lower>0; F_context-F_response>=0.10",
+      "scope": "Component localization, not complete edge-level circuit or a semantic label for each head"
+    },
+    "D2_native_units": {
+      "hypothesis": "Twenty native post-GELU MLP units at CLS can selectively mediate context-induced score changes",
+      "discovery": "Rank units per layer using gradient-times-donor-difference aligned with context delta; exact bidirectional confirmation of top-20 group at each of six layers; select layer on discovery only",
+      "continue": "F_context>=0.25; advantage over average matched-random>=0.10 with 98.33% paired group-bootstrap CI lower>0; F_context-F_response>=0.10",
+      "scope": "Sparse causal support does not establish monosemanticity, a human-readable function, or a universal empathy neuron"
+    },
+    "D3_rationale_positions": {
+      "hypothesis": "Existing annotation rationale positions carry more context-induced causal influence than position/count-matched non-rationale response positions",
+      "eligibility": "All nonempty pipe-separated rationale spans must match uniquely and exactly ignoring case, survive truncation, and have >=same-count non-rationale tokens available",
+      "discovery": "Exact post-block patches on rationale tokens at layers 1-5; pick largest F on discovery, independent of D1/D2",
+      "continue": "At least 50 distinct confirmation source groups; F_context>=0.15; advantage over average matched non-rationale masks>=0.10 with 98.33% paired group-bootstrap CI lower>0",
+      "scope": "Tests contextual influence at existing rationale locations; does not establish that all human rationales are faithful or that the words are semantic causes"
+    },
+    "negative_controls": {
+      "random_sets": 20,
+      "heads": "Same number per layer and nearest activation-RMS-times-output-weight-norm candidates; selected heads may occur in random sets; report distinct sets",
+      "units": "Same count, same layer, nearest activation-RMS-times-output-weight-norm candidates; chosen units may occur in random sets",
+      "rationale": "Same token count, non-rationale only, random nearest-position matching without replacement",
+      "sanity": "self patch=baseline, final CLS donor recovery=donor, final response patch=no change, all-head/all-unit preprojection patch equals complete branch patch; tolerance 1e-5"
+    },
+    "statistics": "Bootstrap original source groups, keeping both donor replicates and both patch directions together; 3000 draws; 98.33% intervals for primary random-control advantages (three-direction Bonferroni); also show 95% descriptive intervals. Replication across seeds is required; not independent datasets.",
+    "direction_decision": "Continue only if all numerical requirements hold in at least 2/3 seeds, the third seed has F_context>0, both donor replicates separately have F_context>0 in the passing seeds, and all implementation checks pass. Signal or coverage failures are inconclusive. Otherwise current operational hypothesis unsupported.",
+    "novelty": "Separate assessment from metric pass; compare closest primary literature, identify established method versus possible application finding, never claim first without a systematic review",
+    "runtime_limit_seconds": 28800,
+    "paid_services": false
+  },
+  "editorial_omissions": []
+}

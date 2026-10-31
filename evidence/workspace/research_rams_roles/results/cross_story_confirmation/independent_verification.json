@@ -1,0 +1,22 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/independent_verification.json",
+  "original_sha256": "f254a75d6dbdf8333876f0bf3ce4ce6f9da523b972c657de0f728fcb89eab34a",
+  "selected_fields_only": true,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": 2542,
+    "failed_checks": 0,
+    "failures": [],
+    "mode": "collection_of_individually_verified_seeds",
+    "authorship": "Independent author of cross-story verification, not the cross-story production runner/analysis; authored earlier base training runner.",
+    "limitations": [
+      "All-run norm checks use saved scalar/per-token records; entire TEST hidden-vector tensors were not independently replayed.",
+      "Source bootstrap is conditional on fixed TRAIN donors and trained checkpoints.",
+      "Passing the narrow intervention criteria does not identify a unique abstract role variable or eliminate role-word, answer-type and event-schema explanations."
+    ],
+    "timestamp_utc": "2026-10-31T09:35:07.298339+00:00"
+  },
+  "editorial_omissions": []
+}

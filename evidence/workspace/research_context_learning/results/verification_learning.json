@@ -1,0 +1,536 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_learning/results/verification_learning.json",
+  "original_sha256": "4ee3f7047792e3f37b7dbbfbd1bd18161b08d935e9bf121d17019536f53cb9e5",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "scope": "complete TRAIN/DEV diagnostics",
+    "checks": 525305,
+    "failed_checks": 0,
+    "failures": [],
+    "input_sha256": {
+      "${WORKSPACE}\\research_context_fusion\\verify_fusion.py": "08fe4c810288fa58b8d6a0b796092b8d405e310c86bd9f5d023583393169e004",
+      "${WORKSPACE}\\research_context_learning\\protocol.json": "3668fe7b3e01659e938223830e46c6e529b9ab681a9b8882c740d5d634871635",
+      "${WORKSPACE}\\research_context_learning\\data\\manifest.json": "af0dfb7b44e0ac7b1cfd479cad893e664a98d6ece504a09beb098a9798c27712",
+      "${WORKSPACE}\\research_context_learning\\diagnostic_runner.py": "e7695f773ea27fe5776eeed0c66aff7d4fd904d60c4feebe0df19361ecdadd48",
+      "${WORKSPACE}\\research_context_fusion\\engine.py": "82266aa6187deb566d14a35c6c6bf4672bfc90e1a3771e3082cf4a73ff9c0d9c",
+      "${WORKSPACE}\\research_context_training\\data\\natural_train.jsonl": "1cf15c153a708eef3ae740818d83f1d00b87a2d24166ccc7f8a18b7cb4c27361",
+      "${WORKSPACE}\\research_context_training\\data\\quartets_train.jsonl": "e176cae2e2baade2dab3cb83d66cad76342085225c801af3ba0756a3bfea748a",
+      "${WORKSPACE}\\research_context_training\\data\\natural_val.jsonl": "5c4663124b210142f9190cc67cb8edc1cd88c54c4cd02b5ee32663eb700a6b79",
+      "${WORKSPACE}\\research_context_training\\data\\quartets_val.jsonl": "f492cf8e2106f4a1e66c456235fd5a1eee2d8812a55e7b4cecd428657a905107",
+      "${WORKSPACE}\\research_context_fusion\\checkpoints\\context_CE_plus_correspondence_s17.safetensors": "2340df228749bd498c500936a57134724f425ec3c024a142d1b3db056ff28682",
+      "${WORKSPACE}\\research_context_fusion\\results\\training\\context_CE_plus_correspondence_s17.json": "002c79007e909efd2c26ba4bd404ae2d5e402bda14ef5cf9753f5fb0b7e0c47f",
+      "${WORKSPACE}\\research_context_fusion\\checkpoints\\context_CE_plus_correspondence_s29.safetensors": "27716b92041cc09a4adf85b493332882dde2b61657ada2ed36f3326e900158da",
+      "${WORKSPACE}\\research_context_fusion\\results\\training\\context_CE_plus_correspondence_s29.json": "75e305776750f60a36207b999da4de504b14b4a8dc3d3ecb7d32ab193d5d2ccc",
+      "${WORKSPACE}\\research_context_fusion\\checkpoints\\context_CE_plus_correspondence_s43.safetensors": "29d9e3f30122aabaab202cacf9b7deea6dd57b149e1ebdc4084a43b3d9d36bd3",
+      "${WORKSPACE}\\research_context_fusion\\results\\training\\context_CE_plus_correspondence_s43.json": "9da456788d181a60ba5631fd35cecae50d3e28b1b5fca0bb5e2c95a8cac1c38c",
+      "${EMPATHY_PILOT}\\models\\distilbert-base-uncased\\model.safetensors": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063",
+      "${WORKSPACE}\\research_context_learning\\data\\train_encoded.npz": "07778473e40cb7d2ccbc0588b834d68054ce0e9c8a6cfdc0e8e81bfaee9d021a",
+      "${WORKSPACE}\\research_context_learning\\data\\memorization_subset.json": "d93d070c7d97e498e6651787bd3fe3c70c6b4387df6ce45a7011e2470db88497",
+      "${WORKSPACE}\\research_context_learning\\data\\memorization_schedule.json": "334778fa5266d92fe46abd602e4ca07ab1bee221b40fb2a23fa9cfa94769f917",
+      "${WORKSPACE}\\research_context_learning\\data\\frozen_mlp_schedule.json": "f09b2b70be621ec070702d4379d1010f1134926b6157ba4c1b23160868578b73",
+      "${WORKSPACE}\\research_context_learning\\data\\val_encoded.npz": "ef6faed01190020806e02420d0d1b4e13194f48ef17328d9348618ab676680d4",
+      "${WORKSPACE}\\research_context_learning\\results\\integrity.json": "7f0d17ca083ed76c257767f10dcb617e43d90a44513f5be930f8599b8c28a18e",
+      "${WORKSPACE}\\research_context_learning\\results\\existing_summary.json": "88aae3b7606b7cbde21caebfa2b88ec437a44a324db84ce5bef5838333ace570",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_0000_train.jsonl": "7866b32d7fc98fe1ae72fa516643f05b7a7f1de25a9a16271e42bd061570b25e",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_0000_val.jsonl": "b536f807ee46b0a586a10f54702ef8d6822a9d4520c7c87bfb10f534d1e72ace",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_0400_train.jsonl": "8c95001ce5b186bd5c553ba3d67f282c1f20defa1761ac0ab1ecdf9f99262351",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_0400_val.jsonl": "8c9597b2aac3c08dc8a4b66d9ff68b78f5452cfd06b714b5f8f67ba0dc3f1904",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_1000_train.jsonl": "e3abdbcd60b68f8677599b592defb021468d06d617a9a8a2091a054f7800826b",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_1000_val.jsonl": "f6ecc812e088ba25f51bcce93dca4821f8671c18fbba26f429c79f88661a76a1",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_2000_train.jsonl": "653fb63e295be8a497a89d6cd1154b55f5ffd2106d745197ce0f52c38d374902",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp\\step_2000_val.jsonl": "39af14a95c186e2fa2c32ae91e9adeae44b26b8b9d02c9eb7214c851f69bbeab",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp_progress.json": "45a2ea6dbafe9cb2479838bf483da45564b62d63c3d0613fa347ee0bfd685f34",
+      "${WORKSPACE}\\research_context_learning\\results\\frozen_mlp_summary.json": "b16edb8bb996cb5606f9d597288e2ffddb6a529bfc74f25ef0eb1df5cb460fbd",
+      "${WORKSPACE}\\research_context_learning\\results\\memorization\\step_0000.jsonl": "4139a403269b85aa66ca0c0036d229eb9a87e3f2093ac20c26ec275d9bf09de6",
+      "${WORKSPACE}\\research_context_learning\\results\\memorization\\step_0100.jsonl": "1706b26c69199f51fcecdc6a84970453650166e884dce2bd7940683ca522b577",
+      "${WORKSPACE}\\research_context_learning\\results\\memorization\\step_0250.jsonl": "847d8a185c6674fa2aa02a3a07152404a24e60f2cdf032f434e905a68facc1b3",
+      "${WORKSPACE}\\research_context_learning\\results\\memorization\\step_0500.jsonl": "2adfda3ebdbabcb2dc58f0fedbd31bfd39950f4c7138133bdee89d5ec927f9fe",
+      "${WORKSPACE}\\research_context_learning\\results\\memorization\\step_1000.jsonl": "28bd6c50ecd4c4a242f9212468cf0f6d2053496d70737cd995c25d4bb0a2a860",
+      "${WORKSPACE}\\research_context_learning\\results\\memorization_progress.json": "2a52dcc62036711698c35af7f1330cd28568d6a6123d4cac01f2fcb9f7502fdf",
+      "${WORKSPACE}\\research_context_learning\\results\\memorization_summary.json": "2a7828e06aa29ededdecbc9399886b0ef91519808279e50c5770aa9cac483243",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s17_train_correspondence.jsonl": "133004a3fa38100a580cbfccc4a62d25b224cffabbaa0533dc6f66fb08cf0292",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s17_train_natural.jsonl": "0b9f5a5acb3e8513da66cd8db92df50b75d6f99c6b7d95b95eb5de6f931647ce",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s17_val_correspondence.jsonl": "6bc1a8b48a1a9470880486583df560edf6b427a18d332583eaac5846585d8e49",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s17_val_natural.jsonl": "7bd118362cb1503e70b2a2d070b793e1ca4353fb97c7828e9070a839f2f10c9c",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s29_train_correspondence.jsonl": "5d3d97db468cf1da793c98cf5f7a82ce26a5f4b2aed20055a74fb7238b993350",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s29_train_natural.jsonl": "f181ab0b0f4a297b5f24ee95efffaaf52dcd2b6327b60a61515a24581f9a6963",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s29_val_correspondence.jsonl": "a9fe83ba0d8995be6fd446ae6c1108a15a8dfd9e54eca14c09f604a597cb2517",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s29_val_natural.jsonl": "ac0c9cf69ec045b34d1d433ab557668e5fd8cc80c562a7000b3d3f0b09811a4b",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s43_train_correspondence.jsonl": "229a42667278bd49e191db5d5d454a1af9d2aab663015b09e03cdb283107441e",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s43_train_natural.jsonl": "715b097d741fcf1fa1ac748ede1e9fbef9608cafc2643a9df4d26c410ee5a712",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s43_val_correspondence.jsonl": "0856649ac0e8438db9a50548a9f9fdac50ed02ae8fe45664695752c5c1805c9b",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\existing_s43_val_natural.jsonl": "1ee028772f7b4c48223d50ae0e328f2ba545127905bc9499160c4a71c68b3c71",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\memorization_final_s17_val_correspondence.jsonl": "617627655730bf562e52ce85060ebf034f7526c09ca758b75e0c65edff6773a3",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\memorization_final_s17_val_natural.jsonl": "f561f98a6ce90e0a9ba8f9c2bc4b2d993e5407c14432e209c738774e9230b7e0",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\memorization_initial_s17_val_correspondence.jsonl": "6bc1a8b48a1a9470880486583df560edf6b427a18d332583eaac5846585d8e49",
+      "${WORKSPACE}\\research_context_learning\\results\\predictions\\memorization_initial_s17_val_natural.jsonl": "7bd118362cb1503e70b2a2d070b793e1ca4353fb97c7828e9070a839f2f10c9c",
+      "${WORKSPACE}\\research_context_learning\\results\\verification_preparation.json": "03ab947f9db612d39c674d34799e9b19d4128dec5d07bdac6228dfd24488a601",
+      "${WORKSPACE}\\research_context_learning\\features\\train.json": "4a1d804fdd2f170b8e1a3b0671e5e8b430d7eba5f2bedb70163611453226ee80",
+      "${WORKSPACE}\\research_context_learning\\features\\train.npz": "9f3aae5fbf07fb8508bb75585b03eb6250e1972e3d5b065df38298c7d6275128",
+      "${WORKSPACE}\\research_context_learning\\features\\train_pooling_fixture.npz": "08def9c58ee4814232f07b152b1cf481b3eeba92caa24d0343a6107265731b20",
+      "${WORKSPACE}\\research_context_learning\\features\\train_scaler.npz": "313b65a3d80cd16c15de9fc7464cd444de3d58e307ecdfe57ab3c4ee88d56edf",
+      "${WORKSPACE}\\research_context_learning\\features\\val.json": "dcf04369ddb4cdeb1f05f203c9c7b6eedb8ab8f84f54c39720eac2516d2b73eb",
+      "${WORKSPACE}\\research_context_learning\\features\\val.npz": "76da797fdb3ae0bc7bf808e82637282a73c9306aea994d8688821af2a3b8b6b8",
+      "${WORKSPACE}\\research_context_learning\\features\\val_pooling_fixture.npz": "6558f83767ff03139ef56fcf1df78831d5e52b3a6ce47f87aac1ec3f9df66114",
+      "${WORKSPACE}\\research_context_learning\\checkpoints\\frozen_mlp_s17_step0000.safetensors": "fc52ab3337bd5973c4cdffaba2ffeaf6728a70cb756561d455bd3c3f631b12a2",
+      "${WORKSPACE}\\research_context_learning\\checkpoints\\frozen_mlp_s17_step0400.safetensors": "45256ad67e6489ce279fab237f4c594ab4705ccd7b61cc574245e24d2ba0ee6d",
+      "${WORKSPACE}\\research_context_learning\\checkpoints\\frozen_mlp_s17_step1000.safetensors": "dac6c0384b00533a83c31ea0c90bf0f320742b48fde5040215d1d5567a2488fc",
+      "${WORKSPACE}\\research_context_learning\\checkpoints\\frozen_mlp_s17_step2000.safetensors": "f584ebc8bd00ce67654d5f0d04560e1a8020546c53c1232528aa451fa8942530",
+      "${WORKSPACE}\\research_context_learning\\checkpoints\\memorization_s17_step1000.safetensors": "d594ea7acf541bcb15f271954de8e71cdcc293438545db4dd7549251cacad46b",
+      "${WORKSPACE}\\research_context_learning\\verify_learning_training.py": "4287da3d6e85e9ab700196896360ae6ad3ffaadd95ed28c5c23e0685ab952082",
+      "${WORKSPACE}\\research_context_learning\\verify_learning.py": "fd3991d4df43fac57c1efd2748fe9e3ccbb204bc16ec2dea5af42e7257d3632a"
+    },
+    "derived": {
+      "prepared": {
+        "splits": [
+          "train",
+          "val"
+        ],
+        "memorization_quartets": 64,
+        "memorization_unique_groups": 127,
+        "overlap_groups": [
+          796
+        ],
+        "fixed_steps": {
+          "memorization": 1000,
+          "frozen_mlp": 2000
+        }
+      },
+      "training": {
+        "training_logs": {
+          "memorization": {
+            "steps": 1000,
+            "loss_min": 2.3841842278216063e-07,
+            "loss_max": 1.3780674934387207,
+            "mean_first100_loss": 0.6308006823062897,
+            "mean_last100_loss": 4.439374331354884e-05,
+            "gradient_norm_max": 30.87520980834961,
+            "optimizer_replayed": false,
+            "per_step_learning_rates_available": false
+          },
+          "frozen_mlp": {
+            "steps": 2000,
+            "loss_min": 0.0002113714872393757,
+            "loss_max": 0.7164280414581299,
+            "mean_first100_loss": 0.4924667325615883,
+            "mean_last100_loss": 0.01352413478132803,
+            "gradient_norm_max": 2.411029100418091,
+            "optimizer_replayed": false,
+            "per_step_learning_rates_available": false
+          }
+        },
+        "memorization": {
+          "state_hash": "806d8245ced8413bfee81c7f3f9491443a9cf9ee93cff26ac7fa3298364bd4c9",
+          "component_hashes": {
+            "response_encoder": "96fe75a8cee567b975c42c1058a163b5b5adee685f38a99caa81eabd9854b287",
+            "context_encoder": "eb1717d80c8e60cd6ca490d90884f8b352c81b252848874820cb69afcdf58424",
+            "cross": "b1e57ebf0f427754777a7fde1a68afe4bcd7e31100ce856c9220d47e6c6c4da3",
+            "pre_classifier": "8dcc9695be848422e58d2286ceb71911cfeea615c79a439b44d8896dbee2451e",
+            "classifier": "3715784aff06fcb86c0606870eb99057178524016f5ee607c820417170c71a31",
+            "membership": "df62cdaad815537750a5fe1b86428f8d63d2d107a8b1103afaef339bcda65659"
+          },
+          "changes": {
+            "changed_tensor_counts": {
+              "response_encoder": 100,
+              "cross": 4,
+              "pre_classifier": 2,
+              "membership": 2
+            },
+            "component_change_l2": {
+              "response_encoder": 2.378573107649489,
+              "cross": 17.94651245150424,
+              "pre_classifier": 9.38043703368422,
+              "membership": 0.4979933287684837
+            },
+            "frozen_components_bitwise": [
+              "context_encoder",
+              "classifier"
+            ]
+          }
+        },
+        "MLP_changes": {
+          "changed_tensor_counts": {
+            "hidden": 2,
+            "output": 2
+          },
+          "component_change_l2": {
+            "hidden": 31.85233473620118,
+            "output": 0.9431492211636934
+          },
+          "frozen_components_bitwise": []
+        },
+        "MLP_states": {
+          "0": {
+            "state_hash": "739b23c3a5d7380dc1ad85155d0b7af8104c960e77fc6451fdecc2b0f291d853",
+            "component_hashes": {}
+          },
+          "400": {
+            "state_hash": "aba9f0786975ede1234dd95174833e6546c604abefce67ee6fb17cbcb6a19f2a",
+            "component_hashes": {}
+          },
+          "1000": {
+            "state_hash": "67876a8884698d0b12850fc1963b580b42e2d76ce4c45d4b2c28c2a2ec710610",
+            "component_hashes": {}
+          },
+          "2000": {
+            "state_hash": "f4bbb6a98b59e53f8ff70fb45f89a4195f06e9606f1246c2e131f2f9eaf201a0",
+            "component_hashes": {}
+          }
+        },
+        "source_states": {
+          "17": {
+            "state_hash": "e41107d380910e0a384fb8e69b2976569c5c03d9ea3664e78919b3e0a456b5bc",
+            "component_hashes": {
+              "response_encoder": "72b2391856d58363865294c0805c495ad82ed114857be6449f20d5e94815ff16",
+              "context_encoder": "eb1717d80c8e60cd6ca490d90884f8b352c81b252848874820cb69afcdf58424",
+              "cross": "aee33d3bec596daedb27dc1e0bebf630bd43c0e26e6d680187da39b77f426d33",
+              "pre_classifier": "8402396cbeef8db602754c8994cf5afbc9ccce81db289ada02dd03e4c61a161a",
+              "classifier": "3715784aff06fcb86c0606870eb99057178524016f5ee607c820417170c71a31",
+              "membership": "ea0af51957db1d42002bf8157a2ac296904ff1dff8aa629f67f6783da285e1f4"
+            }
+          },
+          "29": {
+            "state_hash": "4b9391f294f1a6b3933e8d5c223a32e1d58d9c6f9d6cae4c0e0d8ea2fdbe1efb",
+            "component_hashes": {
+              "response_encoder": "6bd8bcb67077cb3ceb186414acadbce005096e91a48c9e0047d37f3941fca8ab",
+              "context_encoder": "eb1717d80c8e60cd6ca490d90884f8b352c81b252848874820cb69afcdf58424",
+              "cross": "5578dfbbc5c869cda964f015dbd0c25d4c63b4648d351d73ab48836e74833ed6",
+              "pre_classifier": "79080d10d7fbb79acfd9a88173e2ad74c016876529c10bf05eacf18c2721ba2f",
+              "classifier": "679a0eb2fcd407d77daef3edafa844314c938c731afa86761dd3edbd26869f0f",
+              "membership": "9c430dc831ed5bdf35dffd7b3b2b505ed15cc47dbf760cf6ba3141ab1d457836"
+            }
+          },
+          "43": {
+            "state_hash": "c8cd35a562ae571067517e2c97c4d66eaef8e5385126f7ecb8965913741228d8",
+            "component_hashes": {
+              "response_encoder": "d4466839efb4d8dc6fe74124e5325a0b60c2baf6a403fdcf3d482e6210dcc8f4",
+              "context_encoder": "eb1717d80c8e60cd6ca490d90884f8b352c81b252848874820cb69afcdf58424",
+              "cross": "675bd634f2a628041ea80abfa268dac804dfc53bc352142800d99fd51f6690e5",
+              "pre_classifier": "74a58c5d19abc853cbf5ae60b6fb61a0be60e59ae65798b8e2717a318dfa2611",
+              "classifier": "ed04694b5834f5dbe5646e7a6af98031f5918719bbb6566e5859a014e90c6cc0",
+              "membership": "56229ec5bad1534eb641155d3af59e2de47bfe18c1ede00edf79cffdbd3612b3"
+            }
+          }
+        },
+        "foundation_state": {
+          "state_hash": "eb1717d80c8e60cd6ca490d90884f8b352c81b252848874820cb69afcdf58424",
+          "component_hashes": {}
+        },
+        "no_TEST_or_old_aggregate_reads": true
+      },
+      "memorization_indicator": {
+        "per_policy": {
+          "random": true,
+          "hard": true
+        },
+        "both_policies": true,
+        "final_subset_metrics": {
+          "random": {
+            "n_quartets": 32,
+            "quartet_accuracy": 1.0,
+            "row_accuracy": 1.0,
+            "row_auc": 1.0,
+            "row_ce": 2.3228740798947242e-05,
+            "ties": 0,
+            "mean_interaction": 70.17979280650616
+          },
+          "hard": {
+            "n_quartets": 32,
+            "quartet_accuracy": 1.0,
+            "row_accuracy": 1.0,
+            "row_auc": 1.0,
+            "row_ce": 9.172367246318382e-06,
+            "ties": 0,
+            "mean_interaction": 66.59131924062967
+          }
+        },
+        "dev_initial": {
+          "val": {
+            "main": {
+              "n": 451,
+              "macro_f1": 0.848002369377834,
+              "accuracy": 0.8536585365853658,
+              "auc": 0.9180745341614907,
+              "ce": 0.41545948213163186
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.5837837837837838,
+                "row_accuracy": 0.5121621621621621,
+                "row_auc": 0.5457268078889701,
+                "row_ce": 0.6887459906464528,
+                "ties": 0,
+                "mean_interaction": 0.09595153514717429
+              },
+              "hard": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.572972972972973,
+                "row_accuracy": 0.5,
+                "row_auc": 0.5276406135865594,
+                "row_ce": 0.6936333071752319,
+                "ties": 0,
+                "mean_interaction": 0.05371873760344209
+              }
+            }
+          }
+        },
+        "dev_final": {
+          "val": {
+            "main": {
+              "n": 451,
+              "macro_f1": 0.67987987987988,
+              "accuracy": 0.6829268292682927,
+              "auc": 0.7772877846790889,
+              "ce": 1.2102370039724517
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.5621621621621622,
+                "row_accuracy": 0.522972972972973,
+                "row_auc": 0.5340248356464572,
+                "row_ce": 3.9137015150975802,
+                "ties": 0,
+                "mean_interaction": 2.1152023712550667
+              },
+              "hard": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.572972972972973,
+                "row_accuracy": 0.55,
+                "row_auc": 0.5525200876552228,
+                "row_ce": 3.6654940976363353,
+                "ties": 0,
+                "mean_interaction": 3.1471628645384633
+              }
+            }
+          }
+        }
+      },
+      "existing_fit": {
+        "17": {
+          "train": {
+            "main": {
+              "n": 2113,
+              "macro_f1": 0.9451123334221041,
+              "accuracy": 0.9455750118315192,
+              "auc": 0.9846657446329653,
+              "ce": 0.151376120084095
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 995,
+                "quartet_accuracy": 0.6090452261306533,
+                "row_accuracy": 0.5489949748743719,
+                "row_auc": 0.5757634908209389,
+                "row_ce": 0.6838373037003309,
+                "ties": 0,
+                "mean_interaction": 0.14322374735972915
+              },
+              "hard": {
+                "n_quartets": 995,
+                "quartet_accuracy": 0.6120603015075377,
+                "row_accuracy": 0.536180904522613,
+                "row_auc": 0.5658185399358602,
+                "row_ce": 0.6848613414481,
+                "ties": 0,
+                "mean_interaction": 0.13600346183991668
+              }
+            }
+          },
+          "val": {
+            "main": {
+              "n": 451,
+              "macro_f1": 0.848002369377834,
+              "accuracy": 0.8536585365853658,
+              "auc": 0.9180745341614907,
+              "ce": 0.41545948213163186
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.5837837837837838,
+                "row_accuracy": 0.5121621621621621,
+                "row_auc": 0.5457268078889701,
+                "row_ce": 0.6887459906464528,
+                "ties": 0,
+                "mean_interaction": 0.09595153514717429
+              },
+              "hard": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.572972972972973,
+                "row_accuracy": 0.5,
+                "row_auc": 0.5276406135865594,
+                "row_ce": 0.6936333071752319,
+                "ties": 0,
+                "mean_interaction": 0.05371873760344209
+              }
+            }
+          }
+        },
+        "29": {
+          "train": {
+            "main": {
+              "n": 2113,
+              "macro_f1": 0.944117776700313,
+              "accuracy": 0.9446284902981543,
+              "auc": 0.9860360899962974,
+              "ce": 0.14844336783485315
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 995,
+                "quartet_accuracy": 0.6582914572864321,
+                "row_accuracy": 0.5723618090452262,
+                "row_auc": 0.5969027297290472,
+                "row_ce": 0.6804799061724984,
+                "ties": 0,
+                "mean_interaction": 0.139152535268845
+              },
+              "hard": {
+                "n_quartets": 995,
+                "quartet_accuracy": 0.6492462311557788,
+                "row_accuracy": 0.5608040201005026,
+                "row_auc": 0.5795931920911088,
+                "row_ce": 0.6835816836768227,
+                "ties": 0,
+                "mean_interaction": 0.11250652365477747
+              }
+            }
+          },
+          "val": {
+            "main": {
+              "n": 451,
+              "macro_f1": 0.8615715162676488,
+              "accuracy": 0.8669623059866962,
+              "auc": 0.9183229813664596,
+              "ce": 0.3835521883348884
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.5459459459459459,
+                "row_accuracy": 0.4972972972972973,
+                "row_auc": 0.5170197224251278,
+                "row_ce": 0.6930115946549185,
+                "ties": 0,
+                "mean_interaction": 0.034612413600238194
+              },
+              "hard": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.5351351351351351,
+                "row_accuracy": 0.5013513513513513,
+                "row_auc": 0.5209934258582908,
+                "row_ce": 0.6925947675797536,
+                "ties": 0,
+                "mean_interaction": 0.03779932401470236
+              }
+            }
+          }
+        },
+        "43": {
+          "train": {
+            "main": {
+              "n": 2113,
+              "macro_f1": 0.9441075178724317,
+              "accuracy": 0.9446284902981543,
+              "auc": 0.9878674522103399,
+              "ce": 0.14151504005828716
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 995,
+                "quartet_accuracy": 0.6371859296482412,
+                "row_accuracy": 0.5537688442211055,
+                "row_auc": 0.5786683417085428,
+                "row_ce": 0.684189634878298,
+                "ties": 0,
+                "mean_interaction": 0.10441019382502126
+              },
+              "hard": {
+                "n_quartets": 995,
+                "quartet_accuracy": 0.6522613065326633,
+                "row_accuracy": 0.5537688442211055,
+                "row_auc": 0.5757354612257266,
+                "row_ce": 0.684926017768626,
+                "ties": 0,
+                "mean_interaction": 0.09918738676629371
+              }
+            }
+          },
+          "val": {
+            "main": {
+              "n": 451,
+              "macro_f1": 0.8433963805711018,
+              "accuracy": 0.8492239467849224,
+              "auc": 0.916583850931677,
+              "ce": 0.4183516878950136
+            },
+            "correspondence": {
+              "random": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.6486486486486487,
+                "row_accuracy": 0.5364864864864864,
+                "row_auc": 0.5491161431701972,
+                "row_ce": 0.6888366935771539,
+                "ties": 0,
+                "mean_interaction": 0.06546045510346901
+              },
+              "hard": {
+                "n_quartets": 185,
+                "quartet_accuracy": 0.6108108108108108,
+                "row_accuracy": 0.5216216216216216,
+                "row_auc": 0.5352154857560263,
+                "row_ce": 0.6912374922645741,
+                "ties": 0,
+                "mean_interaction": 0.04742608868817459
+              }
+            }
+          }
+        }
+      },
+      "frozen_feature_readout": {
+        "final_dev_metrics": {
+          "random": {
+            "n_quartets": 185,
+            "quartet_accuracy": 0.8648648648648649,
+            "row_accuracy": 0.6918918918918919,
+            "row_auc": 0.759890430971512,
+            "row_ce": 3.129655877617734,
+            "ties": 0,
+            "mean_interaction": 31.35997384369776
+          },
+          "hard": {
+            "n_quartets": 185,
+            "quartet_accuracy": 0.8216216216216217,
+            "row_accuracy": 0.6864864864864865,
+            "row_auc": 0.732081811541271,
+            "row_ce": 3.5025034161066397,
+            "ties": 0,
+            "mean_interaction": 26.91327599807567
+          }
+        },
+        "learning_indicator": {
+          "random": true,
+          "hard": true
+        },
+        "both_policies": true,
+        "downstream_numpy_logit_max_abs": 8.288067618877903e-06,
+        "pooling_fixture_rows_per_split": 8,
+        "pooling_scope": "Full per-row masks/scaler and identical-text invariance audited; hidden-state mean arithmetic independently reconstructed for fixed first8 rows per split, not a second transformer run"
+      }
+    },
+    "limitations": [
+      "Audit PASS checks recorded implementation/measurements; it is not a scientific success gate.",
+      "TRAIN memorization does not establish unseen-data correspondence or useful empathy context.",
+      "Foundation mean-feature readability concerns a different representation/readout from trained fusion CLS/A.",
+      "Training scalar losses cannot reconstruct unsaved forwards or replay optimization.",
+      "No TEST artifact is consumed by this audit; earlier project TEST exposure remains disclosed in the diagnostic protocol.",
+      "Fixed first8 hidden-state pooling fixtures validate arithmetic on those rows; no independent full transformer inference was performed."
+    ]
+  },
+  "editorial_omissions": []
+}

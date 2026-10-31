@@ -1,0 +1,98 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/lexical_control_dev/independent_verification.json",
+  "original_sha256": "3dfe8a51a63e8fc1d12a3ec3a98938c465a7a8669bcdf07c1840aa990155dd44",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "failures": [],
+    "audits": {
+      "independent_raw_verification.json": {
+        "path": "${WORKSPACE}\\research_rams_roles\\results\\lexical_control_dev\\independent_raw_verification.json",
+        "sha256": "76c67a0376bc6e0e969e94a71a2cf1bdc1496e23113193ceb65c27b0a5f4d37f",
+        "status": "PASS"
+      },
+      "independent_statistics_verification.json": {
+        "path": "${WORKSPACE}\\research_rams_roles\\results\\lexical_control_dev\\independent_statistics_verification.json",
+        "sha256": "15ae9c1d65443132a2668b6fc1dd4153c089912c41f7d154777485552a83a9ca",
+        "status": "PASS"
+      }
+    },
+    "scientific_decisions": {
+      "P": {
+        "retained_control_effect": false,
+        "gates": {
+          "support_directions": true,
+          "support_urls": true,
+          "A_retention": true,
+          "B_noninferiority": false,
+          "A_noninferiority": false,
+          "all_margin_specificity": true,
+          "both_B_specificity": true
+        }
+      },
+      "R": {
+        "retained_control_effect": false,
+        "gates": {
+          "support_directions": true,
+          "support_urls": true,
+          "A_retention": true,
+          "B_noninferiority": false,
+          "A_noninferiority": false,
+          "all_margin_specificity": true,
+          "both_B_specificity": true
+        }
+      }
+    },
+    "scientific_summary": {
+      "N": {
+        "all_cross_B": 0.41657207718501704,
+        "fixed_subset_cross_B": 0.965625,
+        "fixed_subset_same_A": 0.98125,
+        "B_difference_from_N_ci95": [
+          0.0,
+          0.0
+        ],
+        "A_difference_from_N_ci95": [
+          0.0,
+          0.0
+        ],
+        "wrong_nonempty_fidelity": 0.910394265232975
+      },
+      "P": {
+        "all_cross_B": 0.40238365493757094,
+        "fixed_subset_cross_B": 0.934375,
+        "fixed_subset_same_A": 0.95625,
+        "B_difference_from_N_ci95": [
+          -0.05291083099906629,
+          -0.010065436241610748
+        ],
+        "A_difference_from_N_ci95": [
+          -0.050681238873604144,
+          -0.0031635680379746888
+        ],
+        "wrong_nonempty_fidelity": 0.8064516129032258
+      },
+      "R": {
+        "all_cross_B": 0.3813847900113507,
+        "fixed_subset_cross_B": 0.865625,
+        "fixed_subset_same_A": 0.9375,
+        "B_difference_from_N_ci95": [
+          -0.13393003034547152,
+          -0.06493205868205869
+        ],
+        "A_difference_from_N_ci95": [
+          -0.07310119811724433,
+          -0.014861041247485017
+        ],
+        "wrong_nonempty_fidelity": 0.7060931899641577
+      }
+    },
+    "interpretation": "Both P and R fail the predeclared joint5pp noninferiority criterion. Their effects remain above random controls. P is close to the noninferiority boundary; R reduces conditional B success by10pp. Neither successful role switching nor failure of this masking control establishes abstract role understanding or necessity of donor facts.",
+    "model_forward": false,
+    "production_files_modified": false,
+    "timestamp_utc": "2026-10-31T09:52:24.468335+00:00"
+  },
+  "editorial_omissions": []
+}

@@ -1,0 +1,84 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/role_mechanism/site_protocol.json",
+  "original_sha256": "5266abda878f2dc43470fc451abc58ccdf5f21f5362c3f0bddfb62e47ebce0d5",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "title": "Exploratory DEV-only comparison of context-end and question-end intervention coverage",
+    "version": 1,
+    "model": "models/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "base_model_updated": false,
+    "dtype": "bfloat16",
+    "thinking": false,
+    "paid_services": false,
+    "evaluation": {
+      "batch": 16,
+      "max_tokens": 320
+    },
+    "data": {
+      "split": "dev",
+      "bases": 24,
+      "families": 2,
+      "contexts": 216,
+      "original_rows": 432,
+      "orders": [
+        0
+      ],
+      "paired_rows_per_role": 864,
+      "directed_question_pairs_per_role": 432
+    },
+    "rationale": "Posthoc explanatory follow-up to weak context-end full-vector effects in the completed main experiment. The fixed sites/layers are frozen before any outputs of this diagnostic. It is exploratory reuse of DEV; not a new heldout confirmation, not selection of a new test method, and not an intervention on learned parameters.",
+    "fixed_layers": {
+      "owner": [
+        9,
+        20
+      ],
+      "reporter": [
+        11,
+        22
+      ]
+    },
+    "layer_numbering": "One-based decoder block output. All four requested layers are reported, without choosing a winner.",
+    "sites": [
+      "context_end",
+      "question_end"
+    ],
+    "site_definition": {
+      "context_end": "Token containing the final period in End of account.; token may include the fixed separator but no question characters.",
+      "question_end": "Token containing the question's final question mark, after the role-specific question and before A/B/C options. Token may include the fixed separator but no option characters.",
+      "metadata_mapping": "Native user and chat text are unchanged. Engine localization fields alone are mapped: context_end becomes question-mark end, question_start becomes A-option start for question_end. These are point/boundary fields, not a claim that this site precedes the question.",
+      "cache_keys": "Original context ID | site | question role. Donor and recipient use the same question role. Both sites and all four layers are captured in one forward per original DEV row."
+    },
+    "methods": [
+      "full_vector",
+      "same_norm_random101"
+    ],
+    "full_vector": "Replace the recipient state with the cached donor state at the same site and layer. Donor changes only the targeted role within the same base context; other role remains fixed.",
+    "random_control": "One fixed isotropic rank-one unit direction sampled with torch CPU Generator seed101, shared across layers/sites. Project donor-minus-actual-recipient difference onto this direction and scale to the full donor-minus-recipient vector norm. Direction sign follows that projection. Implement with existing Engine random_rank_matched_101 and identity reference basis. This is a perturbation-size control, not evidence of a pure role representation.",
+    "metrics": [
+      "target answer agrees with donor",
+      "untouched answer agrees with original recipient",
+      "joint agreement",
+      "harm among originally correct untouched answers",
+      "invalid/tie rate",
+      "A/B/C candidate mass",
+      "intended and BF16 actual perturbation norm",
+      "cache discrepancy"
+    ],
+    "contrasts": "Within each fixed role/layer/method, question_end minus context_end for target/untouched/joint agreement and harm. Also full_vector minus same_norm_random101 at each site. Pair IDs are aligned before differences. Positive harm differences mean worse retention.",
+    "subgroups": [
+      "all",
+      "all four donor/recipient baseline answers correct",
+      "grammar family",
+      "recipient same-person/cross-person",
+      "matched donor/recipient prefix token length",
+      "six directed role transitions"
+    ],
+    "uncertainty": "Reuse main 5000 hierarchical paired bootstrap draws, seed20261031: sample families then bases within family. Only two fixed DEV grammar families: intervals describe this small exploratory dataset and cannot establish broad template generalization. Preserve by-family point estimates and matched-length sensitivity. No pass/fail gates or multiplicity-adjusted confirmatory claims.",
+    "integrity": "Freeze source/data hashes before GPU. Replay unchanged native prompts at both site metadata settings and after all interventions. Compare own cached vectors at all four layers and both sites on all 432 original DEV rows. Save logits/predictions and cache discrepancy; small effects comparable with BF16 cache noise are inconclusive. Hash model parameter bytes before/after. Never edit or overwrite main frozen source/results. Main process must have completed before this GPU job begins.",
+    "interpretation": "A large question-end full-vector effect with weak context-end effect supports site-dependent intervention coverage on these DEV prompts, not a unique natural role circuit. Weak effects at both sites do not establish absent information. Random effects of similar size, off-target harms, or numerical sensitivity weaken mechanistic specificity. No training, no probes fitted, no new test selection."
+  },
+  "editorial_omissions": []
+}

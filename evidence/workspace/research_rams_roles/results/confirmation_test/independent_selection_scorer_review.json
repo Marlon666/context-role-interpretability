@@ -1,0 +1,185 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/confirmation_test/independent_selection_scorer_review.json",
+  "original_sha256": "6b91e533cf03ef6136662355291b4dcada84b66d62d556f7c5d185688035dc00",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": 327,
+    "failed_checks": 0,
+    "failures": [],
+    "derived": {
+      "official_test_scores": {
+        "frozen_encoder_s17": {
+          "correct": 11,
+          "predicted": 113,
+          "gold": 2023,
+          "precision": 0.09734513274336283,
+          "recall": 0.005437469105289174,
+          "f1": 0.010299625468164793
+        },
+        "frozen_encoder_s29": {
+          "correct": 15,
+          "predicted": 167,
+          "gold": 2023,
+          "precision": 0.08982035928143713,
+          "recall": 0.007414730598121601,
+          "f1": 0.0136986301369863
+        },
+        "frozen_encoder_s43": {
+          "correct": 17,
+          "predicted": 159,
+          "gold": 2023,
+          "precision": 0.1069182389937107,
+          "recall": 0.008403361344537815,
+          "f1": 0.015582034830430797
+        },
+        "full_s17": {
+          "correct": 879,
+          "predicted": 1825,
+          "gold": 2023,
+          "precision": 0.48164383561643836,
+          "recall": 0.43450321304992584,
+          "f1": 0.45686070686070684
+        },
+        "full_s29": {
+          "correct": 924,
+          "predicted": 2013,
+          "gold": 2023,
+          "precision": 0.4590163934426229,
+          "recall": 0.45674740484429066,
+          "f1": 0.45787908820614476
+        },
+        "full_s43": {
+          "correct": 856,
+          "predicted": 1764,
+          "gold": 2023,
+          "precision": 0.4852607709750567,
+          "recall": 0.42313395946613935,
+          "f1": 0.4520728809083707
+        },
+        "roleblind_s17": {
+          "correct": 573,
+          "predicted": 2996,
+          "gold": 2023,
+          "precision": 0.19125500667556744,
+          "recall": 0.2832427088482452,
+          "f1": 0.22833233711894801
+        },
+        "roleblind_s29": {
+          "correct": 497,
+          "predicted": 2544,
+          "gold": 2023,
+          "precision": 0.19536163522012578,
+          "recall": 0.24567474048442903,
+          "f1": 0.21764834683599735
+        },
+        "roleblind_s43": {
+          "correct": 509,
+          "predicted": 2478,
+          "gold": 2023,
+          "precision": 0.20540758676351895,
+          "recall": 0.25160652496292635,
+          "f1": 0.2261719617862697
+        }
+      },
+      "task_gate_by_seed": {
+        "17": {
+          "full_f1": 0.45686070686070684,
+          "full_minus_roleblind": 0.22852836974175883,
+          "passed": true
+        },
+        "29": {
+          "full_f1": 0.45787908820614476,
+          "full_minus_roleblind": 0.2402307413701474,
+          "passed": true
+        },
+        "43": {
+          "full_f1": 0.4520728809083707,
+          "full_minus_roleblind": 0.22590091912210103,
+          "passed": true
+        }
+      }
+    },
+    "input_sha256": {
+      "${WORKSPACE}\\research_rams_roles\\verify_test_selection_scorer.py": "b14e83ffac0e9a4d24566591331e61b59a5b1b3fec8582c6b01ddd0e8866cc00",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\scorer.py": "fe074a31ab03c069a98ddc62a9842483bb6f30ff72cb734adadcf2b9583d41cb",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\scoring_utils.py": "da32713b1fdb5b4c9df3431d925c86d74681aecaf77b9d1e14b8e3f120d59ac3",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\constraints.py": "ccb0469b1e634bc56d5841c2df79fbddb0479515117dcb9e76cf56c968c72747",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\event_role_multiplicities.txt": "c965172a996d764e6fa49740475c1936556783a842f5078a57dbcbc33f576ed7",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\data\\test.jsonlines": "8bec510b2321268d628cbef9586fa4851352a32019d463d7f41ed01c9ebd4243",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_dev_selection_freeze.json": "1312c0c4cab98af967464ef06b01dd439b4f620e8571fe0940e01887bfa6f2d5",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\selected_checkpoint_manifest.json": "05c4eb251a89b0de33a1545d9d5355d466773eb7a136a25d96e757e4587b4168",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\execution_manifest.json": "3062cb060624a805e620c515336b0840c447c69c69654461f17cc605ec411a2d",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\summary.json": "9706c2b0fd9faccc377d1b8bba4f3324591205b783158113b8ae919bc91bcad7",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\prepared_manifest.json": "82f27ee519aebb5d69dc2fa83093018a026098dad04c5af6c00fc898e1fb7dcd",
+      "${WORKSPACE}\\research_rams_roles\\results\\summary.json": "68986823451506a15b6d35ea8e7c75a2bcf98e51ff5f2c4273f5d8c754a2ad7b",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\seed_29\\summary.json": "3f7ef0d78dc20c0ed573fd1afe98ea123cefc566e7ed64117ba3a45e98ac9b7e",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\seed_43\\summary.json": "8b48c4c512ca5547a5ae111bb4d1cfd406b05775804fbc6cdfd6d3037f7e6c87",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\independent_selection_review.json": "db0452ae75d8807fed19afc01ead1a11fa883c26e687b2efbdaadcc489052bd4",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\rows_test.jsonl": "2650bb0c024692d5e1303f220e9f8a34a4aad78fa0cd934cfcb18dab5977635b",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\events_test.jsonl": "2429a18dac72c02c9a2e3f50f388d161762a86cc21282c45a962dcb9c35af0cd",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\frozen_encoder_s17_epoch3_test.json": "1d4255f00fe739e5b84eb7c04b41f2e3d997de17b31b87ed6b863d3e0f55c11e",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\frozen_encoder_s17_epoch3.safetensors": "f48a95aa4ab79f6f64b9e5d775c0d5743c383621eb1387b43fa81e4f5bea3894",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s17_epoch3_test.npz": "d55d1aea252edbc4a6ec65238ee6e326f50ef00fc3af845954fa9e9cbab507fe",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s17_epoch3_test.json": "2876a73b84e472680dd8afe387fcee083a4e19466bda53c7f220b9dfe17ac9f6",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\frozen_encoder_s17_epoch3_test_official.jsonl": "9808477ad283f8845cf206373cab69ced9612b2bf04b4921ef632c80edc8c32c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\frozen_encoder_s29_epoch3_test.json": "9446f21316a8f6b4775b5e18fc50f3be5d542bf887618e94be5a153bca44df15",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_29\\frozen_encoder_s29_epoch3.safetensors": "8e10e67383b59bf4107e068834bb7d16c62dcce669eb940235fface7ce4c054f",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s29_epoch3_test.npz": "dd33a2b13eb0cfaf5539569baf3a9434aac0aaf813a02f6ce55b69f0cd5714af",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s29_epoch3_test.json": "07961f6782b0ab666f1f4a5ddf73cba08e84fdd322b7bd531614e82e3adf870c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\frozen_encoder_s29_epoch3_test_official.jsonl": "6550f43d5dba9f1b74d0c4d1d46d212ad1113cbe467d5fe50c930576d9874727",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\frozen_encoder_s43_epoch3_test.json": "2e243e39a0233f86247befc8762c9f806deecf208e53238613a3c4c4b50c83e2",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_43\\frozen_encoder_s43_epoch3.safetensors": "cf4eb5f23adc9fc398264a8619da65490da471e0e49a496783ec2bc4b42b57fe",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s43_epoch3_test.npz": "26ca48224c6aad42bab1ce527ccdcdcb637f1b56d3e5eb7f56e235642d398345",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s43_epoch3_test.json": "02a309374400974fb66441b45b8f5752e6b841216f755c7bfe6d0976a236f24a",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\frozen_encoder_s43_epoch3_test_official.jsonl": "cbd6ee5bbeb9d2cf70ad38bfddcbba5cfd983ee1995d379dd26b96187d49c3bb",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\full_s17_epoch3_test.json": "536406b0030b030a5ca5ec50757b8360efeb8aa3fa5fb9ca63875d7653aab387",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\full_s17_epoch3.safetensors": "477614461fd758163662d406c80a437460bad92425c14cf7d09e7d7be0b6452b",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s17_epoch3_test.npz": "e349b9eadd1476f94e796ec8ba0cd854a7519147755b15721a0ae0f788b14938",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s17_epoch3_test.json": "7e36300ca81836294185d17bf89bce5adb6d0a4c1748b5b4bcf94ea86f7d2428",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\full_s17_epoch3_test_official.jsonl": "c00973de16b7ff043b3b042cb38cb01e3178730d9a049c7b72ac576fb7af822e",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\full_s29_epoch3_test.json": "6aa8d9fd283260d50fa7dbadb256e227138d9f56a0ca7628c6ffddaba5832ae2",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_29\\full_s29_epoch3.safetensors": "0c31153e29cf446bb858803f3a93e962a20066b57724653709af904ad3c47824",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s29_epoch3_test.npz": "ef886a11629fbc426e9b1c251f68ecc2e51180ec8b60e01f521084e052dcafd3",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s29_epoch3_test.json": "bf4c87d7df167e36a95be7f12340f96fd7e0c3088f7e47a7850649414439b904",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\full_s29_epoch3_test_official.jsonl": "3e1fb38528d8a99848673bfbb710a7aa8c9876e4109c039172ed3e8a68d75490",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\full_s43_epoch3_test.json": "ed6bcff2a700a9c087fd2b6d363102ec63ba0d8470f6b63854cdb0c5e09b41c1",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_43\\full_s43_epoch3.safetensors": "ec6cdb60449f1ae001cef683ffa47db8cbf1189594230ba9e03fd1241bbb806e",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s43_epoch3_test.npz": "0e0b24db73ac5a1df996b815a21c7f94ee9d9030d9b3c0b2a13a14126e89f952",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s43_epoch3_test.json": "59210a723c3e2e6cda6fc97f2d5630cc0d32f159fe8937c48ac8b34d69aee9ee",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\full_s43_epoch3_test_official.jsonl": "ce8ef0c9d5418af42c242a013972306b936408a7d802248c3563212ead5ddc95",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\roleblind_s17_epoch2_test.json": "87526a0faf911a577a0555dbfa1395e81110ec7db3ee9d762348c2d75d21bb50",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\roleblind_s17_epoch2.safetensors": "555ec70647784f1539ed2f484d96f41cc3e329caee2083fbf238033f2002f8ec",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s17_epoch2_test.npz": "37992f6293958d9b3fab74694cdd9376a5ffa571476e3ab80eab3030422333c0",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s17_epoch2_test.json": "2e027b04f0e86de7779c6ef41bee85e9ae1df0a8cd8f1c88a70da2d8d4127ebe",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\roleblind_s17_epoch2_test_official.jsonl": "3e0572a88857f62f2ff4f0ffd5380763f644b31847eaebd758666a87556626b9",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\roleblind_s29_epoch3_test.json": "cdaba034c69992e782d0759db35cd3b7f01321b294381797a256f217f3b24f51",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_29\\roleblind_s29_epoch3.safetensors": "cbbb69d9fbff2cadaa2808774e097c0b0d4effe3070b4919dec32574cb9da1b6",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s29_epoch3_test.npz": "41bae32e659056087ea9e6cde8c4d9581e52f5be8856fa820ef630cfb2ce16b3",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s29_epoch3_test.json": "3da35621e50832bfc8afcf674a7c1800619e4bb31ad733f3f6a768aab3558233",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\roleblind_s29_epoch3_test_official.jsonl": "33ed0ee043e1c400b53cae3da686bb94103c33325800e22af07893d72b38b43c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\roleblind_s43_epoch3_test.json": "10f0a0a11941e8c8cd459e4398a74fc965ee222a2525366ceb180505c65b4c7a",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_43\\roleblind_s43_epoch3.safetensors": "6a897e0fd18ed237c264bc6d93f0c4528d41d973d739b0a16a83a2fa8dd85470",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s43_epoch3_test.npz": "b4281525cc09dbee9ac94acd1dc1731a37e597066a2406e8069eaebadb868223",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s43_epoch3_test.json": "41c2dcae1bb9b51bf795f5607788d156e1ea9ce1a73bfe8b3d5fd4966224c05a",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\roleblind_s43_epoch3_test_official.jsonl": "bd10e4ba377e1903e0d8f51651712644eca671f80181f2840503de686e94befa"
+    },
+    "timestamp_utc": "2026-10-31T09:19:25.535906+00:00",
+    "scope": "Independent reviewer, not runner author. Verifies all9 freeze/DEV checkpoint/threshold/raw metadata/evaluation/prediction bindings and reruns official RAMS Scorer on all9 complete TEST prediction files with constrained_decoding=False.",
+    "runtime": {
+      "device": "CPU",
+      "GPU_used": false,
+      "transformer_forward": false,
+      "production_modules_imported": false,
+      "official_scorer_executed": true
+    },
+    "limitations": [
+      "Does not repeat full raw-logit decoding/PIT/bootstrap audit performed separately.",
+      "Fresh official scorer execution uses the original supplied RAMS reference implementation, not a new independent scoring algorithm.",
+      "Task competence and role sensitivity are not mechanism evidence."
+    ]
+  },
+  "editorial_omissions": []
+}

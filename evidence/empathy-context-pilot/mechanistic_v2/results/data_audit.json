@@ -1,0 +1,32 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/mechanistic_v2/results/data_audit.json",
+  "original_sha256": "3ffc0971b4a759638c467b4807c15d3767397a7f9b918e293f5d2ebbad7e9a0f",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "discovery": {
+      "n": 192,
+      "groups": 192,
+      "rationale_status": {
+        "no_rationale": 94,
+        "insufficient_nonrationale": 49,
+        "aligned": 40,
+        "ambiguous_or_no_exact_match": 7,
+        "truncated_rationale": 2
+      }
+    },
+    "confirmation": {
+      "n": 452,
+      "groups": 446,
+      "rationale_status": {
+        "no_rationale": 235,
+        "insufficient_nonrationale": 157,
+        "aligned": 47,
+        "ambiguous_or_no_exact_match": 10,
+        "truncated_rationale": 3
+      }
+    }
+  },
+  "editorial_omissions": []
+}

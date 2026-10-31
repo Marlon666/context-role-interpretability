@@ -1,0 +1,21 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/environment.json",
+  "original_sha256": "41721552bfbb0d069883b864f263f1c87a2e9f68918df47c4410b80e0f76e9df",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "python": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.8.0+cu128",
+    "torch_cuda_build": "12.8",
+    "transformers": "4.57.1",
+    "numpy": "2.2.6",
+    "safetensors": "0.8.0",
+    "pretrained_model": "distilbert-base-uncased,local archived files",
+    "training_precision": "BF16 autocast; FP32 parameters",
+    "evaluation_precision": "FP32; TF32 disabled",
+    "paid_cloud_used": false
+  },
+  "editorial_omissions": []
+}

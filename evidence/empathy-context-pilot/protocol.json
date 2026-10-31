@@ -1,0 +1,102 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/protocol.json",
+  "original_sha256": "1e6215e271269077651d064e7afbab3530cd8169041e51d9a84d70b9dd3e4d86",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "protocol_version": "1.0-before-results",
+    "purpose": "Local feasibility screen, not a publication-level confirmation of contextual empathy",
+    "model": "distilbert/distilbert-base-uncased",
+    "dataset": "behavioral-data/Empathy-Mental-Health, Reddit Interpretations",
+    "target": "original level 2 versus original levels 0/1; never transfer this gold label to swapped contexts",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "training_conditions": [
+      "response_only",
+      "response_context"
+    ],
+    "epochs": 4,
+    "learning_rate": 2e-05,
+    "batch_size": 32,
+    "max_length": 256,
+    "response_token_budget": 160,
+    "split_seed": 20261023,
+    "split": "approximately 70/15/15; connected components join shared seeker IDs and normalized duplicate responses/contexts",
+    "checkpoint_selection": "validation macro-F1 only, earliest epoch in a tie",
+    "compute_time_limit_seconds": 28800,
+    "synthetic_diagnostics": {
+      "label_status": "programmatic intended factual compatibility, NOT independent human empathy/context-fit gold",
+      "conditions": [
+        "compatible",
+        "role_or_fact_conflict",
+        "meaning_preserving_paraphrase",
+        "unrelated_context"
+      ],
+      "splitting": "hold out full template families; group all conditions of a situation",
+      "main_comparison": "compatible versus minimally changed conflict, fixed identical response",
+      "random_swaps": "sensitivity assay only, never assumed gold-negative"
+    },
+    "probes": {
+      "representations": [
+        "CLS",
+        "mean_response_tokens"
+      ],
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "C_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "controls": [
+        "lexical_pair",
+        "response_only",
+        "shuffled_training_labels"
+      ],
+      "selection": "C and primary site on discovery validation only; confirmation never used for selection",
+      "screen": "confirmation AUROC >= 0.75 AND >= strongest lexical control + 0.10"
+    },
+    "patching": {
+      "sites": [
+        "post_block_response_tokens",
+        "post_block_CLS"
+      ],
+      "primary_metric": "raw binary-logit margin change; standardized by baseline held-out margin SD for scale only",
+      "directions": [
+        "compatible_into_conflict",
+        "conflict_into_compatible"
+      ],
+      "controls": [
+        "self_patch",
+        "final_CLS_donor_recovery",
+        "final_response_structural_null",
+        "unrelated_context_donor",
+        "paraphrase_donor"
+      ],
+      "confirmation": "primary site selected on discovery; paired group bootstrap over situation-family aggregates, report per-seed estimates",
+      "interpretation": "local effects under specified interventions; nulls do not prove context unused; no ratio with near-zero denominator"
+    },
+    "native_units": {
+      "conditional": true,
+      "max_candidates": 20,
+      "selection": "discovery data only, FFN post-GELU units, one selected internal layer",
+      "controls": "same count random units, matched baseline activation scale; report all draws",
+      "interpretation": "candidate screening only; no invented neuron descriptions or independent validation claims"
+    },
+    "repair": "deferred unless mechanism evidence is reliable; never infer a publication claim from synthetic-only improvement",
+    "reporting": "save all runs, hashes, configs, predictions, controls, failures, CIs, and limitations; separate promising / unsupported / inconclusive / engineering-only"
+  },
+  "editorial_omissions": []
+}

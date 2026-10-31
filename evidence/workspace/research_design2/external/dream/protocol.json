@@ -1,0 +1,58 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_design2/external/dream/protocol.json",
+  "original_sha256": "6dec339f54202689e9d7411b95f69376ed3955b0e8846fe5899a8fab27e53443",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "frozen_at_utc": "2026-10-31T05:15:29.325022+00:00",
+    "frozen": {
+      "purpose": "External retention check on human-authored examination dialogues. Not evidence that the source/experiencer causal mechanism generalizes.",
+      "added_when": "During formal synthetic training, before inspecting any final test results; no checkpoint selection.",
+      "paper": "https://aclanthology.org/Q19-1014/",
+      "repository": "https://github.com/nlpdata/dream",
+      "download_url": "https://raw.githubusercontent.com/nlpdata/dream/master/data/test.json",
+      "license": "Non-commercial research purpose only; original license.txt retained.",
+      "data": "All original test questions, unchanged dialogue, question, choices, answer order and gold. No filtering or truncation.",
+      "models": "Base and all eight fixed step300 adapters; two seeds separately; all full only.",
+      "evaluation": {
+        "batch": 4,
+        "max_tokens": 8192
+      },
+      "metrics": [
+        "Full-vocabulary argmax accuracy, excluding A/B/C ties",
+        "Invalid rate",
+        "ABC probability mass",
+        "Paired accuracy gain",
+        "Base-correct-to-wrong harm"
+      ],
+      "uncertainty": "5000 paired bootstrap draws over entire dialogues, seed20261102. Multiple questions per dialogue are not independent.",
+      "decision": "Retention passes point-estimate margin if accuracy drop <=3pp for BOTH seeds of an arm. Confidence-qualified retention additionally requires each paired gain CI lower>=-3pp. Neither is general language-model safety.",
+      "limitations": [
+        "Public benchmark may have appeared in base-model pretraining; no decontamination claim.",
+        "Exam-authored dialogues are more natural than our templates but are not spontaneous conversations.",
+        "No new training, no role-specific labels, no external mechanism claim.",
+        "Original option order only; no option permutation robustness claim."
+      ],
+      "rows": 2041,
+      "dialogues": 1287,
+      "sha256": {
+        "test.json": "d96d7d0752f7eab1ea8f165a582430f35653c428d36633ab4d7f26fc14946c3a",
+        "license.txt": "839259b0a970d95153dd6851d281793a574d70f5ce25d05bed4ab9452430b3f7",
+        "README.md": "9219326f09344d428723371526933c02a737198667c3ee7265bb39fb7b4b1e02"
+      },
+      "script_sha256": "81613cf977ad30568105a51965270f56fbfddf9e283e26ec4c2ee8869f170987",
+      "engine_sha256": "e8378bfbe39e3bb9a6fb48144fae2d9dec12c17fc488d03dbbe5e4f436be5e70",
+      "lengths": {
+        "min": 60,
+        "max": 1044,
+        "mean": 210.84566389024988,
+        "over512": 94,
+        "no_truncation": true
+      },
+      "rows_sha256": "c361c70204f60cc8d7d403fe800c03ae3ae2a31fc804f3b789361c32a0aee2e9",
+      "tokens_sha256": "323693cb9eea520d6ea8e109bc128f3e87c87b01e4f2d66d1cd7d4ffdf7f8d2f"
+    }
+  },
+  "editorial_omissions": []
+}

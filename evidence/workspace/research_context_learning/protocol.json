@@ -1,0 +1,188 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_learning/protocol.json",
+  "original_sha256": "3668fe7b3e01659e938223830e46c6e529b9ab681a9b8882c740d5d634871635",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "context-pairing-train-dev-diagnostic-v1",
+    "status": "FIXED_DEVELOPMENT_DIAGNOSTICS_NOT_FINAL_PROJECT_EVIDENCE",
+    "purpose_zh": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "provenance": "Diagnostic sequence and numeric settings were agreed from TRAIN logs and DEV observations before examining fusion TEST for selection. Formal protocol is saved after fusion aggregate TEST results became known; those results are disclosed, not treated as a pristine blind design. No TEST data, predictions, metrics or test-derived candidate choice enters this diagnostic implementation.",
+    "old_root": "${EMPATHY_PILOT}",
+    "pretrained_path": "${EMPATHY_PILOT}/models/distilbert-base-uncased",
+    "source_root": "${WORKSPACE}/research_context_fusion",
+    "data_root": "${WORKSPACE}/research_context_training/data",
+    "allowed_splits": [
+      "train",
+      "val"
+    ],
+    "forbidden": "Do not load,hash,score or select with natural_test,quartets_test,test_encoded,test predictions or their neural scores. Do not edit original fusion protocols,models,results or gates. Existing original source checkpoint files are read-only.",
+    "data": {
+      "natural": {
+        "train": 2113,
+        "val": 451
+      },
+      "quartets_per_policy": {
+        "train": 995,
+        "val": 185
+      },
+      "policies": [
+        "random",
+        "hard"
+      ],
+      "cell_order": [
+        "C1R1",
+        "C1R2",
+        "C2R1",
+        "C2R2"
+      ],
+      "correspondence_labels": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "visible_tokens": "Reuse original prepared masked body token IDs exactly and the separate encodings of fusion. Do not restore truncated words or decode/retokenize.",
+      "construct": "Correspondence is observed dialogue provenance, not semantic fit or empathy correctness. No human-label empathy loss is assigned to crossed cells."
+    },
+    "diagnostic_1_current_model_fit": {
+      "name": "full_train_and_dev_pairing_evaluation",
+      "models": [
+        "context_CE_plus_correspondence_s17",
+        "context_CE_plus_correspondence_s29",
+        "context_CE_plus_correspondence_s43"
+      ],
+      "checkpoint": "Read the original fusion fixed step400 checkpoints; no parameter updates.",
+      "scope": "Evaluate all TRAIN/DEV natural rows and all TRAIN/DEV quartets for both heads. Policy metrics separate; no neural model selection.",
+      "metrics": [
+        "Main human-label macroF1 and CE",
+        "Auxiliary rowCE,rowAUROC,quartet accuracy,exact ties,interaction",
+        "Full TRAIN versus DEV differences",
+        "Original training-loss curves and exact exposure counts"
+      ],
+      "budget_context": "Original400steps contain1600quartet presentations across1990training quartets:0.804average pairing epochs. Main exposures6400/2113=3.03epochs. Increasing both losses together changes main-task exposure as well, so this asymmetry must be recorded."
+    },
+    "diagnostic_2_memorization": {
+      "name": "fixed64_train_quartets_memorization",
+      "seed": 17,
+      "starting_checkpoint": "Original fusion context_CE_plus_correspondence_s17 fixed step400, not a test-selected checkpoint.",
+      "subset": "For each policy independently sort TRAIN quartets by SHA256(UTF8('context_learning_memorization|'+quartet_id)),then quartet_id; take first32. Preserve all4cells. Save IDs before inference. Groups can overlap across policies; report actual unique groups rather than calling64quartets64independent stories.",
+      "n_quartets": 64,
+      "n_cells": 256,
+      "steps": 1000,
+      "batch_quartets": 4,
+      "batch_cells": 16,
+      "policy_counts_per_step": {
+        "random": 2,
+        "hard": 2
+      },
+      "sampling": "Deterministic cycling shuffled queues per policy using NumPy default_rng(20261107+17); preserve whole quartets. Save exact schedule before training.",
+      "loss": "Mean rowwise two-class correspondence CE only, with true1,0,0,1 labels. This is not quartet-assignment contrastive loss and does not include empathy CE.",
+      "optimizer": "Fresh AdamW",
+      "encoder_learning_rate": 2e-05,
+      "new_parameters_learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "warmup_steps": 100,
+      "schedule": "Linear warmup then decay to zero at1000steps",
+      "gradient_clip_norm": 1.0,
+      "precision": "BF16 training autocast,FP32 evaluation",
+      "trainable": "Response encoder,crossattention,shared preclassifier and membership head. Frozen C remains eval with no gradients; empathy classifier receives no gradient, but its output may drift because upstream parameters change.",
+      "eval_subset_steps": [
+        0,
+        100,
+        250,
+        500,
+        1000
+      ],
+      "eval_dev_steps": [
+        0,
+        1000
+      ],
+      "selection": "Final1000 is fixed. Intermediate subset curves and before/after DEV are diagnostic only; do not stop at or choose the best point.",
+      "memorization_indicator": "At fixed final1000,report whether subset row accuracy>=.95 AND subset quartet accuracy>=.95 on each policy. This is only a fitting-capacity indicator, not generalization or useful context use.",
+      "limit": "Failure does not prove representational impossibility; optimization,initialization and exposure remain possible causes. Success on a small selected training subset does not show original full-data training or unseen-data pairing succeeded."
+    },
+    "diagnostic_3_frozen_pair_features": {
+      "name": "pretrained_masked_mean_interaction_mlp",
+      "seed": 17,
+      "encoders": "Load the original local foundation DistilBERT weights,not trained fusion encoders. All encoder parameters remain frozen and eval; cache only TRAIN/DEV token states/means.",
+      "pooling": "u=mean of response body token states,v=mean of context body token states;exclude structural CLS/SEP and pad using explicit body positions. For empty body use its CLS state and log count; never silently drop rows.",
+      "features": "Concatenate[u,v,abs(u-v),u*v] in this exact order,3072dimensions. This is the InferSent-style matching feature family; it is not the exact SBERT classifier feature list.",
+      "standardization": "Fit mean and population std per feature on all TRAIN quartet rows only. Replace std<1e-6 by1. Apply the saved TRAIN transform unchanged to DEV. No label or DEV fit enters scaling.",
+      "architecture": "Linear3072-to256,ReLU,Linear256-to2;dropout0. Seed before initialization;PyTorch default linear initialization recorded in the checkpoint.",
+      "loss": "Mean rowwise two-class CE on observed correspondence;no empathy head or empathy loss.",
+      "optimizer": "AdamW",
+      "learning_rate": 0.001,
+      "weight_decay": 0.01,
+      "gradient_clip_norm": 1.0,
+      "steps": 2000,
+      "batch_quartets": 32,
+      "batch_cells": 128,
+      "policy_counts_per_step": {
+        "random": 16,
+        "hard": 16
+      },
+      "schedule": "Constant learning rate;deterministic cycling shuffled per-policy queues using NumPy default_rng(20261108+17),saved before training.",
+      "eval_steps": [
+        0,
+        400,
+        1000,
+        2000
+      ],
+      "selection": "All fixed checkpoints reported;main diagnostic is final2000,not best DEV. Only this one hidden size,learning rate and seed are tried in this protocol.",
+      "metrics": "TRAIN/DEV rowCE,rowAUROC,rowaccuracy,quartetaccuracy,exact ties and raw interaction,random/hard separately. Report existing lexical DEV baselines if available without reading their TEST results.",
+      "learning_indicator": "At fixed final2000,DEV quartet accuracy>=.75 for BOTH policies is an operational indication that frozen means plus explicit interactions form a usable pairing readout. Below it is not proof that all neural representations lack pairing information.",
+      "limit": "This is an auxiliary representation/optimization diagnostic,not evidence that the empathy classifier causally uses context. More MLP update exposure than the fusion study is deliberate for diagnostic sufficiency; do not make a matched-budget architecture superiority claim."
+    },
+    "interpretation_table": [
+      {
+        "pattern": "Full TRAIN pairing high,DEV low",
+        "supports": "A generalization gap in the measured configuration",
+        "does_not_prove": "A specific semantic shortcut or that longer training will help"
+      },
+      {
+        "pattern": "Full TRAIN pairing low,but64-training-subset memorization succeeds",
+        "supports": "The existing architecture can fit a small pairing task;full-data optimization/exposure remains a plausible limitation",
+        "does_not_prove": "Training budget is the unique cause of weak DEV performance"
+      },
+      {
+        "pattern": "Frozen mean interaction MLP reaches the DEV learning indicator",
+        "supports": "A different readout can access useful correspondence clues in frozen foundation features",
+        "does_not_prove": "The current empathy model uses those clues,or that the clues go beyond lexical overlap"
+      },
+      {
+        "pattern": "All diagnostics weak",
+        "supports": "No adequate positive manipulation has yet been established",
+        "does_not_prove": "Context is unhelpful for empathy,or no architecture can learn correspondence"
+      }
+    ],
+    "subsequent_options_not_executed_by_this_protocol": {
+      "budget_axis": "If justified,change auxiliary exposure while controlling main exposure. An auxiliary-only warmup followed by a short joint stage needs an equal-total-main/aux-exposure interleaving control before attributing differences to curriculum.",
+      "loss_axis": "A later fixed quartet-assignment CE can use softplus(-I/2). It directly optimizes relative pairing,so increased quartet accuracy alone may not improve row probability calibration or imply a new semantic ability. No such loss is used in these three diagnostics.",
+      "structure_axis": "A later residualA based on explicit mean-pooled matching features can preserve a unique context gate and the same blind controls. Merely computing attention for every response token while still reading only fusedCLS with no downstream token mixing/rationale objective is mathematically equivalent to CLS-only queries for these outputs.",
+      "selection_rule": "Any subsequent design gets a new finite TRAIN/DEV plan and freeze before its outputs. Keep the original nine-run conclusions;do not retroactively alter old success criteria or search the existing TEST for a favourable configuration."
+    },
+    "primary_sources": [
+      {
+        "url": "https://aclanthology.org/D17-1070.pdf",
+        "scope": "InferSent Fig1 uses concatenation,absolute difference and product sentence-vector matching features. Our frozen DistilBERT body means and this training data are adaptations."
+      },
+      {
+        "url": "https://aclanthology.org/D19-1410.pdf",
+        "scope": "Sentence-BERT compares pooling and uses MEAN by default;its classification features are[u,v,abs(u-v)],not the four-feature list. Bare pretrained CLS or mean is not guaranteed to be a strong sentence embedding."
+      },
+      {
+        "url": "https://aclanthology.org/2021.acl-long.137/",
+        "scope": "Dialogue matching and negative-sampling difficulty already have a substantial literature;provenance matching is not a new semantic-fit ground truth."
+      }
+    ],
+    "audit_requirements": "Freeze protocol,code,TRAIN/DEV input hashes,subset IDs,schedules,scaler and model-source hashes. Independently reconstruct labels,exposure counts,feature pooling/scaling and final metrics. Test access is prohibited for these diagnostics. Do not present a preparation PASS as a completed scientific result."
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.purpose_zh",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

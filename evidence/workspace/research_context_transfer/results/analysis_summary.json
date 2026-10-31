@@ -1,0 +1,6178 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_transfer/results/analysis_summary.json",
+  "original_sha256": "89d2a30a69bfa4a78f35881770b7d0b3b730cc6d1b74f69d492a9e4627c435a0",
+  "selected_fields_only": true,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "natural_fixed_seed_mean": {
+      "val": {
+        "response_only": {
+          "macro_f1": {
+            "estimate": 0.844543213043713,
+            "ci95": [
+              0.8105861364461555,
+              0.8755961175441455
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8499630450849963,
+            "ci95": [
+              0.8179790599285826,
+              0.8802097768847007
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.7564881092807098,
+            "ci95": [
+              0.5742562092326298,
+              0.9563208053933353
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 6.569902501870753,
+            "ci95": [
+              6.012822784640257,
+              7.108489093526646
+            ]
+          }
+        },
+        "transfer_main": {
+          "macro_f1": {
+            "estimate": 0.8438218544288342,
+            "ci95": [
+              0.8099326869891954,
+              0.8745178165979178
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8492239467849224,
+            "ci95": [
+              0.8169642857142857,
+              0.8794658529986272
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.7654451916275496,
+            "ci95": [
+              0.5807472740868151,
+              0.970375502025339
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 6.6867264153828865,
+            "ci95": [
+              6.11825336587274,
+              7.233136001270953
+            ]
+          }
+        },
+        "transfer_retain": {
+          "macro_f1": {
+            "estimate": 0.8446244072916506,
+            "ci95": [
+              0.8105846448608592,
+              0.875381494997035
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8499630450849963,
+            "ci95": [
+              0.8178448869223206,
+              0.8799999999999999
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.7651352370903283,
+            "ci95": [
+              0.5806627593348361,
+              0.9702139820187965
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 6.685601149122275,
+            "ci95": [
+              6.118329114664005,
+              7.23212962420903
+            ]
+          }
+        }
+      },
+      "test": {
+        "response_only": {
+          "macro_f1": {
+            "estimate": 0.8528138262275852,
+            "ci95": [
+              0.8213877216303941,
+              0.881704700921544
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8539823008849557,
+            "ci95": [
+              0.822962962962963,
+              0.8830022075055188
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.7333102224918243,
+            "ci95": [
+              0.5595987669611207,
+              0.9219860772660687
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 6.574839410847356,
+            "ci95": [
+              6.030947269755396,
+              7.088078836948288
+            ]
+          }
+        },
+        "transfer_main": {
+          "macro_f1": {
+            "estimate": 0.8528531728940955,
+            "ci95": [
+              0.8215551123403371,
+              0.8818604659657387
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8539823008849557,
+            "ci95": [
+              0.8230065449852508,
+              0.8827848825119567
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.7470798345094024,
+            "ci95": [
+              0.5695894146243347,
+              0.9406057855752916
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 6.685595436527525,
+            "ci95": [
+              6.132741389233017,
+              7.203053515837247
+            ]
+          }
+        },
+        "transfer_retain": {
+          "macro_f1": {
+            "estimate": 0.8528531728940955,
+            "ci95": [
+              0.8215551123403371,
+              0.8818604659657387
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8539823008849557,
+            "ci95": [
+              0.8230065449852508,
+              0.8827848825119567
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.7466518310335969,
+            "ci95": [
+              0.5693713350972042,
+              0.9396151141893169
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 6.684071370598292,
+            "ci95": [
+              6.132061154648657,
+              7.202120096689232
+            ]
+          }
+        }
+      }
+    },
+    "quartet_fixed_seed_mean": {
+      "val": {
+        "response_only": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "transfer_main": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.563963963963964,
+                  "ci95": [
+                    0.5117117117117117,
+                    0.618018018018018
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.03224405422722837,
+                  "ci95": [
+                    0.005886446093439821,
+                    0.0593839300952449
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5387387387387387,
+                  "ci95": [
+                    0.4846846846846847,
+                    0.5909909909909911
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.020659849013260626,
+                  "ci95": [
+                    -0.009355114424278171,
+                    0.05118457984036622
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8648648648648649,
+                  "ci95": [
+                    0.818018018018018,
+                    0.9099099099099099
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 31.933626968997554,
+                  "ci95": [
+                    27.382218256349848,
+                    36.801677530865554
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8342342342342342,
+                  "ci95": [
+                    0.781981981981982,
+                    0.8810810810810811
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 27.34896573633593,
+                  "ci95": [
+                    23.07172814230846,
+                    31.677294120613297
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "transfer_retain": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5567567567567567,
+                  "ci95": [
+                    0.5045045045045046,
+                    0.6108108108108108
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.03016808422299119,
+                  "ci95": [
+                    0.004164564476709243,
+                    0.05694548164206968
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5333333333333333,
+                  "ci95": [
+                    0.4792342342342342,
+                    0.5873873873873874
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.019026709364743922,
+                  "ci95": [
+                    -0.010587933151479307,
+                    0.04915221875829216
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8666666666666667,
+                  "ci95": [
+                    0.8198198198198199,
+                    0.9099549549549544
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 31.888796492424362,
+                  "ci95": [
+                    27.350359545766864,
+                    36.761883655057396
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8306306306306306,
+                  "ci95": [
+                    0.7783783783783784,
+                    0.8774774774774775
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 27.326506880393907,
+                  "ci95": [
+                    23.05564925401581,
+                    31.648175665918604
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "pairing_control": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8666666666666667,
+                  "ci95": [
+                    0.8180180180180181,
+                    0.9117117117117117
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 6.7288670134916275,
+                  "ci95": [
+                    5.807233045117283,
+                    7.710968431708657
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8378378378378378,
+                  "ci95": [
+                    0.7855855855855856,
+                    0.8846846846846846
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 5.877637489257078,
+                  "ci95": [
+                    4.99127081188589,
+                    6.76135686734316
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8666666666666667,
+                  "ci95": [
+                    0.8198198198198199,
+                    0.9099549549549544
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 35.86136540896889,
+                  "ci95": [
+                    30.84871699323483,
+                    41.22951198008993
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8414414414414414,
+                  "ci95": [
+                    0.7927927927927927,
+                    0.8882882882882882
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 30.957387737382774,
+                  "ci95": [
+                    26.20381474368958,
+                    35.77675913906706
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "test": {
+        "response_only": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "blind_context_mean": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "initial_h": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "transfer_main": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5958549222797928,
+                  "ci95": [
+                    0.540587219343696,
+                    0.6511226252158895
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.05541416133684789,
+                  "ci95": [
+                    0.02708242002336569,
+                    0.08511186678765585
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5993091537132988,
+                  "ci95": [
+                    0.5457685664939551,
+                    0.6528497409326425
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.05090066909609887,
+                  "ci95": [
+                    0.022247408646229646,
+                    0.07880740524830604
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.856649395509499,
+                  "ci95": [
+                    0.8100172711571675,
+                    0.9015544041450777
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.903587195560625,
+                  "ci95": [
+                    28.477157510492933,
+                    37.61395894899636
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8480138169257341,
+                  "ci95": [
+                    0.7979274611398962,
+                    0.8929188255613126
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.11425992016502,
+                  "ci95": [
+                    27.584865818858518,
+                    36.519620899239136
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "blind_context_mean": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "initial_h": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5854922279792746,
+                  "ci95": [
+                    0.5284974093264249,
+                    0.6407599309153713
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.05403928246287973,
+                  "ci95": [
+                    0.025829365450908172,
+                    0.08277153149930781
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5941278065630398,
+                  "ci95": [
+                    0.540587219343696,
+                    0.6476683937823834
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.052827731848554445,
+                  "ci95": [
+                    0.02429527757670859,
+                    0.08053717695653922
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8601036269430051,
+                  "ci95": [
+                    0.8134715025906735,
+                    0.9050086355785837
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.88218953299766,
+                  "ci95": [
+                    28.437327233431713,
+                    37.602013295922234
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8462867012089811,
+                  "ci95": [
+                    0.7962003454231433,
+                    0.8911917098445596
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.092286725887234,
+                  "ci95": [
+                    27.56463927295206,
+                    36.49109397674356
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "transfer_retain": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5906735751295337,
+                  "ci95": [
+                    0.533678756476684,
+                    0.6476683937823834
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.053268192682595396,
+                  "ci95": [
+                    0.025477464789515025,
+                    0.08232461886304718
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5975820379965459,
+                  "ci95": [
+                    0.5440414507772021,
+                    0.6493955094991365
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.04921907450543758,
+                  "ci95": [
+                    0.02087118998984203,
+                    0.07673694958036925
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.856649395509499,
+                  "ci95": [
+                    0.8100172711571676,
+                    0.9015544041450777
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.91749896692025,
+                  "ci95": [
+                    28.470644090562818,
+                    37.6496662090226
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8462867012089811,
+                  "ci95": [
+                    0.7962003454231433,
+                    0.8911917098445596
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.120806234234074,
+                  "ci95": [
+                    27.595340845555462,
+                    36.52193031579711
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "blind_context_mean": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "initial_h": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5820379965457686,
+                  "ci95": [
+                    0.5267702936096718,
+                    0.6373056994818653
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0514234965486172,
+                  "ci95": [
+                    0.023498359422687208,
+                    0.07981208837988206
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5854922279792746,
+                  "ci95": [
+                    0.5319516407599308,
+                    0.6373488773747835
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.05014772760313461,
+                  "ci95": [
+                    0.021946029091959206,
+                    0.07753961475902608
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8601036269430051,
+                  "ci95": [
+                    0.8134715025906735,
+                    0.9050086355785837
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.88218953299766,
+                  "ci95": [
+                    28.437327233431713,
+                    37.602013295922234
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8462867012089811,
+                  "ci95": [
+                    0.7962003454231433,
+                    0.8911917098445596
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.092286725887234,
+                  "ci95": [
+                    27.56463927295206,
+                    36.49109397674356
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "pairing_control": {
+          "baseline": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8670120898100172,
+                  "ci95": [
+                    0.8220639032815198,
+                    0.9101899827288428
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 7.092384310667235,
+                  "ci95": [
+                    6.192022789310949,
+                    8.035014754126712
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8514680483592402,
+                  "ci95": [
+                    0.8013816925734023,
+                    0.8946459412780655
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 6.9343424819808765,
+                  "ci95": [
+                    6.014944307342605,
+                    7.82952824210281
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8635578583765112,
+                  "ci95": [
+                    0.8186528497409326,
+                    0.9067357512953368
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 36.90559708270596,
+                  "ci95": [
+                    31.93443368892057,
+                    42.129724189080946
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8497409326424871,
+                  "ci95": [
+                    0.7979274611398962,
+                    0.8929188255613126
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 36.029589379021324,
+                  "ci95": [
+                    31.007099984906407,
+                    40.91900490567504
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "blind_context_mean": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "initial_h": {
+            "main": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8635578583765112,
+                  "ci95": [
+                    0.8186528497409326,
+                    0.9067357512953368
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 6.370070703899579,
+                  "ci95": [
+                    5.549056229555437,
+                    7.2328032201395
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.853195164075993,
+                  "ci95": [
+                    0.8031088082901555,
+                    0.8963730569948187
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 6.236121413721389,
+                  "ci95": [
+                    5.393693000324406,
+                    7.049070080564685
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "pair": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.8601036269430051,
+                  "ci95": [
+                    0.8134715025906735,
+                    0.9050086355785837
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.88218953299766,
+                  "ci95": [
+                    28.437327233431713,
+                    37.602013295922234
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.8462867012089811,
+                  "ci95": [
+                    0.7962003454231433,
+                    0.8911917098445596
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 32.092286725887234,
+                  "ci95": [
+                    27.56463927295206,
+                    36.49109397674356
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "natural_contrasts": {
+      "val": {
+        "transfer_main_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.007021531262137115,
+                  "ci95": [
+                    0.0,
+                    0.016072394055593627
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.006651884700665245,
+                  "ci95": [
+                    0.0,
+                    0.015452538631346657
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.002896859203947333,
+                  "ci95": [
+                    -0.00724009605698637,
+                    0.012550791938751372
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.09330733394262669,
+                  "ci95": [
+                    0.06407532186633089,
+                    0.12288390781530283
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0066518847006651885,
+                "ci95": [
+                  0.0,
+                  0.01545253863134658
+                ],
+                "count": 3
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.004614282791078339,
+                  "ci95": [
+                    -0.01380188797336635,
+                    0.004040362937988926
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.004434589800443534,
+                  "ci95": [
+                    -0.013363028953229383,
+                    0.004405286343612369
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.0109477329480141,
+                  "ci95": [
+                    0.0011233663935323213,
+                    0.02093339153996266
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.1699637143842736,
+                  "ci95": [
+                    0.14206524713813234,
+                    0.19732653864325234
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0066518847006651885,
+                "ci95": [
+                  0.0,
+                  0.015521064301552107
+                ],
+                "count": 3
+              },
+              "rescue": {
+                "estimate": 0.0022172949002217295,
+                "ci95": [
+                  0.0,
+                  0.0066815144766146995
+                ],
+                "count": 1
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.004571324315695069,
+                  "ci95": [
+                    -0.011861196327076495,
+                    0.0
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0044345898004434225,
+                  "ci95": [
+                    -0.011135857461024523,
+                    0.0
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.013026654888558808,
+                  "ci95": [
+                    0.0008088094384494762,
+                    0.025822503065414254
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.0872006922095041,
+                  "ci95": [
+                    0.058803307229366844,
+                    0.11573579402975845
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.004434589800443459,
+                "ci95": [
+                  0.0,
+                  0.011135857461024499
+                ],
+                "count": 2
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": -0.0007213586148787643,
+              "ci95": [
+                -0.00526534278380643,
+                0.003796108049237787
+              ]
+            },
+            "accuracy": {
+              "estimate": -0.0007390983000739038,
+              "ci95": [
+                -0.005185185185185144,
+                0.003695491500369519
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.00895708234684008,
+              "ci95": [
+                0.0010636974434021257,
+                0.01681869427402348
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": 0.1168239135121348,
+              "ci95": [
+                0.09375451251981741,
+                0.14047673419868148
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.0036954915003695487,
+            "ci95": [
+              0.0007390983000739098,
+              0.007374631268436578
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.0029563932002956393,
+            "ci95": [
+              0.0007342143906020559,
+              0.005939123979213066
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "transfer_retain_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.007021531262137115,
+                  "ci95": [
+                    0.0,
+                    0.016072394055593627
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.006651884700665245,
+                  "ci95": [
+                    0.0,
+                    0.015452538631346657
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.001204302682485947,
+                  "ci95": [
+                    -0.009212567992341034,
+                    0.011058277214401878
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.0908401913057082,
+                  "ci95": [
+                    0.06157378728522141,
+                    0.12040718019840492
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0066518847006651885,
+                "ci95": [
+                  0.0,
+                  0.01545253863134658
+                ],
+                "count": 3
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.004614282791078339,
+                  "ci95": [
+                    -0.01380188797336635,
+                    0.004040362937988926
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.004434589800443534,
+                  "ci95": [
+                    -0.013363028953229383,
+                    0.004405286343612369
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.00985556076194738,
+                  "ci95": [
+                    0.0006648898161147332,
+                    0.018986501609127935
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.1665820756079448,
+                  "ci95": [
+                    0.140781974213612,
+                    0.19204139002415976
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0066518847006651885,
+                "ci95": [
+                  0.0,
+                  0.015521064301552107
+                ],
+                "count": 3
+              },
+              "rescue": {
+                "estimate": 0.0022172949002217295,
+                "ci95": [
+                  0.0,
+                  0.0066815144766146995
+                ],
+                "count": 1
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.0021636657272461335,
+                  "ci95": [
+                    -0.006573776795195224,
+                    0.0
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0022172949002217113,
+                  "ci95": [
+                    -0.006696428571428603,
+                    0.0
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.014881519984422442,
+                  "ci95": [
+                    0.002197782544685209,
+                    0.027930794491760485
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.0896736748409177,
+                  "ci95": [
+                    0.06164703731921497,
+                    0.11781747463957
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0022172949002217295,
+                "ci95": [
+                  0.0,
+                  0.006696428571428571
+                ],
+                "count": 1
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 8.119424793754752e-05,
+              "ci95": [
+                -0.004359348690918929,
+                0.004416736042028115
+              ]
+            },
+            "accuracy": {
+              "estimate": 0.0,
+              "ci95": [
+                -0.0044152552306160105,
+                0.004395846444304611
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.00864712780961859,
+              "ci95": [
+                0.0007765246538636198,
+                0.016449143680600718
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": 0.11569864725152357,
+              "ci95": [
+                0.09339672312495824,
+                0.13829992606820538
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.0029563932002956393,
+            "ci95": [
+              0.0007342143906020559,
+              0.005952380952380952
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.0029563932002956393,
+            "ci95": [
+              0.0007342143906020559,
+              0.005939123979213066
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "transfer_retain_minus_transfer_main": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.0016925565214613858,
+                  "ci95": [
+                    -0.003333322928658347,
+                    -3.9230671177126615e-05
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.0024671426369184957,
+                  "ci95": [
+                    -0.006405550284253136,
+                    0.0014437094240417033
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.00109217218606672,
+                  "ci95": [
+                    -0.0032316167136381886,
+                    0.0008791417153181499
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.003381638776328799,
+                  "ci95": [
+                    -0.007945394526135541,
+                    0.0011698734814171907
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0024076585884489354,
+                  "ci95": [
+                    0.0,
+                    0.007576882656037528
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0022172949002217113,
+                  "ci95": [
+                    0.0,
+                    0.006696428571428603
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.0018548650958636337,
+                  "ci95": [
+                    0.0003121546555874155,
+                    0.0034856873771541247
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.0024729826314136005,
+                  "ci95": [
+                    -0.0010687349580844384,
+                    0.005936708975841708
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0022172949002217295,
+                "ci95": [
+                  0.0,
+                  0.006696428571428571
+                ],
+                "count": 1
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 0.0008025528628163118,
+              "ci95": [
+                0.0,
+                0.0025256275520125094
+              ]
+            },
+            "accuracy": {
+              "estimate": 0.0007390983000739038,
+              "ci95": [
+                0.0,
+                0.002232142857142868
+              ]
+            },
+            "cross_entropy": {
+              "estimate": -0.0003099545372214907,
+              "ci95": [
+                -0.0011054465977250775,
+                0.0005031144087203745
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.0011252662606112314,
+              "ci95": [
+                -0.0033347057560091965,
+                0.0010857743668611613
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.0007390983000739098,
+            "ci95": [
+              0.0,
+              0.002232142857142857
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        }
+      },
+      "test": {
+        "transfer_main_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.004324627986976082,
+                  "ci95": [
+                    -0.004514286806644413,
+                    0.013410946166331551
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.004424778761061954,
+                  "ci95": [
+                    -0.004395604395604491,
+                    0.013333333333333308
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.014163199064080922,
+                  "ci95": [
+                    0.0012560581676971858,
+                    0.02716689463175233
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.09348270113258472,
+                  "ci95": [
+                    0.06321889053923153,
+                    0.12440213472023577
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0022123893805309734,
+                "ci95": [
+                  0.0,
+                  0.0066815144766146995
+                ],
+                "count": 1
+              },
+              "rescue": {
+                "estimate": 0.00663716814159292,
+                "ci95": [
+                  0.0,
+                  0.015521064301552107
+                ],
+                "count": 3
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.002170409962255704,
+                  "ci95": [
+                    -0.010944925615668026,
+                    0.004703267264070149
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0022123893805309214,
+                  "ci95": [
+                    -0.01098901098901095,
+                    0.004444444444444473
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.021335816831521748,
+                  "ci95": [
+                    0.011684526011298157,
+                    0.03182198235764427
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.12958535414798966,
+                  "ci95": [
+                    0.10416170699943177,
+                    0.1553717679902129
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.004424778761061947,
+                "ci95": [
+                  0.0,
+                  0.011086474501108648
+                ],
+                "count": 2
+              },
+              "rescue": {
+                "estimate": 0.0022123893805309734,
+                "ci95": [
+                  0.0,
+                  0.0066815144766146995
+                ],
+                "count": 1
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.0020361780251894057,
+                  "ci95": [
+                    -0.01272753748891379,
+                    0.007190781292254295
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0022123893805309214,
+                  "ci95": [
+                    -0.013157894736842039,
+                    0.006696428571428603
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.005809820157131829,
+                  "ci95": [
+                    -0.005571299054465434,
+                    0.017133572891451464
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.10920002175993648,
+                  "ci95": [
+                    0.0814863782277693,
+                    0.1365758506335714
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.00663716814159292,
+                "ci95": [
+                  0.0,
+                  0.01545253863134658
+                ],
+                "count": 3
+              },
+              "rescue": {
+                "estimate": 0.004424778761061947,
+                "ci95": [
+                  0.0,
+                  0.011111111111111112
+                ],
+                "count": 2
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 3.934666651032407e-05,
+              "ci95": [
+                -0.005589151932976949,
+                0.005359522570501527
+              ]
+            },
+            "accuracy": {
+              "estimate": 3.700743415417188e-17,
+              "ci95": [
+                -0.0058354767297528875,
+                0.005196733481811415
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.013769612017578167,
+              "ci95": [
+                0.005823378770959806,
+                0.021796044549825932
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": 0.11075602568017029,
+              "ci95": [
+                0.0892325148879941,
+                0.1323256889178205
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.004424778761061947,
+            "ci95": [
+              0.0007390983000739098,
+              0.00886917960088692
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.004424778761061947,
+            "ci95": [
+              0.0014715893067265707,
+              0.00814814814814815
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "transfer_retain_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.004324627986976082,
+                  "ci95": [
+                    -0.004514286806644413,
+                    0.013410946166331551
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.004424778761061954,
+                  "ci95": [
+                    -0.004395604395604491,
+                    0.013333333333333308
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.013084217296992606,
+                  "ci95": [
+                    0.0006545289964486779,
+                    0.026002966943946382
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.09270744292535316,
+                  "ci95": [
+                    0.06248162430602466,
+                    0.12330598318582327
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0022123893805309734,
+                "ci95": [
+                  0.0,
+                  0.0066815144766146995
+                ],
+                "count": 1
+              },
+              "rescue": {
+                "estimate": 0.00663716814159292,
+                "ci95": [
+                  0.0,
+                  0.015521064301552107
+                ],
+                "count": 3
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.002170409962255704,
+                  "ci95": [
+                    -0.010944925615668026,
+                    0.004703267264070149
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0022123893805309214,
+                  "ci95": [
+                    -0.01098901098901095,
+                    0.004444444444444473
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.020696888625853505,
+                  "ci95": [
+                    0.011587040087587864,
+                    0.03089753514388743
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.12590690963876838,
+                  "ci95": [
+                    0.1016821502287796,
+                    0.15037095778351003
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.004424778761061947,
+                "ci95": [
+                  0.0,
+                  0.011086474501108648
+                ],
+                "count": 2
+              },
+              "rescue": {
+                "estimate": 0.0022123893805309734,
+                "ci95": [
+                  0.0,
+                  0.0066815144766146995
+                ],
+                "count": 1
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.0020361780251894057,
+                  "ci95": [
+                    -0.01272753748891379,
+                    0.007190781292254295
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0022123893805309214,
+                  "ci95": [
+                    -0.013157894736842039,
+                    0.006696428571428603
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.006243719702471617,
+                  "ci95": [
+                    -0.005262421952225813,
+                    0.017794890107471022
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 0.10908152668868798,
+                  "ci95": [
+                    0.08192654717185119,
+                    0.13565416069908817
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.00663716814159292,
+                "ci95": [
+                  0.0,
+                  0.01545253863134658
+                ],
+                "count": 3
+              },
+              "rescue": {
+                "estimate": 0.004424778761061947,
+                "ci95": [
+                  0.0,
+                  0.011111111111111112
+                ],
+                "count": 2
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 3.934666651032407e-05,
+              "ci95": [
+                -0.005589151932976949,
+                0.005359522570501527
+              ]
+            },
+            "accuracy": {
+              "estimate": 3.700743415417188e-17,
+              "ci95": [
+                -0.0058354767297528875,
+                0.005196733481811415
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.013341608541772576,
+              "ci95": [
+                0.0058042045260837906,
+                0.021153479975583287
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": 0.10923195975093651,
+              "ci95": [
+                0.08818887217030898,
+                0.13013491569732344
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.004424778761061947,
+            "ci95": [
+              0.0007390983000739098,
+              0.00886917960088692
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.004424778761061947,
+            "ci95": [
+              0.0014715893067265707,
+              0.00814814814814815
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "transfer_retain_minus_transfer_main": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.0010789817670883162,
+                  "ci95": [
+                    -0.0033100267418930797,
+                    0.00126377306919044
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.0007752582072315661,
+                  "ci95": [
+                    -0.004941596775624535,
+                    0.003362401861364915
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.0006389282056682433,
+                  "ci95": [
+                    -0.002883137804778374,
+                    0.001684055569603026
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.003678444509221279,
+                  "ci95": [
+                    -0.009197913640246358,
+                    0.0015572332611863728
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.0004338995453397887,
+                  "ci95": [
+                    -0.0011863371735491817,
+                    0.0021572102861412367
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.00011849507124850334,
+                  "ci95": [
+                    -0.003716097386035222,
+                    0.0033453537678185684
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "accuracy": {
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "cross_entropy": {
+              "estimate": -0.00042800347580559023,
+              "ci95": [
+                -0.0015697367921892699,
+                0.0007840444085127946
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.0015240659292337828,
+              "ci95": [
+                -0.004155388359084319,
+                0.0010009754480058799
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "response_only_minus_historical_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.014190608934119053,
+                  "ci95": [
+                    -0.04125027780548274,
+                    0.01300150756756279
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.013274336283185861,
+                  "ci95": [
+                    -0.039735099337748325,
+                    0.013303769401330379
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.39533852557752225,
+                  "ci95": [
+                    0.2510382065282356,
+                    0.5586045856284871
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 4.842322324121506,
+                  "ci95": [
+                    4.385422586978088,
+                    5.275454207512755
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.05088495575221239,
+                "ci95": [
+                  0.03125,
+                  0.0708003845927437
+                ],
+                "count": 23
+              },
+              "rescue": {
+                "estimate": 0.03761061946902655,
+                "ci95": [
+                  0.021928624899228377,
+                  0.05555555555555555
+                ],
+                "count": 17
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.01605895411957836,
+                  "ci95": [
+                    -0.039356733521938796,
+                    0.006560431025676835
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.015486725663716783,
+                  "ci95": [
+                    -0.03777777777777769,
+                    0.006652254249815273
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.4363897704845337,
+                  "ci95": [
+                    0.29154646583534205,
+                    0.5965042954632542
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 4.169321410795365,
+                  "ci95": [
+                    3.7610911320631013,
+                    4.567476223354949
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.03761061946902655,
+                "ci95": [
+                  0.020134228187919462,
+                  0.05555555555555555
+                ],
+                "count": 17
+              },
+              "rescue": {
+                "estimate": 0.022123893805309734,
+                "ci95": [
+                  0.008888888888888889,
+                  0.03736469477658902
+                ],
+                "count": 10
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0029847260089564953,
+                  "ci95": [
+                    -0.021895561414756296,
+                    0.02830136986131784
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0022123893805309214,
+                  "ci95": [
+                    -0.022172949002217335,
+                    0.026666666666666616
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.34728404783588207,
+                  "ci95": [
+                    0.2155099864932767,
+                    0.4938971592195787
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 4.389402451906169,
+                  "ci95": [
+                    4.0105082074564375,
+                    4.764650599766272
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.035398230088495575,
+                "ci95": [
+                  0.019823788546255508,
+                  0.05309734513274336
+                ],
+                "count": 16
+              },
+              "rescue": {
+                "estimate": 0.03761061946902655,
+                "ci95": [
+                  0.02,
+                  0.05714285714285714
+                ],
+                "count": 17
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": -0.00908827901491364,
+              "ci95": [
+                -0.028152278197113176,
+                0.010411027826792122
+              ]
+            },
+            "accuracy": {
+              "estimate": -0.008849557522123908,
+              "ci95": [
+                -0.027407407407407363,
+                0.010347376201034727
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.393004114632646,
+              "ci95": [
+                0.26140060402364984,
+                0.5379857486663605
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": 4.467015395607679,
+              "ci95": [
+                4.066052567463112,
+                4.853680667342226
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.04129793510324484,
+            "ci95": [
+              0.027346637102734665,
+              0.05543702893265252
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.03244837758112095,
+            "ci95": [
+              0.020558002936857566,
+              0.04605458959899746
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "response_only_minus_immediate_response_only_source": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.01595097543342061,
+                  "ci95": [
+                    -0.03570781345005976,
+                    0.0025142877336510098
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.015486725663716783,
+                  "ci95": [
+                    -0.03508964719491035,
+                    0.00222717149220486
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.30982082202934735,
+                  "ci95": [
+                    0.21025621196272742,
+                    0.41776189217355164
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 2.602942595435554,
+                  "ci95": [
+                    2.342095946745987,
+                    2.8485111063377384
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.028761061946902654,
+                "ci95": [
+                  0.015418502202643172,
+                  0.04434589800443459
+                ],
+                "count": 13
+              },
+              "rescue": {
+                "estimate": 0.01327433628318584,
+                "ci95": [
+                  0.004405286343612335,
+                  0.024390243902439025
+                ],
+                "count": 6
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.009340736654957271,
+                  "ci95": [
+                    -0.027888302944050425,
+                    0.008883651444037306
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.008849557522123908,
+                  "ci95": [
+                    -0.026666666666666616,
+                    0.008908685968819552
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.38243102701369014,
+                  "ci95": [
+                    0.2648432424024731,
+                    0.5087025021665917
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 2.8151611324906582,
+                  "ci95": [
+                    2.540305537868042,
+                    3.0840520854807925
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.024336283185840708,
+                "ci95": [
+                  0.011086474501108648,
+                  0.039735099337748346
+                ],
+                "count": 11
+              },
+              "rescue": {
+                "estimate": 0.015486725663716814,
+                "ci95": [
+                  0.004454342984409799,
+                  0.02857142857142857
+                ],
+                "count": 7
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    -0.02068544876484474,
+                    0.022076674994918742
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    -0.020089285714285702,
+                    0.022026431718061627
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.3147373367840182,
+                  "ci95": [
+                    0.20944087987224572,
+                    0.4276083550048414
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 2.760948872828827,
+                  "ci95": [
+                    2.498965404641113,
+                    3.017123079422237
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.02654867256637168,
+                "ci95": [
+                  0.013215859030837005,
+                  0.0420353982300885
+                ],
+                "count": 12
+              },
+              "rescue": {
+                "estimate": 0.02654867256637168,
+                "ci95": [
+                  0.013215859030837005,
+                  0.04212860310421286
+                ],
+                "count": 12
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": -0.00843057069612596,
+              "ci95": [
+                -0.022793589420567376,
+                0.006363636338500061
+              ]
+            },
+            "accuracy": {
+              "estimate": -0.00811209439528023,
+              "ci95": [
+                -0.02212389380530973,
+                0.006607929515418481
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.3356630619423519,
+              "ci95": [
+                0.23779654160853378,
+                0.44151981937539864
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": 2.7263508669183465,
+              "ci95": [
+                2.4763790669621115,
+                2.9694853887822954
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.02654867256637168,
+            "ci95": [
+              0.016152716593245228,
+              0.03835020832106951
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.018436578171091445,
+            "ci95": [
+              0.010279001468428783,
+              0.028148148148148144
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        }
+      }
+    },
+    "source_pair_fixed_seed_mean": {
+      "val": {
+        "random": {
+          "quartet_accuracy": {
+            "estimate": 0.8666666666666667,
+            "ci95": [
+              0.8198198198198199,
+              0.9099549549549544
+            ]
+          },
+          "mean_interaction": {
+            "estimate": 31.879755260958124,
+            "ci95": [
+              27.331698065513475,
+              36.74524728692393
+            ]
+          },
+          "tie_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hard": {
+          "quartet_accuracy": {
+            "estimate": 0.8306306306306306,
+            "ci95": [
+              0.7783783783783784,
+              0.8774774774774775
+            ]
+          },
+          "mean_interaction": {
+            "estimate": 27.30998525250166,
+            "ci95": [
+              23.043479583302457,
+              31.638398259169215
+            ]
+          },
+          "tie_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "test": {
+        "random": {
+          "quartet_accuracy": {
+            "estimate": 0.8601036269430051,
+            "ci95": [
+              0.8134715025906735,
+              0.9050086355785837
+            ]
+          },
+          "mean_interaction": {
+            "estimate": 32.882189839256405,
+            "ci95": [
+              28.4373274639474,
+              37.602013755662306
+            ]
+          },
+          "tie_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "hard": {
+          "quartet_accuracy": {
+            "estimate": 0.8462867012089811,
+            "ci95": [
+              0.7962003454231433,
+              0.8911917098445596
+            ]
+          },
+          "mean_interaction": {
+            "estimate": 32.09228678987987,
+            "ci95": [
+              27.564639148138752,
+              36.49109371750968
+            ]
+          },
+          "tie_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "mechanism_fixed_seed_mean": {
+      "response_only": {
+        "baseline": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "gate0": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_norm_101": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_norm_202": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "blind_context_mean": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "initial_h": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "restore_original": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "baseline_replay": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_controls_mean": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "transfer_main": {
+        "baseline": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "gate0": {
+          "macro_f1_loss": {
+            "estimate": -0.006094958213551845,
+            "ci95": [
+              -0.011222036753048628,
+              -0.0015344290744056955
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.03047335148587667,
+            "ci95": [
+              -0.0429472135524911,
+              -0.019329931706283734
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.005899705014749235,
+            "ci95": [
+              -0.011037527593818968,
+              -0.001468428781204123
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.008849557522123894,
+            "ci95": [
+              0.004415011037527594,
+              0.014043647860721022
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.35274768808573637,
+            "ci95": [
+              0.3334372095332704,
+              0.3728023192816891
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0014749262536873156,
+            "ci95": [
+              0.0,
+              0.003703703703703704
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.007374631268436578,
+            "ci95": [
+              0.002962962962962963,
+              0.011878910807084518
+            ]
+          }
+        },
+        "random_norm_101": {
+          "macro_f1_loss": {
+            "estimate": -0.003909426309873047,
+            "ci95": [
+              -0.00878453135554071,
+              0.0006437468710887525
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.02749788246891775,
+            "ci95": [
+              -0.039574912132590276,
+              -0.016569089306151686
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.0036873156342182765,
+            "ci95": [
+              -0.00816629547141797,
+              0.0007407407407407455
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.008112094395280236,
+            "ci95": [
+              0.0036791758646063286,
+              0.013245033112582781
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.36521923736288625,
+            "ci95": [
+              0.3456128806504462,
+              0.3855911491822621
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0022123893805309734,
+            "ci95": [
+              0.0,
+              0.0051508462104488595
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0058997050147492625,
+            "ci95": [
+              0.0022123893805309734,
+              0.010279001468428781
+            ]
+          }
+        },
+        "random_norm_202": {
+          "macro_f1_loss": {
+            "estimate": -0.0068576603647594325,
+            "ci95": [
+              -0.012980949389933993,
+              -0.0011166228570898766
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.029499248335257633,
+            "ci95": [
+              -0.04175186730932682,
+              -0.018628387705017586
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.0066371681415929125,
+            "ci95": [
+              -0.012564671101256475,
+              -0.0007440476190475979
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.011061946902654865,
+            "ci95": [
+              0.005860805860805861,
+              0.017074981440237565
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.36653751946242585,
+            "ci95": [
+              0.3462139667408567,
+              0.38723991287492004
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0022123893805309734,
+            "ci95": [
+              0.0,
+              0.0051508462104488595
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.008849557522123894,
+            "ci95": [
+              0.003703703703703704,
+              0.014716703458425314
+            ]
+          }
+        },
+        "blind_context_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.001415708179281605,
+            "ci95": [
+              -0.005676196436602763,
+              0.0015657367215321993
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.00045902769900348545,
+            "ci95": [
+              -0.005646979643009671,
+              0.004918830053013536
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.001474926253687318,
+            "ci95": [
+              -0.005847953216374251,
+              0.001481481481481454
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0029498525073746312,
+            "ci95": [
+              0.0,
+              0.006696428571428571
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.14658711063517615,
+            "ci95": [
+              0.13814406635861168,
+              0.15517938645999294
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0007374631268436578,
+            "ci95": [
+              0.0,
+              0.0022271714922048997
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0022123893805309734,
+            "ci95": [
+              0.0,
+              0.005925925925925926
+            ]
+          }
+        },
+        "initial_h": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0019570289267931327,
+            "ci95": [
+              0.000403476132974522,
+              0.003639688145616663
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.04271598611470686,
+            "ci95": [
+              0.04020146989572978,
+              0.04540661309407575
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "restore_original": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "baseline_replay": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_controls_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.005383543337316239,
+            "ci95": [
+              -0.0106975063813843,
+              -0.0004479848592155296
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.02849856540208769,
+            "ci95": [
+              -0.04058087422107345,
+              -0.0177772714976145
+            ]
+          }
+        }
+      },
+      "transfer_retain": {
+        "baseline": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "gate0": {
+          "macro_f1_loss": {
+            "estimate": -0.006094958213551845,
+            "ci95": [
+              -0.011222036753048628,
+              -0.0015344290744056955
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.030879076001844807,
+            "ci95": [
+              -0.043167886122972565,
+              -0.01995019761395395
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.005899705014749235,
+            "ci95": [
+              -0.011037527593818968,
+              -0.001468428781204123
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.008849557522123894,
+            "ci95": [
+              0.004415011037527594,
+              0.014043647860721022
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.35369528269609524,
+            "ci95": [
+              0.33480521778630723,
+              0.3734514777440396
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0014749262536873156,
+            "ci95": [
+              0.0,
+              0.003703703703703704
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.007374631268436578,
+            "ci95": [
+              0.002962962962962963,
+              0.011878910807084518
+            ]
+          }
+        },
+        "random_norm_101": {
+          "macro_f1_loss": {
+            "estimate": -0.0046379722934191125,
+            "ci95": [
+              -0.00937617785058645,
+              -0.00015997915712716765
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.02792272979985011,
+            "ci95": [
+              -0.039822747055526776,
+              -0.017078193922732323
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.0044247787610619165,
+            "ci95": [
+              -0.008888888888888873,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.007374631268436578,
+            "ci95": [
+              0.0029563932002956393,
+              0.011905427719186098
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.3654557821566821,
+            "ci95": [
+              0.3460741175346732,
+              0.38548461205995516
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0014749262536873156,
+            "ci95": [
+              0.0,
+              0.003703703703703704
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0058997050147492625,
+            "ci95": [
+              0.0022123893805309734,
+              0.010279001468428781
+            ]
+          }
+        },
+        "random_norm_202": {
+          "macro_f1_loss": {
+            "estimate": -0.007621962340080686,
+            "ci95": [
+              -0.013912216020074641,
+              -0.001627315228777292
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.02992288468146213,
+            "ci95": [
+              -0.04209300842314083,
+              -0.019109889045538977
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.007374631268436589,
+            "ci95": [
+              -0.013333333333333345,
+              -0.001474926253687318
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.011799410029498525,
+            "ci95": [
+              0.005965364333652924,
+              0.018355359765051395
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.3668160779965879,
+            "ci95": [
+              0.34685075869673004,
+              0.3873488791847374
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0022123893805309734,
+            "ci95": [
+              0.0,
+              0.0051508462104488595
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.009587020648967551,
+            "ci95": [
+              0.004434589800443459,
+              0.015521064301552106
+            ]
+          }
+        },
+        "blind_context_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.001415708179281605,
+            "ci95": [
+              -0.005676196436602763,
+              0.0015657367215321993
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.0005448107631703669,
+            "ci95": [
+              -0.0055524997606657,
+              0.004647280641935373
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.001474926253687318,
+            "ci95": [
+              -0.005847953216374251,
+              0.001481481481481454
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0029498525073746312,
+            "ci95": [
+              0.0,
+              0.006696428571428571
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.1419920182428364,
+            "ci95": [
+              0.13381944285237493,
+              0.15026664094664302
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0007374631268436578,
+            "ci95": [
+              0.0,
+              0.0022271714922048997
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0022123893805309734,
+            "ci95": [
+              0.0,
+              0.005925925925925926
+            ]
+          }
+        },
+        "initial_h": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0012356086658434535,
+            "ci95": [
+              0.00011995232091796261,
+              0.0024456089494910177
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.030788700239166925,
+            "ci95": [
+              0.028911929012144604,
+              0.03273477060029448
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "restore_original": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "baseline_replay": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "prediction_flip_rate": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "mean_absolute_margin_change": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_controls_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.0061299673167499,
+            "ci95": [
+              -0.011374029624164603,
+              -0.0012412290057733583
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.02892280724065612,
+            "ci95": [
+              -0.04090490086942453,
+              -0.01838465667112915
+            ]
+          }
+        }
+      }
+    },
+    "functional_drift": {
+      "train": {
+        "transfer_main": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.002487551113812324
+              },
+              "hard": {
+                "estimate": 0.002567864926237861
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.0013068354923191287
+              },
+              "hard": {
+                "estimate": 0.0013139505847008656
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.001655213260908518
+              },
+              "hard": {
+                "estimate": 0.001662111313802517
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.0018165332890133234
+            },
+            "hard": {
+              "estimate": 0.0018479756082470811
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        },
+        "transfer_retain": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 4.6550942087223465e-05
+              },
+              "hard": {
+                "estimate": 4.81122193897573e-05
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 3.669749677328373e-05
+              },
+              "hard": {
+                "estimate": 3.8054230347511666e-05
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 5.326391019322283e-05
+              },
+              "hard": {
+                "estimate": 5.5183198967012825e-05
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 4.550411635124334e-05
+            },
+            "hard": {
+              "estimate": 4.711654956809393e-05
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        },
+        "pairing_control": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.03938372818366187
+              },
+              "hard": {
+                "estimate": 0.037408755018295624
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.03987654570684454
+              },
+              "hard": {
+                "estimate": 0.03858535538958896
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.043356180219172986
+              },
+              "hard": {
+                "estimate": 0.04253867469554712
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.04087215136989313
+            },
+            "hard": {
+              "estimate": 0.03951092836781057
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        }
+      },
+      "val": {
+        "transfer_main": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.002328952035324638,
+                "ci95": [
+                  0.0020469647795009174,
+                  0.0026353389737245325
+                ]
+              },
+              "hard": {
+                "estimate": 0.002289000604827188,
+                "ci95": [
+                  0.0019907529269784134,
+                  0.0026221081099671874
+                ]
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.0012117972752762104,
+                "ci95": [
+                  0.0010284808474847259,
+                  0.0014129526004603313
+                ]
+              },
+              "hard": {
+                "estimate": 0.001193472100146533,
+                "ci95": [
+                  0.0010301243253309543,
+                  0.0013660683294366661
+                ]
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.0015598960175462514,
+                "ci95": [
+                  0.001359480442162658,
+                  0.0017866490530589435
+                ]
+              },
+              "hard": {
+                "estimate": 0.0015596243977182343,
+                "ci95": [
+                  0.0013493297533481708,
+                  0.0017768317263082132
+                ]
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.0017002151093823666,
+              "ci95": [
+                0.0015518218355059254,
+                0.0018669174169398844
+              ]
+            },
+            "hard": {
+              "estimate": 0.0016806990342306519,
+              "ci95": [
+                0.001539335895877866,
+                0.0018273559612680544
+              ]
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        },
+        "transfer_retain": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.00014082035579976213,
+                "ci95": [
+                  0.00012256631921496775,
+                  0.0001610700139005569
+                ]
+              },
+              "hard": {
+                "estimate": 0.00014260500294844885,
+                "ci95": [
+                  0.000120222526168009,
+                  0.00016928516023309673
+                ]
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.00010382496482975583,
+                "ci95": [
+                  9.090493152640845e-05,
+                  0.00011718738887809546
+                ]
+              },
+              "hard": {
+                "estimate": 0.00010481839404881257,
+                "ci95": [
+                  9.166094484265034e-05,
+                  0.00011873861440267126
+                ]
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.00010827008658630358,
+                "ci95": [
+                  9.457100125249567e-05,
+                  0.00012357184770500515
+                ]
+              },
+              "hard": {
+                "estimate": 0.00011597334833360906,
+                "ci95": [
+                  0.00010131726283163564,
+                  0.00013178069419911786
+                ]
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.00011763846907194052,
+              "ci95": [
+                0.00010670415762982639,
+                0.00012916684340905777
+              ]
+            },
+            "hard": {
+              "estimate": 0.0001211322484436235,
+              "ci95": [
+                0.00010879983577241718,
+                0.00013489348639270367
+              ]
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        },
+        "pairing_control": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.03528377758630048,
+                "ci95": [
+                  0.031037440158842668,
+                  0.04010870167440096
+                ]
+              },
+              "hard": {
+                "estimate": 0.03395771542567035,
+                "ci95": [
+                  0.030136466286238454,
+                  0.03792507067182819
+                ]
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.03514698648403737,
+                "ci95": [
+                  0.031527165437977296,
+                  0.03941036684204052
+                ]
+              },
+              "hard": {
+                "estimate": 0.03565378729579452,
+                "ci95": [
+                  0.03183803697112643,
+                  0.03980067435743631
+                ]
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.04056919531343361,
+                "ci95": [
+                  0.0358983766192106,
+                  0.04545059107436643
+                ]
+              },
+              "hard": {
+                "estimate": 0.03846230608201554,
+                "ci95": [
+                  0.03386366521718802,
+                  0.04352740867080108
+                ]
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.036999986461257156,
+              "ci95": [
+                0.03406196561327083,
+                0.04014397054264787
+              ]
+            },
+            "hard": {
+              "estimate": 0.03602460293449347,
+              "ci95": [
+                0.03319406996180959,
+                0.038986135566759596
+              ]
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        }
+      },
+      "test": {
+        "transfer_main": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.0025562186887875486,
+                "ci95": [
+                  0.0021895023217923543,
+                  0.0029391643894985013
+                ]
+              },
+              "hard": {
+                "estimate": 0.0025741873978324483,
+                "ci95": [
+                  0.002208622544599694,
+                  0.0029801587307864657
+                ]
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.0010831880954262504,
+                "ci95": [
+                  0.0009506461046910866,
+                  0.0012310355751584308
+                ]
+              },
+              "hard": {
+                "estimate": 0.0011246145826956553,
+                "ci95": [
+                  0.0009871412765698807,
+                  0.001268995193584457
+                ]
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.0016002519829941646,
+                "ci95": [
+                  0.0014054682809761126,
+                  0.001814580331816869
+                ]
+              },
+              "hard": {
+                "estimate": 0.0016208975460302673,
+                "ci95": [
+                  0.0014205901190759698,
+                  0.0018287315666575175
+                ]
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.0017465529224026544,
+              "ci95": [
+                0.001571952535370671,
+                0.0019350240239640439
+              ]
+            },
+            "hard": {
+              "estimate": 0.0017732331755194572,
+              "ci95": [
+                0.0016010413487984015,
+                0.0019574820286253057
+              ]
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        },
+        "transfer_retain": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.00012462699488229736,
+                "ci95": [
+                  0.0001101740416667865,
+                  0.0001408508247186091
+                ]
+              },
+              "hard": {
+                "estimate": 0.0001209240614695259,
+                "ci95": [
+                  0.00010814214852465688,
+                  0.00013506225961487715
+                ]
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.00010160487878689137,
+                "ci95": [
+                  8.843647939611172e-05,
+                  0.00011581184445732817
+                ]
+              },
+              "hard": {
+                "estimate": 0.00010344810836895459,
+                "ci95": [
+                  9.213262374921751e-05,
+                  0.00011519455818116831
+                ]
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.00011303529013013964,
+                "ci95": [
+                  9.901112341245787e-05,
+                  0.00012777111057947022
+                ]
+              },
+              "hard": {
+                "estimate": 0.00010987321315455225,
+                "ci95": [
+                  9.618736946584554e-05,
+                  0.0001243465001896805
+                ]
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.00011308905459977612,
+              "ci95": [
+                0.00010334951691043644,
+                0.00012343752447078042
+              ]
+            },
+            "hard": {
+              "estimate": 0.00011141512766434424,
+              "ci95": [
+                0.00010337263309056981,
+                0.00011963116896114375
+              ]
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        },
+        "pairing_control": {
+          "normalized_margin_mse": {
+            "17": {
+              "random": {
+                "estimate": 0.03125841648921103,
+                "ci95": [
+                  0.02760908031579942,
+                  0.03512572722727444
+                ]
+              },
+              "hard": {
+                "estimate": 0.031098480576426883,
+                "ci95": [
+                  0.027522527993756426,
+                  0.03466968398257922
+                ]
+              }
+            },
+            "29": {
+              "random": {
+                "estimate": 0.03192920457489993,
+                "ci95": [
+                  0.028414432709307953,
+                  0.03565293200338047
+                ]
+              },
+              "hard": {
+                "estimate": 0.03512962123563756,
+                "ci95": [
+                  0.03119793276989559,
+                  0.03933267968224885
+                ]
+              }
+            },
+            "43": {
+              "random": {
+                "estimate": 0.039551332223563745,
+                "ci95": [
+                  0.03475825531322832,
+                  0.044539383863782006
+                ]
+              },
+              "hard": {
+                "estimate": 0.037230041812203296,
+                "ci95": [
+                  0.032993220191369375,
+                  0.04181278040886845
+                ]
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "random": {
+              "estimate": 0.03424631776255824,
+              "ci95": [
+                0.03144177202442708,
+                0.037263509372998216
+              ]
+            },
+            "hard": {
+              "estimate": 0.03448604787475591,
+              "ci95": [
+                0.03181069300432215,
+                0.03720929078777089
+              ]
+            }
+          },
+          "scope": "Fixed old pair-head function drift; normalization fitted only to original source TRAIN margins; inactive response_only is excluded"
+        }
+      }
+    },
+    "decisions": {
+      "ability": {
+        "source": {
+          "passed": true,
+          "conditions": {
+            "val_random_mean_at_least_75": true,
+            "val_random_CI_above_chance": true,
+            "val_random_every_seed_above_chance": true,
+            "val_hard_mean_at_least_75": true,
+            "val_hard_CI_above_chance": true,
+            "val_hard_every_seed_above_chance": true,
+            "test_random_mean_at_least_75": true,
+            "test_random_CI_above_chance": true,
+            "test_random_every_seed_above_chance": true,
+            "test_hard_mean_at_least_75": true,
+            "test_hard_CI_above_chance": true,
+            "test_hard_every_seed_above_chance": true
+          }
+        },
+        "retained_pair": {
+          "passed": true,
+          "conditions": {
+            "val_random_mean_at_least_75": true,
+            "val_random_CI_above_chance": true,
+            "val_random_every_seed_above_chance": true,
+            "val_hard_mean_at_least_75": true,
+            "val_hard_CI_above_chance": true,
+            "val_hard_every_seed_above_chance": true,
+            "test_random_mean_at_least_75": true,
+            "test_random_CI_above_chance": true,
+            "test_random_every_seed_above_chance": true,
+            "test_hard_mean_at_least_75": true,
+            "test_hard_CI_above_chance": true,
+            "test_hard_every_seed_above_chance": true
+          }
+        },
+        "control_main": {
+          "passed": true,
+          "conditions": {
+            "val_random_mean_at_least_75": true,
+            "val_random_CI_above_chance": true,
+            "val_random_every_seed_above_chance": true,
+            "val_hard_mean_at_least_75": true,
+            "val_hard_CI_above_chance": true,
+            "val_hard_every_seed_above_chance": true,
+            "test_random_mean_at_least_75": true,
+            "test_random_CI_above_chance": true,
+            "test_random_every_seed_above_chance": true,
+            "test_hard_mean_at_least_75": true,
+            "test_hard_CI_above_chance": true,
+            "test_hard_every_seed_above_chance": true
+          }
+        },
+        "control_routing": {
+          "passed": true,
+          "conditions": {
+            "val_random_gain_at_least_20pp": true,
+            "val_random_gain_CI_positive": true,
+            "val_hard_gain_at_least_20pp": true,
+            "val_hard_gain_CI_positive": true,
+            "test_random_gain_at_least_20pp": true,
+            "test_random_gain_CI_positive": true,
+            "test_hard_gain_at_least_20pp": true,
+            "test_hard_gain_CI_positive": true,
+            "gate0_exact": true,
+            "learned_both_splits": true
+          }
+        }
+      },
+      "transfer_retain_positive_use": {
+        "passed": false,
+        "conditions": {
+          "at_least_2pp": false,
+          "CI_lower_positive": false,
+          "no_seed_reversal_over_1pp": true,
+          "actual_context_CE_benefit_vs_blind": false,
+          "same_main_head_positive_control": true,
+          "source_pair_ability": true,
+          "response_only_at_least_70": true,
+          "historical_RO_F1_noninferiority": false
+        },
+        "priority": "primary"
+      },
+      "transfer_main_positive_use": {
+        "passed": false,
+        "conditions": {
+          "at_least_2pp": false,
+          "CI_lower_positive": false,
+          "no_seed_reversal_over_1pp": true,
+          "actual_context_CE_benefit_vs_blind": false,
+          "same_main_head_positive_control": true,
+          "source_pair_ability": true,
+          "response_only_at_least_70": true,
+          "historical_RO_F1_noninferiority": false
+        },
+        "priority": "secondary"
+      },
+      "bounded_dissociation_primary": {
+        "passed": false,
+        "conditions": {
+          "source_pairing": true,
+          "retained_pairing": true,
+          "same_main_head_positive_control": true,
+          "response_only_at_least_70": true,
+          "historical_RO_F1_noninferiority": false,
+          "full_vs_gate0_equivalent": true,
+          "full_vs_blind_equivalent": true,
+          "full_vs_independent_RO_equivalent": true
+        }
+      },
+      "historical_baseline_status": "NONINFERIORITY_NOT_ESTABLISHED",
+      "scope": "Exploratory local project-planning criteria, not official CS230 numeric thresholds. Fixed-run data CIs do not guarantee population-of-seeds generalization."
+    },
+    "limitations": [
+      "Observed pairing is provenance, not semantic fit or psychological empathy.",
+      "Main zero-context initialization and strong response-only warm-start are deliberate. A positive same-head control excludes inability to learn this route under every tested objective, not empathy-specific optimization inertia.",
+      "The test has been inspected in earlier studies. These fixed new comparisons remain exploratory.",
+      "h mixes response and context clues; g0 alone is not an intervention on pure context semantics. Blind controls preserve response dependence imperfectly.",
+      "Fixed pair-head function changes do not establish information erasure. Initial-h replacement tests this branch, not a unique neural algorithm.",
+      "Binary-margin matching constrains only one linear projection (V1-V0) of h256, not preservation of the entire hidden representation or all contextual information.",
+      "Equivalent F1 can coexist with CE changes and individual decision swaps. All are reported.",
+      "Three fixed runs share paired data resamples. Intervals do not model population-of-seeds uncertainty or global multiple-testing error."
+    ]
+  },
+  "editorial_omissions": []
+}

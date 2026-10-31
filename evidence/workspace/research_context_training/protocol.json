@@ -1,0 +1,141 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_training/protocol.json",
+  "original_sha256": "cf01c398ae5e4f69a12fd07237ae4ec83980c33670bdda32e58f91f1ac6691d4",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "context-correspondence-v1-before-new-inference",
+    "created_utc": "2026-10-31T06:27:27Z",
+    "status": "PREPARATION_CPU_ONLY_NOT_YET_MODEL_RESULTS",
+    "project": "Empathic Phrases or Contextual Understanding? Training and testing context use in an empathy classifier",
+    "scope": "EPITOME Interpretations strong-expression classification remains the primary real-label task. The auxiliary task predicts observed dialogue correspondence, not empathy or semantic correctness of crossed pairs.",
+    "old_root": "${EMPATHY_PILOT}",
+    "natural_source": "data/natural_split.jsonl",
+    "model": "distilbert-base-uncased",
+    "start_checkpoint_pattern": "checkpoints/response_context_{seed}",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "previous_exposure": "All old natural test texts and previous study results were already inspected. This is a prospectively fixed exploratory extension on training-held-out texts, not a fresh confirmatory dataset.",
+    "encoding": {
+      "max_length": 256,
+      "response_token_budget": 160,
+      "format": "[CLS] response[:160] [SEP] context[:remaining_budget] [SEP], right pad to 256; exact original preprocessing",
+      "equal_response_lengths": "Pair source representatives only within exact response WordPiece length after the 160-token cap. Context starts and truncation budgets then match in all four cells."
+    },
+    "quartets": {
+      "source_unit": "One representative per original connected component/group, selected by lexicographically smallest pair hash, without labels or predictions",
+      "cell_order": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "correspondence_labels": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "shuffle": "Within each split and pairing policy, randomly assign half of quartets diagonal-positive and half anti-diagonal-positive (one-quartet imbalance allowed). Each context and response appears with both labels once. Labels are never supplied as model input.",
+      "policies": [
+        "random",
+        "hard"
+      ],
+      "hard": "Greedy nearest seeker-context TF-IDF cosine within exact response-length bucket; vectorizer fit on TRAIN seeker texts only; seeded anchor order and deterministic lexical tie break",
+      "random": "Seeded random disjoint pairing within exact response-length buckets",
+      "no_reuse": "Each source group occurs in at most one quartet within a split/policy. Policies may reuse sources, so policy results are separate dependent diagnostics, never pooled as independent examples.",
+      "pairing_seed": 20261031,
+      "empathy_labels": "Never assign empathy labels to auxiliary cells. Original empathy labels remain only on separately stored original natural pairs.",
+      "limitations": "Observed pairs versus swapped pairs encode data provenance. Crossed pairs may be semantically appropriate. Hard context similarity reduces easy topic separation but cannot eliminate it."
+    },
+    "training": {
+      "arms": [
+        "main_only",
+        "true_correspondence",
+        "shuffled_correspondence"
+      ],
+      "steps": 400,
+      "main_batch_size": 16,
+      "aux_quartets_per_step": 4,
+      "aux_policy_counts": {
+        "random": 2,
+        "hard": 2
+      },
+      "aux_batch_size": 16,
+      "encoder_preclassifier_empathy_head_learning_rate": 2e-05,
+      "new_auxiliary_head_learning_rate": 0.001,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "gradient_clip_norm": 1.0,
+      "warmup_steps": 40,
+      "schedule": "linear decay to zero after warmup",
+      "auxiliary_weight": 0.5,
+      "precision": "BF16 training autocast, FP32 evaluation",
+      "selection": "Fixed final step400 for every arm/seed. DEV every100 is a learning curve only; no checkpoint selection.",
+      "matching": "Within each seed all arms start from the same old RC checkpoint, with the same randomly initialized auxiliary head, main examples, auxiliary quartet cells, forward computations and training schedule. Main-only computes auxiliary forwards with zero auxiliary loss; its unused auxiliary head does not update.",
+      "revision_before_inference": "Budget increased from the initial draft200steps/main8/aux8 to400steps/main16/aux16 before any new model output:6400main exposures are about3passes over2113training pairs; auxiliary headLR1e-3 avoids treating a weakly trained random head as evidence against learnability. No test-guided change.",
+      "lambda_rationale": "Fixed lambda0.5 keeps auxiliary loss of comparable order without asserting optimality. Save separate main/aux losses and gradient diagnostics; do not tune using test outcomes."
+    },
+    "baselines": {
+      "old_response_only": "Reuse all3 existing response-only original-label test predictions as a task baseline; no correspondence correctness assumed for the empathy score",
+      "frozen_encoder_probe": {
+        "site": "Original RC checkpoint post-pre_classifier ReLU,768dimensions",
+        "model": "CPU L2 LogisticRegression on true quartet labels",
+        "C_grid": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ],
+        "selection": "Mean of per-policy DEV quartet accuracy; smallestC wins exact tie",
+        "purpose": "Separate already-readable correspondence from representations newly acquired in end-to-end continuation"
+      },
+      "tfidf_cosine": "TRAIN-only word1-2gram TF-IDF context-response cosine, scored with exactly the same quartet interaction",
+      "lexical_interaction": {
+        "features": "[C,R,C elementwise-multiply R,abs(C-R)] using shared TRAIN-only TF-IDF on visible truncated texts",
+        "model": "L2 LogisticRegression",
+        "C_grid": [
+          0.01,
+          0.1,
+          1.0,
+          10.0
+        ],
+        "selection": "Mean of per-policy DEV quartet accuracy; smallestC wins exact tie"
+      },
+      "additive_zero": "Any score u(C)+v(R) has quartet interaction exactlyzero; ties score0.5 and are separately reported. This is an algebraic null, not a fitted model's measured semantic ability."
+    },
+    "metrics": {
+      "main": "MacroF1,per-classF1,AUROC,accuracy and paired differences on original EPITOME pairs only",
+      "correspondence": "RowAUROC plus I=s(C1,R1)+s(C2,R2)-s(C1,R2)-s(C2,R1); quartet_accuracy=mean(1[I>0]+0.5*1[I=0]); report exact ties, raw I and scale separately for hard/random",
+      "interpretation": "Auxiliary-head I and empathy-head I are distinct. Positive empathy-score interaction proves nonadditivity, not that original pairs are more empathic or that classification improved.",
+      "uncertainty": "Quartet is the sampling unit within each policy; natural-pair uncertainty uses original source group. Seeds are reported separately, never independent rows. Policies sharing sources are not pooled for a single independent-sample CI.",
+      "decision_scope": "No publication or empathy-understanding claim follows from correspondence alone. Need original-label retention, lexical/frozen controls and a causal-use audit of the actual empathy output; independent human context-fit labels remain future work."
+    },
+    "untouched_diagnostics": "Old synthetic cases stay entirely out of new training. If evaluated, label them programmatic factual-compatibility transfer, not human empathy gold.",
+    "sources_to_freeze": [
+      "prepare_data.py",
+      "protocol.json",
+      "original natural_split.jsonl",
+      "original tokenizer files",
+      "prepared JSONL files",
+      "CPU lexical baseline outputs"
+    ]
+  },
+  "editorial_omissions": []
+}

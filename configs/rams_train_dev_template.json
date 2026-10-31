@@ -1,0 +1,180 @@
+{
+  "schema_version": "rams-native-role-conditioned-span-pilot-v1",
+  "status": "DESIGN_FIXED_BEFORE_NEURAL_OUTPUTS_PENDING_PREPARATION_AND_CODE_AUDIT",
+  "stage": "TRAIN_DEV_PILOT_ONLY",
+  "task_definition": {
+    "dataset": "Official RAMS1.0c",
+    "source": "https://nlp.jhu.edu/rams/",
+    "local_archive": "Provided by the user to tools/create_rams_run.py",
+    "input": "Five-sentence event window, gold trigger span and event type, and one ontology-legal canonical argument role.",
+    "output": "Zero, one or two explicit argument-span entries in the provided event window for this role; empty prediction is allowed. Entries form a multiset: two ontology slots may legitimately identify the same span twice.",
+    "annotation_meaning": "RAMS records nearby explicit role fillers under its annotation rules. No annotated filler in the window is not a claim that the role has no real-world referent.",
+    "scope": "Argument extraction with a supplied trigger and event type. This is not trigger discovery, complete event extraction, empathy scoring, or a measure of humanlike understanding.",
+    "all_roles": "Enumerate every ontology-legal canonical role for each event, including roles with no annotated answer. Never build the main task only from present gold links.",
+    "canonical_roles": "Normalize full ontology slot IDs through the ontology mapping. Two participant slots mean two values of one participant role, not two distinct semantic roles.",
+    "role_capacity": "Use the audited ontology count of slots for each canonical role:493 event-role pairs have capacity1 and15 have capacity2; the maximum is2. No official gold query exceeds its capacity. Preserve duplicate entries rather than interpreting raw arg01/arg02 as different role semantics.",
+    "no_oracle_candidates": "ent_spans in the RAMS files are annotated gold argument spans. Do not supply them as candidate answers to the model. They may be used for target construction and explicitly labelled mechanistic analyses.",
+    "data_preservation": "Retain all official events and all gold link entries, including235 trigger-overlapping links across splits,34/6/7 repeated exact canonical links in TRAIN/DEV/TEST and250/28/23 zero-gold events. The full-task score must use the original complete gold Counter.",
+    "split": "Use official TRAIN and DEV for this pilot. TEST schema may be audited, but no TEST neural inference, threshold fitting, checkpoint comparison, or mechanistic selection occurs in this stage."
+  },
+  "models": {
+    "pretrained_path": "SET_BY_FRESH_RUN_LAUNCHER",
+    "architecture": "Unmodified DistilBERT encoder computation followed by a freshly initialized tokenwise Linear(hidden_size,4) span head: start/end logits for each of two unordered slots. No manually introduced context-only branch or gate.",
+    "initialization": "Seed17 before constructing the span head. Within seed, all three arms have byte-identical initial encoder/head weights; record hashes. The span head is not imported from an empathy model.",
+    "arms": {
+      "full": "Train all encoder parameters and the two-slot span head on role-conditioned questions.",
+      "frozen_encoder": "Keep pretrained encoder parameters fixed and in evaluation mode; train only the identically initialized span head. Use the same role-conditioned inputs and labels.",
+      "roleblind": "Train all encoder parameters and span head with all role-dependent query information removed. Gold trigger/type and the story remain. The encoded input for all roles of one event must be exactly identical."
+    },
+    "why_these_controls": "frozen_encoder is a matched-budget readout baseline for the contribution of updating the encoder. It is not an optimized linear-probe upper bound: failure with this head, learning rate and budget does not prove the pretrained representation lacks role information. roleblind checks that the task actually requires the requested role; its contradictory per-event role labels make it a sanity baseline, not a novel research finding by itself.",
+    "roleblind_leakage_control": "No role-specific wh-word, question description, token count, padding mask, position shift, capacity marker, or other role identifier may remain in the model input. Use a fixed query layout and a constant valid role slot/input mask for roleblind. Query/role-specific ontology capacity remains an output constraint and must also be reported as a retained schema prior.",
+    "no_manual_architecture_claim": "Interpretability will examine the encoder's learned hidden states and their native downstream effects; the fact that an input query is necessary is not itself a discovered circuit."
+  },
+  "input_preparation": {
+    "tokenizer": "Local distilbert-base-uncased tokenizer with exact word-to-subword alignment saved.",
+    "query_layout": "CLS + tokenize('role:') + role_slot8 + tokenize('event:') + event_slot32 + tokenize('trigger:') + trigger_slot16 + SEP + context + SEP. Local tokenizer framing lengths are expected2/2/2, making a64-token prefix and a fixed context start64. Save every field's token IDs, positions and attention mask in the manifest.",
+    "maximum_model_length": 512,
+    "field_slots": {
+      "role": 8,
+      "event_type": 32,
+      "trigger_surface": 16
+    },
+    "field_padding": "Real field subtokens have attention mask1; unused fixed-slot positions use PAD with mask0. Full and frozen_encoder use the same fields. For roleblind replace the entire eight-position role field by UNK with mask1 followed by seven PAD positions with mask0, independent of role; no role length or role-specific mask survives.",
+    "field_overflow": "Audit all required fields before training. If any exceeds its allocated slot, stop preparation, enlarge that slot globally and rebuild every arm before any neural output. Never truncate a role/type/trigger field. Record the resulting prefix length and context budget.",
+    "context_budget": "With the64-token prefix, context budget is447 subtokens, plus one final SEP. Trigger boundary markers [unused0]/[unused1] are part of this budget and are never valid answer endpoints.",
+    "word_boundaries": "Valid answer starts are first subwords of original words and valid answer ends are last subwords. Output spans map back to inclusive original word indices. Save each original word's sentence index: official RAMS scoring requires both endpoints of every predicted span to lie in the same sentence, and the audit confirms every gold argument obeys this constraint.",
+    "null": "Use the CLS position as the null start and end target for an empty slot.",
+    "long_windows": "Deterministic sliding windows cover all original context words, independent of gold argument locations. The nominal next-window start is128 subtokens after the current start; this is a START STEP, not HuggingFace overlap128. Choose a legal word boundary nearest that nominal start, require strict forward progress, and keep each window within the context budget. At budget447 nominal overlap is319 subtokens. Save actual boundaries for every window.",
+    "window_start_step_subtokens": 128,
+    "window_boundary_tie": "When two legal new starts are equally distant from old_start+128, choose the earlier boundary; a new start must still exceed old_start. End each window at the latest full-word boundary that fits. Do not create a gold-driven window.",
+    "local_targets": "Within a window, include every fully contained gold span entry for this role, including legitimate duplicate entries. Pad missing slots with null. A partial or out-of-window global answer is not a local positive, but it remains in the original global gold Counter and must be fully covered in at least one other window.",
+    "coverage_gate": "Preparation must verify that every original word is covered and every complete gold span entry is representable in at least one window. If any gold span lacks complete coverage, preparation fails and no training starts until the layout is repaired prospectively. Never drop that gold, silently ignore its example, or turn it into a global null.",
+    "span_length": "No extra max_span_subtokens128 limit. Every legal word-boundary start<=end inside one original sentence and one visible window is eligible. Prefix-max decoding resets at each original sentence boundary and evaluates the best such span in linear time; do not emit cross-sentence spans that the official scorer rejects.",
+    "pending_implementation_fields": [],
+    "freeze_requirement": "Independently validate the fixed preparation settings and hash protocol/data/schedules/code before starting the pilot. Save measured maximum field lengths, exact context budget, window boundaries and full-gold coverage. No model output may be used to choose preprocessing."
+  },
+  "two_slot_loss": {
+    "targets": "Represent a window-local role's gold multiset by up to two complete span entries; pad with CLS/CLS null targets. Preserve a duplicated same-span target in both slots. The slots are unordered.",
+    "formula": "L = (1/4) * min over the two permutations pi of sum over k in {0,1} [CE(start_logits_k, gold_start_pi(k)) + CE(end_logits_k, gold_end_pi(k))]. Then average L across the minibatch.",
+    "assignment": "Evaluate both assignments exactly; ties use the identity assignment. Start and end for a gold span stay together. Do not independently match starts and ends.",
+    "provenance": "Borrow unordered span assignment from PAIE's set-matching idea; this small DistilBERT two-slot head is an adaptation, not an exact PAIE replication or new algorithm."
+  },
+  "training": {
+    "seed": 17,
+    "epochs": 3,
+    "batch_size": 16,
+    "encoder_learning_rate": 3e-05,
+    "head_learning_rate": 3e-05,
+    "optimizer": "AdamW",
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "warmup_fraction": 0.1,
+    "schedule": "Linear warmup for10percent of planned optimizer updates followed by linear decay to0 at the end of epoch3.",
+    "precision": "BF16 training autocast; FP32 evaluation and stored logits.",
+    "examples": "Complete prepared TRAIN role-query examples, including null roles. Preserve all source links and use the same saved example order/minibatches across arms.",
+    "last_batch": "Keep the final incomplete batch; no drop_last.",
+    "evaluation": "Evaluate all three epochs on DEV and save every epoch checkpoint, all prediction scores, losses, gradient norms, parameter hashes and the complete DEV curve. Do not change training length from TEST results.",
+    "frozen_encoder_mode": "Encoder remains eval and no_grad for frozen_encoder. Record unchanged encoder hashes and changed head hashes. Full and roleblind use standard train-mode encoder dropout from the local config."
+  },
+  "decoding_and_selection": {
+    "slot_span_score": "For each slot choose the highest start_logit[s]+end_logit[e] over valid original-word boundaries with s<=e, both endpoints in the same original sentence, within the visible passage. Reset the cumulative best start at sentence boundaries. Do not allow query, structural, padding, mixed null/text or cross-sentence spans. This is a scorer-format constraint supported by all official gold spans, not a new gold-dependent length cutoff.",
+    "null_relative_score": "Subtract the same slot's start_logit[CLS]+end_logit[CLS] from the span score.",
+    "threshold_grid": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "threshold_rule": "Keep a slot's best proposed span only if its null-relative score is strictly greater than threshold. Do not deduplicate identical spans from the two slots. Merge overlapping-window evidence using the multiplicity rule below, then retain at most the ontology capacity1 or2 for this canonical role.",
+    "window_merge": "For each original-word span, sort that span's accepted slot scores within each window, highest first. Its global multiplicity is the maximum accepted multiplicity in any single window, not the sum across windows. For occurrence rank j, use the maximum j-th score across windows that have at least j occurrences. Then rank all resulting span occurrences globally by score and truncate to the ontology capacity. This preserves real duplicate slots while preventing overlapping windows from multiplying one prediction.",
+    "score_tie": "Break exact candidate-score ties by increasing original start index, then increasing end index, then slot index. Preserve the same rule in all arms and independent checks.",
+    "dev_checkpoint": "For each arm, select the epoch/threshold pair with highest complete-task DEV exact span-plus-role microF1. Ties: earliest epoch, then smallest absolute threshold, then smaller numeric threshold.",
+    "not_main_metric": "Positive-role-only span EM and all-query accuracy are diagnostics; neither may replace full-task span-plus-role microF1, because absent roles and multiple values matter."
+  },
+  "evaluation": {
+    "primary": "Official-style micro precision/recall/F1 of exact (event trigger, canonical role, original-word argument span) links over complete DEV events. Gold and predictions are Counters, not sets; true positives use multiset intersection, preserving repeated identical canonical links. All original events, null roles and complete gold entries are scored.",
+    "reference": "Use an independent canonical-link implementation and reconcile against the official RAMS scorer's normalization/setting. Record scorer version and all role-mapping assumptions.",
+    "secondary": [
+      "Argument identification microF1 without the role label",
+      "Positive-role span EM and token-overlapF1",
+      "Null precision and recall",
+      "Single- and two-value role recall",
+      "Same-sentence versus cross-sentence arguments",
+      "Per-role support counts and F1",
+      "Loss and raw/null-relative score diagnostics; no calibrated-probability claim"
+    ],
+    "uncertainty": "If reporting pilot uncertainty, bootstrap source-URL/source-connected groups, not role queries or event windows as independent examples. Preserve all dependent queries/windows from a source within each draw.",
+    "baseline_reporting": "Report full, frozen_encoder and roleblind selected checkpoints and all epoch curves; never silently omit the stronger baseline."
+  },
+  "pilot_decision": {
+    "status": "PROJECT_PLANNING_GATE_NOT_OFFICIAL_CS230_STANDARD",
+    "required_full_dev_micro_f1": 0.4,
+    "required_full_minus_roleblind_dev_micro_f1": 0.1,
+    "go": "Proceed to a separately frozen three-seed and held-out TEST experiment only if implementation/data audits pass and BOTH numeric criteria hold on complete DEV scoring. Frozen-encoder comparison is reported even if unfavourable.",
+    "stop_or_revise": "If either criterion fails, retain the failure and inspect label alignment, null balance, loss curves and established stronger extraction methods using TRAIN/DEV only. Do not inspect TEST to choose a rescue method or reduce thresholds retrospectively.",
+    "meaning": "Passing establishes a trainable, role-sensitive task/model for mechanism work. It does not establish a mechanism, publication, high grade, or humanlike role understanding."
+  },
+  "proposed_causal_followup_not_yet_executable": {
+    "status": "PROPOSED_ONLY_RUN_AFTER_CAPABILITY_GATE_AND_SEPARATE_FREEZE",
+    "natural_pairs": "Same original event passage and trigger; two different canonical ontology roles, each with exactly one human-annotated argument, whose gold spans are distinct and nonoverlapping. Keep original story unchanged. The two role questions have two independently valid gold answers.",
+    "scope": "This is a task-question switch, not an invented counterfactual story or a claim that changing real-world roles preserves gold. Pair eligibility uses annotations and alignment only, not favourable model predictions.",
+    "sites": [
+      "Role-dependent query positions",
+      "Recipient gold-argument positions",
+      "Donor gold-argument positions",
+      "Union of the two argument spans",
+      "Matched-count control passage positions"
+    ],
+    "operation": "Cache the native layer states for both role questions. In each direction replace selected recipient states with aligned donor states, then continue the original remaining encoder layers and span head. Do not alter weights.",
+    "layers": "Report all encoder layers. Embedding-level query replacement and final output-layer/span copying are sanity/endpoints; neither qualifies as the principal mechanistic discovery. Stronger claims require selective effects at internal layers with remaining computation.",
+    "controls": [
+      "Self-patching and unmodified replay",
+      "Restore the captured recipient state",
+      "Equal-count non-answer passage positions",
+      "Fixed-seed random directions matched to intervention norm at the same sites",
+      "Both role-switch directions",
+      "Natural complete donor-question forward as reference"
+    ],
+    "alignment": "Validate unchanged passage IDs, word boundaries and positions between paired questions. Fixed positions alone do not make attention masks equal: initially restrict causal role pairs to equal role-subtoken count so the active role-slot mask also agrees, and report coverage. Never silently patch different positions because question lengths differ. Record selected positions and per-example perturbation norms.",
+    "span_score": "For a specific span a, S(a)=max over slots k of [start_k[a_start]+end_k[a_end]-start_k[CLS]-end_k[CLS]]. This uses the same null-relative span scores as decoding; output slots have no fixed semantic roles.",
+    "margin": "For recipient answerA and donor answerB, M=S(B)-S(A). Report M_after-M_recipient, natural donorM and recipientM without dividing by a possibly near-zero donor-minus-recipient gap.",
+    "other_outcomes": "Donor-answer extraction rate, recipient-answer retention rate, full output-multiset agreement with the natural donor run, and targeted-minus-matched-control effects. A score shift alone is weaker than faithful donor behavior.",
+    "coverage": "Report all eligible pairs and both directions; additionally report the subset where both natural questions are answered correctly, its counts and fraction. Do not replace the main task with the favourable subset.",
+    "selection": "Use TRAIN/DEV to choose any primary sites/layers or intervention strengths; freeze those choices before any TEST neural output. Whole layer curves can be reported descriptively without claiming every point is confirmatory. Specify multiplicity handling in the followup protocol.",
+    "statistics": "Paired bootstrap over source URL/source-connected groups; keep both questions, directions and all event windows from the same source together.",
+    "interpretation": "A selective internal effect can show that query-dependent state at a site causally affects role-conditioned answer selection. It does not isolate a unique semantic role variable: lexical query identity, type cues and other information can be carried together. A failed partial patch does not show that a layer lacks role information: unpatched recipient states, distributed/redundant information or off-distribution state combinations may block the effect. Report these asymmetric limits when describing positive and null intervention results.",
+    "remaining_controls_for_stronger_claim": "Cross-role paraphrase generalization, comparable-type role contrasts, and held-out event/role combinations can distinguish abstract selection from query-word or answer-type shortcuts. These are future tests, not assumed completed.",
+    "cross_story_enhancement": {
+      "status": "PROPOSED_ONLY_NOT_PART_OF_FIRST_GPU_PILOT",
+      "question": "Does a query-state intervention transfer which role to select while letting the recipient model find the corresponding argument in its own story?",
+      "construction": "Recipient story B has existing single nonoverlapping human-labelled answers for roleA and roleB. Run it naturally with roleA. Obtain a donor roleB query state from a different story A, preferably the same event type and always a different source URL. Patch only aligned role-query positions at an internal encoder layer. The target is story B's annotated roleB answer, never story A's argument span.",
+      "donor_selection": "Before any mechanistic output, fix TRAIN/DEV donor pools, source exclusion, same-type preference, equal role-token-length constraints and a deterministic seed/order. Require donor argument surface text to differ from the recipient roleB answer. Report eligibility, unavailable donors and selected donor IDs. Later TEST donors and selection must be frozen separately without optimizing on TEST neural results.",
+      "same_role_control": "Patch a different story's roleA query state into the recipient roleA run at the identical site/layer; the recipient roleA answer should be retained. Compare this with cross-role and same-story interventions, all directions and all internal layers.",
+      "outcomes": "Change in recipient-story roleB-versus-roleA margin, roleB extraction rate, roleA retention, and targeted-minus-same-role-donor effects. Group uncertainty by all dependent donor/recipient sources or use a fixed donor pool and state that confidence intervals condition on that pool.",
+      "answer_copy_limit": "An extractive head cannot output a donor name absent from the recipient passage. A zero donor-name copy rate in such cases is structurally guaranteed and is not evidence against answer copying. Report copy opportunity separately; any copy-rate diagnostic is meaningful only where the donor surface is an available recipient span, with the ambiguity of string matching disclosed.",
+      "interpretation_limit": "Successful cross-story effects improve on copying a same-story answer state, but query states can still carry lexical/schema cues or donor-specific information. It is not proof of an abstract humanlike role variable. Learned low-rank/DAS interventions, if later attempted, need independent TRAIN/DEV fitting and held-out evaluation and are not predeclared successes."
+    }
+  },
+  "literature_and_novelty": {
+    "method_source_eeqa": "https://aclanthology.org/2020.emnlp-main.49/",
+    "method_source_assignment": "https://aclanthology.org/2022.acl-long.466/",
+    "rams_source": "https://aclanthology.org/2020.acl-main.718/",
+    "nearest_rams_interpretability": "https://aclanthology.org/2020.blackboxnlp-1.1/",
+    "nearest_qa_layerwise": "https://arxiv.org/abs/1909.04925",
+    "patching_methodology": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html",
+    "prior_overlap": "BERTering RAMS already probes attention heads for event arguments, including cross-sentence and lexical controls. Earlier QA research already studies layerwise hidden representations and question/answer processing stages. QA-based EAE and multi-argument matching are established methods.",
+    "possible_increment": "Use naturally co-annotated role questions for the same event to test bidirectional causal effects in an actually trained native encoder, separating query-state effects from argument-state effects and comparing training conditions. Cross-story query-state transfer with recipient-story targets and same-role controls is a proposed stronger test. Whether any of these yields a reproducible new insight is unknown before experiments.",
+    "novelty_rating": "Algorithm novelty low; dataset/task novelty low; potential controlled mechanistic analysis increment modest and result-dependent. No first-ever claim from this bounded literature search.",
+    "advance_over_previous_manual_branch": "The sites are states within the original encoder's computation, and the contrast has two existing human-labelled answers in one unchanged story. No artificial branch is built merely to make its removal measurable. This improves question definition and intervention relevance, but does not make every patching result informative automatically."
+  },
+  "cs230_alignment": {
+    "official_source": "https://cs230.stanford.edu/project/",
+    "assessment": "Full and roleblind involve substantive encoder training on a real labelled extraction task. Mature methods plus component analysis fit a permitted course route. Technical quality still requires meaningful baselines, held-out evaluation, error analysis and student-owned interpretation; training counts or pilot thresholds do not guarantee a grade.",
+    "report_boundary": "This protocol is research assistance. It is not a complete student report or a claim that the project is already successfully validated."
+  },
+  "primary_question": "How do role-query states control argument selection within a fixed event and story?",
+  "export_notice": "Template for a fresh TRAIN/DEV run; not the original locked historical protocol."
+}

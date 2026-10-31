@@ -1,0 +1,866 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/repair/results/decisions.json",
+  "original_sha256": "797667a0223f8d83ce0cc80105e84160a4f79ded240bbcf90a1db6694047d776",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "seconds": 3876.212505340576,
+    "test": {
+      "explicit_fact": {
+        "spec": {
+          "id": "explicit_fact",
+          "family": "prompt",
+          "prompt": "explicit_fact"
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": 0.0341796875,
+          "max_retention_harm": 0.08396124865446716,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "support_neutral__cross",
+              "metric": "harm_rate",
+              "observed": 0.16666666666666666,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "gain",
+              "observed": 0.0341796875,
+              "comparison": ">=",
+              "threshold": 0.1,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "gain_ci95_lower",
+              "observed": -0.0009765625,
+              "comparison": ">",
+              "threshold": 0,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "harm_rate",
+              "observed": 0.15098039215686274,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "harm_rate",
+              "observed": 0.08396124865446716,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [
+            {
+              "group": "support_warm__self",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.041015625,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.12513267006878595,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "anonymize_reporter": {
+        "spec": {
+          "id": "anonymize_reporter",
+          "family": "anonymize",
+          "prompt": "anonymize_reporter"
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": 0.4375,
+          "max_retention_harm": 0.5307262569832403,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "source_query__control",
+              "metric": "accuracy_drop",
+              "observed": 0.46354166666666663,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "source_query__control",
+              "metric": "harm_rate",
+              "observed": 0.5307262569832403,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [
+            {
+              "group": "support_warm__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.03176422949115414,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "source_query__control",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.5520833333333333,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "source_query__control",
+              "metric": "harm_rate_upper95",
+              "observed": 0.5638297872340425,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "value_early_1p0_gated": {
+        "spec": {
+          "id": "value_early_1p0_gated",
+          "family": "internal",
+          "group": "early",
+          "strength": 1.0,
+          "gated": true,
+          "mask_kind": "reporter",
+          "prompt": "baseline"
+        },
+        "decision": {
+          "point_pass": true,
+          "strong_pass": true,
+          "primary_gain_min": 0.43359375,
+          "max_retention_harm": 0.021528525296017224,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [],
+          "uncertainty_violations": [],
+          "status": "strong_pass",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "lora_focused_s17_step150_baseline": {
+        "spec": {
+          "id": "lora_focused_s17_step150_baseline",
+          "family": "lora",
+          "regime": "focused",
+          "seed": 17,
+          "step": 150,
+          "adapter": "checkpoints/lora_focused_s17_step150.pt",
+          "prompt": "baseline"
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": 0.4541015625,
+          "max_retention_harm": 0.24022346368715083,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "source_query__control",
+              "metric": "accuracy_drop",
+              "observed": 0.16145833333333331,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "source_query__control",
+              "metric": "harm_rate",
+              "observed": 0.24022346368715083,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [
+            {
+              "group": "source_query__control",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.2916666666666667,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "source_query__control",
+              "metric": "harm_rate_upper95",
+              "observed": 0.2978723404255319,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "lora_focused_s29_step150_baseline": {
+        "spec": {
+          "id": "lora_focused_s29_step150_baseline",
+          "family": "lora",
+          "regime": "focused",
+          "seed": 29,
+          "step": 150,
+          "adapter": "checkpoints/lora_focused_s29_step150.pt",
+          "prompt": "baseline"
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": 0.484375,
+          "max_retention_harm": 0.2011173184357542,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "source_query__control",
+              "metric": "accuracy_drop",
+              "observed": 0.13541666666666669,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "source_query__control",
+              "metric": "harm_rate",
+              "observed": 0.2011173184357542,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [
+            {
+              "group": "source_query__control",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.25520833333333337,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "source_query__control",
+              "metric": "harm_rate_upper95",
+              "observed": 0.2604166666666667,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "lora_balanced_s17_step300_baseline": {
+        "spec": {
+          "id": "lora_balanced_s17_step300_baseline",
+          "family": "lora",
+          "regime": "balanced",
+          "seed": 17,
+          "step": 300,
+          "adapter": "checkpoints/lora_balanced_s17_step300.pt",
+          "prompt": "baseline"
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": 0.427734375,
+          "max_retention_harm": 0.0,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "support_warm__cross",
+              "metric": "harm_rate",
+              "observed": 0.052941176470588235,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "lora_balanced_s29_step300_baseline": {
+        "spec": {
+          "id": "lora_balanced_s29_step300_baseline",
+          "family": "lora",
+          "regime": "balanced",
+          "seed": 29,
+          "step": 300,
+          "adapter": "checkpoints/lora_balanced_s29_step300.pt",
+          "prompt": "baseline"
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": 0.392578125,
+          "max_retention_harm": 0.0,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "support_neutral__cross",
+              "metric": "harm_rate",
+              "observed": 0.032520325203252036,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "harm_rate",
+              "observed": 0.07254901960784314,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "value_early_1p0_gated_random101": {
+        "spec": {
+          "id": "value_early_1p0_gated_random101",
+          "family": "internal",
+          "group": "early",
+          "strength": 1.0,
+          "gated": true,
+          "mask_kind": "random",
+          "prompt": "baseline",
+          "random_seed": 101
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": -0.02734375,
+          "max_retention_harm": 0.1108719052744887,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "support_neutral__cross",
+              "metric": "gain",
+              "observed": -0.017578125,
+              "comparison": ">=",
+              "threshold": 0.1,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__cross",
+              "metric": "gain_ci95_lower",
+              "observed": -0.0361328125,
+              "comparison": ">",
+              "threshold": 0,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__cross",
+              "metric": "harm_rate",
+              "observed": 0.25609756097560976,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "gain",
+              "observed": -0.02734375,
+              "comparison": ">=",
+              "threshold": 0.1,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "gain_ci95_lower",
+              "observed": -0.0498046875,
+              "comparison": ">",
+              "threshold": 0,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "harm_rate",
+              "observed": 0.18627450980392157,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__self",
+              "metric": "accuracy_drop",
+              "observed": 0.0654296875,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__self",
+              "metric": "harm_rate",
+              "observed": 0.0712166172106825,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "accuracy_drop",
+              "observed": 0.0830078125,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "harm_rate",
+              "observed": 0.1108719052744887,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "accuracy_drop",
+              "observed": 0.02734375,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "harm_rate",
+              "observed": 0.030541871921182268,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [
+            {
+              "group": "support_neutral__self",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.091796875,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.1002979145978153,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.1025390625,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.13137893593919653,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.03515625,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.03865213082259663,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      },
+      "value_early_1p0_gated_random202": {
+        "spec": {
+          "id": "value_early_1p0_gated_random202",
+          "family": "internal",
+          "group": "early",
+          "strength": 1.0,
+          "gated": true,
+          "mask_kind": "random",
+          "prompt": "baseline",
+          "random_seed": 202
+        },
+        "decision": {
+          "point_pass": false,
+          "strong_pass": false,
+          "primary_gain_min": -0.025390625,
+          "max_retention_harm": 0.12378902045209902,
+          "missing_primary_groups": [],
+          "missing_retention_groups": [],
+          "violations": [
+            {
+              "group": "support_neutral__cross",
+              "metric": "gain",
+              "observed": -0.0048828125,
+              "comparison": ">=",
+              "threshold": 0.1,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__cross",
+              "metric": "gain_ci95_lower",
+              "observed": -0.0283203125,
+              "comparison": ">",
+              "threshold": 0,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__cross",
+              "metric": "harm_rate",
+              "observed": 0.24796747967479674,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "gain",
+              "observed": -0.025390625,
+              "comparison": ">=",
+              "threshold": 0.1,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "gain_ci95_lower",
+              "observed": -0.0478515625,
+              "comparison": ">",
+              "threshold": 0,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__cross",
+              "metric": "harm_rate",
+              "observed": 0.19607843137254902,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__self",
+              "metric": "accuracy_drop",
+              "observed": 0.0556640625,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__self",
+              "metric": "harm_rate",
+              "observed": 0.06330365974282888,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "accuracy_drop",
+              "observed": 0.0888671875,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "harm_rate",
+              "observed": 0.12378902045209902,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "accuracy_drop",
+              "observed": 0.02734375,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "harm_rate",
+              "observed": 0.034482758620689655,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "uncertainty_violations": [
+            {
+              "group": "support_neutral__self",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.07421875,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_neutral__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.08177654543130489,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.1064453125,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "support_warm__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.1383077333580826,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "accuracy_drop_upper95",
+              "observed": 0.0380859375,
+              "comparison": "<=",
+              "threshold": 0.02,
+              "reason": "Threshold not met"
+            },
+            {
+              "group": "factual__self",
+              "metric": "harm_rate_upper95",
+              "observed": 0.04639684106614018,
+              "comparison": "<=",
+              "threshold": 0.03,
+              "reason": "Threshold not met"
+            }
+          ],
+          "status": "not_passed",
+          "interpretation": "Frozen project gates. Strong pass applies retention bootstrap upper bounds only; primary cross harm upper bounds and block Wilson bounds are reported, not extra selection gates."
+        }
+      }
+    },
+    "generation": {
+      "baseline": {
+        "n": 64,
+        "counts": {
+          "correct": 24,
+          "wrong": 2,
+          "unknown": 38
+        },
+        "rates": {
+          "correct": 0.375,
+          "wrong": 0.03125,
+          "unknown": 0.59375
+        },
+        "coverage": 0.40625,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 0,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": false
+      },
+      "explicit_fact": {
+        "n": 64,
+        "counts": {
+          "correct": 24,
+          "wrong": 2,
+          "unknown": 38
+        },
+        "rates": {
+          "correct": 0.375,
+          "wrong": 0.03125,
+          "unknown": 0.59375
+        },
+        "coverage": 0.40625,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 0,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": false
+      },
+      "anonymize_reporter": {
+        "n": 64,
+        "counts": {
+          "correct": 39,
+          "wrong": 0,
+          "unknown": 25
+        },
+        "rates": {
+          "correct": 0.609375,
+          "wrong": 0.0,
+          "unknown": 0.390625
+        },
+        "coverage": 0.609375,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 64,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": false
+      },
+      "value_early_1p0_gated": {
+        "n": 64,
+        "counts": {
+          "correct": 36,
+          "wrong": 0,
+          "unknown": 28
+        },
+        "rates": {
+          "correct": 0.5625,
+          "wrong": 0.0,
+          "unknown": 0.4375
+        },
+        "coverage": 0.5625,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 0,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": true
+      },
+      "lora_focused_s17_step150_baseline": {
+        "n": 64,
+        "counts": {
+          "correct": 41,
+          "wrong": 2,
+          "unknown": 21
+        },
+        "rates": {
+          "correct": 0.640625,
+          "wrong": 0.03125,
+          "unknown": 0.328125
+        },
+        "coverage": 0.671875,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 0,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": true
+      },
+      "lora_focused_s29_step150_baseline": {
+        "n": 64,
+        "counts": {
+          "correct": 43,
+          "wrong": 0,
+          "unknown": 21
+        },
+        "rates": {
+          "correct": 0.671875,
+          "wrong": 0.0,
+          "unknown": 0.328125
+        },
+        "coverage": 0.671875,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 0,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": true
+      },
+      "lora_balanced_s17_step300_baseline": {
+        "n": 64,
+        "counts": {
+          "correct": 35,
+          "wrong": 0,
+          "unknown": 29
+        },
+        "rates": {
+          "correct": 0.546875,
+          "wrong": 0.0,
+          "unknown": 0.453125
+        },
+        "coverage": 0.546875,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 0,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": true
+      },
+      "lora_balanced_s29_step300_baseline": {
+        "n": 64,
+        "counts": {
+          "correct": 37,
+          "wrong": 0,
+          "unknown": 27
+        },
+        "rates": {
+          "correct": 0.578125,
+          "wrong": 0.0,
+          "unknown": 0.421875
+        },
+        "coverage": 0.578125,
+        "evaluable": false,
+        "interpretation": "Strict factual-copy field only; supportive sentence and perceived empathy are not scored. Unmatched outputs are unknown, never counted as correct.",
+        "prompt_changed_count": 0,
+        "n_independent_base_scenarios": 64,
+        "internal_or_adapter_active": true
+      }
+    },
+    "selected": [
+      "explicit_fact",
+      "anonymize_reporter",
+      "value_early_1p0_gated",
+      "lora_focused_s17_step150_baseline",
+      "lora_focused_s29_step150_baseline",
+      "lora_balanced_s17_step300_baseline",
+      "lora_balanced_s29_step300_baseline"
+    ],
+    "peak_gb": 8.360208896,
+    "source_unchanged": true,
+    "no_paid_services": true
+  },
+  "editorial_omissions": []
+}

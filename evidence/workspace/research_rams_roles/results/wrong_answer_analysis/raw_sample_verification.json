@@ -1,0 +1,101 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/wrong_answer_analysis/raw_sample_verification.json",
+  "original_sha256": "0ab6b992e27083de3900de7caf3ccaf46ac210abb28c0cf97d6bd13f6f272f42",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": 2526,
+    "datasets": {
+      "cross_story_dev_seed_17": {
+        "fixed_directed_cases": 16,
+        "complete_condition_Counters_checked": 144,
+        "status": "PASS"
+      },
+      "cross_story_test_seed_17": {
+        "fixed_directed_cases": 16,
+        "complete_condition_Counters_checked": 144,
+        "status": "PASS"
+      },
+      "cross_story_test_seed_29": {
+        "fixed_directed_cases": 16,
+        "complete_condition_Counters_checked": 144,
+        "status": "PASS"
+      },
+      "cross_story_test_seed_43": {
+        "fixed_directed_cases": 16,
+        "complete_condition_Counters_checked": 144,
+        "status": "PASS"
+      },
+      "native_test_seed_17": {
+        "fixed_directed_cases": 16,
+        "complete_condition_Counters_checked": 144,
+        "status": "PASS"
+      },
+      "native_test_seed_29": {
+        "fixed_directed_cases": 16,
+        "complete_condition_Counters_checked": 144,
+        "status": "PASS"
+      },
+      "native_test_seed_43": {
+        "fixed_directed_cases": 16,
+        "complete_condition_Counters_checked": 144,
+        "status": "PASS"
+      }
+    },
+    "input_sha256": {
+      "${WORKSPACE}\\research_rams_roles\\wrong_answer_analysis.py": "c295ccfe85217abb79cf342ceafd3a19a0150d5119f2a295894999543374e81c",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_dev_seed_17.json": "c36fbc58aa34b39ba7487d46ddab6b2eacb21312c2b2af568c6e97cc1f8a603a",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\raw\\batch_00000.json": "19416ac009b3a60b38b451612f73d3e59f3df35b6712f1fb2fdd90d3b260d30d",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\raw\\batch_00000.npz": "dc6db68b729dc72067551f0c896290162cc87046587a2effbc0f9da907fbd31c",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\pairs.jsonl": "32ad18b03c31686dad41b0382733ba9ed452eb4e8010536d1a4a871e693d2796",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_dev_seed_17_cases.jsonl": "69c08cc754dff0144c7e382777a43063aec5e6b3817de1b8ccc6453f8f75f476",
+      "${WORKSPACE}\\research_rams_roles\\data\\encoded_dev.npz": "e0842073789bfc9bcb34774388d63877df3c8b1c9c249b7f99555adb2e2bad73",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\execution.json": "8304cfb1eaec10c9830d069af15612f51b66185205fbee7ee5e3e96affe4e313",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_test_seed_17.json": "a3e1733c0acb2fa65673a14893047e026ccdb1aeff3e1fbbce333f1ee313bab8",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_17\\raw\\batch_00000.json": "e88ec41f6c643f7396abd74525974f11804914fddd3dd8b1b41f4a2bb2fbb1cb",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_17\\raw\\batch_00000.npz": "d11f0b2cb5618980aff8426427d1151deb3326261e19a7baaeee426952241812",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\pairs.jsonl": "4ad277840da840a6468e238b242d2b8114b4673c67be3054c3abb866a3d11459",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_test_seed_17_cases.jsonl": "86fed2b2add9804d0824868b0aa2ec4985379e352e628dfc27d8292a02621b00",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\encoded_test.npz": "89252407a3273c9426dc71477e686a980185fcb3c00747e246748ce8cedff7d5",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_17\\execution.json": "2ba0efcfeaf44d6c981c4a8e6f726a6a7e3870770bcb8775eff79705718bf34d",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_test_seed_29.json": "f49d8e23646161261484a4db5a7d5f917677dc909c30cb298af20548ea96fc84",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_29\\raw\\batch_00000.json": "ee85f90f89be0c5a6391cfb30926d9b52bbe8c66243a7c99e409fbaea8589ea2",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_29\\raw\\batch_00000.npz": "98e89277570e3fce794eec99b9eb01ed557f01d242c1d75204d185dfc9b12af6",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_test_seed_29_cases.jsonl": "33209ba54293105133fef6bb82c8f73e9684da733a55f7544da55b6926e842c8",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_29\\execution.json": "33f086f7924af01abe2845409ae44d9bb1f820a30d00a12a5debe60e732c3aff",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_test_seed_43.json": "2a049b25a0744c9e77ca09dc253f3abe95a89b34f021fb07de012cf0f34c5502",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_43\\raw\\batch_00000.json": "2f91272a9629252ddb726799e2acc513a7d17d608213995e0df26cef76d4a06d",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_43\\raw\\batch_00000.npz": "cbad6266ebd4aeb60b712ba92dcc9c829cf388149b4edf1d573e8b0d5e8ea251",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\cross_story_test_seed_43_cases.jsonl": "b685a92ee70afcf3c0d65c1291ea1b468dadb34bd2d5389fcdb59446d6a0d4a3",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\seed_43\\execution.json": "e72e6572b0e3041cf09268ab461b17411ef600ce1ddd5aad1d8cbb87af3773b3",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\native_test_seed_17.json": "467d99cea5e90ea84afb080b1664b3021d12c700d2faf50e292134a00239b5a0",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_17\\raw\\batch_00000.json": "985a02b337670e14c104a2b0bf3d4fef407000474d1d266f0eb9bafafbacbc6b",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_17\\raw\\batch_00000.npz": "65e61575460a0e6b8a50fa316719a67df88e44585cb4846e21911f92d5f958c1",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\pairs.jsonl": "96e93135485b4afde9e08d23db7e8e51d0b0b530a5070ceb23a3b238bcfdd0be",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\native_test_seed_17_cases.jsonl": "68e76c7707c698723edaba5b4b9e9bef1acc188d3cdead71f5006125aeaea904",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_17\\execution.json": "83d4a9aafed46f1bb6b9b0962ef0456e40a0dc3f33d694179255d58d9edf829f",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\native_test_seed_29.json": "ca367c4a153e73db16f8010c7d5cf4e06871569c2de0244dffbce8484a795aba",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_29\\raw\\batch_00000.json": "6cfaff7957315de403a2751ac0631c3072d30311a08691ea803b1e4d76a387fd",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_29\\raw\\batch_00000.npz": "62141d7e110357bb6a640a9e95f282c8e23bee829b04dafb695b7b29e490fa45",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\native_test_seed_29_cases.jsonl": "2b3136e0bf6a6a0b4aa9d9fe899cee606dfb831f5af112fb65daa3d1a1b396bd",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_29\\execution.json": "ca1843d9a5d2184e9dce7c5928614c6efbe2be4006abad73ef730047693a0f9b",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\native_test_seed_43.json": "325fba482bc76961482ebacff5e04e6eff6b45c19383ca9eadb264414340de7d",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_43\\raw\\batch_00000.json": "2418491f11add727f42658d88c017d165e24caa952aa0754f4ec99fbfafe5ed0",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_43\\raw\\batch_00000.npz": "fd0a17e1024da738725ca1cbf2017c25303f1f4fd6ac92c3046096a6f5b2a993",
+      "${WORKSPACE}\\research_rams_roles\\results\\wrong_answer_analysis\\native_test_seed_43_cases.jsonl": "100442e69a274431d7df29e89ca6b0e5be381e2a7dec908c3733017ae5ab6527",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\seed_43\\execution.json": "818bfb4c4a208e6e8b9dbb80ffdd5f825d40cc58ec5bc6b59e7ca19cc5163bc5"
+    },
+    "selection": "Fixed first16 original cases, all nine conditions at frozen layer2; no correctness or effect filtering.",
+    "method": "Independent exhaustive enumeration of every valid same-sentence start/end pair for each slot, original DEV threshold, complete Counter comparison and fresh indicator reconstruction.",
+    "runtime": {
+      "device": "CPU",
+      "model_forward": false,
+      "GPU_used": false,
+      "production_modules_imported": false
+    },
+    "timestamp_utc": "2026-10-31T09:37:12.109941+00:00"
+  },
+  "editorial_omissions": []
+}

@@ -1,0 +1,597 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_design2/external/dream/results/summary.json",
+  "original_sha256": "318171832fb6ab642b8ede759c70f954a1b5a9f370269d7ca454ec060a0e1145",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "complete": true,
+    "protocol_sha256": "6dec339f54202689e9d7411b95f69376ed3955b0e8846fe5899a8fab27e53443",
+    "primary_integrity_sha256": "188314f54680b449a9f718014e7009c9b2f0128fdbb97d54e2c2e5e98dbb23ef",
+    "models": {
+      "base": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9073983341499265,
+          "ci95": [
+            0.8947361855236895,
+            0.9195249246829679
+          ],
+          "numerator": 1852.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.005389514943655071,
+          "ci95": [
+            0.0024557354276603088,
+            0.008810788526829939
+          ],
+          "numerator": 11.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0004899559039686428,
+          "ci95": [
+            0.0,
+            0.001509813789632612
+          ],
+          "numerator": 1.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9942345227306961,
+          "ci95": [
+            0.9913436834437361,
+            0.9967696143555772
+          ],
+          "numerator": 2029.2326608933508,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "main_only_s17": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9093581577658011,
+          "ci95": [
+            0.8968964233864896,
+            0.9216154964559061
+          ],
+          "numerator": 1856.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.0019598236158745713,
+          "ci95": [
+            -0.0040222735619927725,
+            0.008378511582060127
+          ],
+          "numerator": 4.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.009719222462203024,
+          "ci95": [
+            0.005509338979277507,
+            0.014316634194304236
+          ],
+          "numerator": 18.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0039196472317491425,
+          "ci95": [
+            0.001466992665036675,
+            0.00677650572323547
+          ],
+          "numerator": 8.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9999227502485049,
+          "ci95": [
+            0.9998539863224389,
+            0.9999700095973492
+          ],
+          "numerator": 2040.8423332571983,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "generic_s17": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9093581577658011,
+          "ci95": [
+            0.897008887083178,
+            0.9216871109377093
+          ],
+          "numerator": 1856.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.0019598236158745713,
+          "ci95": [
+            -0.004388156877668241,
+            0.0087890625
+          ],
+          "numerator": 4.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.01079913606911447,
+          "ci95": [
+            0.006423896941304251,
+            0.015581562141451944
+          ],
+          "numerator": 20.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0019598236158745713,
+          "ci95": [
+            0.0004807692307692308,
+            0.004016064257028112
+          ],
+          "numerator": 4.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9999364661796604,
+          "ci95": [
+            0.999880716987788,
+            0.9999753085356318
+          ],
+          "numerator": 2040.8703274726868,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "order_s17": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9098481136697697,
+          "ci95": [
+            0.8975867348776885,
+            0.9222547878313365
+          ],
+          "numerator": 1857.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.002449779519843214,
+          "ci95": [
+            -0.004024347699097813,
+            0.009318407587856233
+          ],
+          "numerator": 5.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.012419006479481642,
+          "ci95": [
+            0.007666926850557926,
+            0.0175350113644114
+          ],
+          "numerator": 23.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0019598236158745713,
+          "ci95": [
+            0.0004786922155469181,
+            0.003986048829098156
+          ],
+          "numerator": 4.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9999713094020696,
+          "ci95": [
+            0.9999247857080509,
+            0.9999960660712115
+          ],
+          "numerator": 2040.941442489624,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "source_s17": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9088682018618325,
+          "ci95": [
+            0.8962885905105473,
+            0.9210659346372985
+          ],
+          "numerator": 1855.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.0014698677119059284,
+          "ci95": [
+            -0.005888125613346418,
+            0.00872093023255814
+          ],
+          "numerator": 3.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.01511879049676026,
+          "ci95": [
+            0.009900861179867987,
+            0.020778084703814103
+          ],
+          "numerator": 28.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.002449779519843214,
+          "ci95": [
+            0.0004916360447333899,
+            0.0048333696937981185
+          ],
+          "numerator": 5.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9999983716922202,
+          "ci95": [
+            0.9999969304428211,
+            0.9999993039912779
+          ],
+          "numerator": 2040.9966766238213,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "main_only_s29": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9069083782459578,
+          "ci95": [
+            0.8944796662070534,
+            0.9193316328959269
+          ],
+          "numerator": 1851.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": -0.0004899559039686428,
+          "ci95": [
+            -0.005885310055488148,
+            0.004911712092849842
+          ],
+          "numerator": -1.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.008639308855291577,
+          "ci95": [
+            0.004720523222891125,
+            0.013079019073569483
+          ],
+          "numerator": 16.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0019598236158745713,
+          "ci95": [
+            0.00047938638542665386,
+            0.004050684211201313
+          ],
+          "numerator": 4.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9974279987467439,
+          "ci95": [
+            0.9957801376972495,
+            0.99876326217109
+          ],
+          "numerator": 2035.7505454421043,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "generic_s29": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9083782459578638,
+          "ci95": [
+            0.8959034214937829,
+            0.9206834425641055
+          ],
+          "numerator": 1854.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.0009799118079372856,
+          "ci95": [
+            -0.004529555460619975,
+            0.006416663619855458
+          ],
+          "numerator": 2.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.008099352051835854,
+          "ci95": [
+            0.004280306606810242,
+            0.012379737103361889
+          ],
+          "numerator": 15.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0034296913277804997,
+          "ci95": [
+            0.0009984897902647028,
+            0.006265060240963855
+          ],
+          "numerator": 7.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0004899559039686428,
+          "ci95": [
+            0.0,
+            0.0015083145934430108
+          ],
+          "numerator": 1.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9959500359589419,
+          "ci95": [
+            0.9937089759905262,
+            0.9978410800310834
+          ],
+          "numerator": 2032.7340233922005,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "order_s29": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9098481136697697,
+          "ci95": [
+            0.8976254403424166,
+            0.9219931303472572
+          ],
+          "numerator": 1857.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.002449779519843214,
+          "ci95": [
+            -0.002448579823702253,
+            0.007491246538019851
+          ],
+          "numerator": 5.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.005939524838012959,
+          "ci95": [
+            0.0026924785801607162,
+            0.009625668449197862
+          ],
+          "numerator": 11.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0004899559039686428,
+          "ci95": [
+            0.0,
+            0.0015060240963855422
+          ],
+          "numerator": 1.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0014698677119059284,
+          "ci95": [
+            0.0,
+            0.0033734939759036144
+          ],
+          "numerator": 3.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9993151112084059,
+          "ci95": [
+            0.9984223274685311,
+            0.9998806054629354
+          ],
+          "numerator": 2039.6021419763565,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      },
+      "source_s29": {
+        "rows": 2041,
+        "dialogues": 1287,
+        "accuracy": {
+          "estimate": 0.9181773640372366,
+          "ci95": [
+            0.9060958865040173,
+            0.9300147856086742
+          ],
+          "numerator": 1874.0,
+          "denominator": 2041.0
+        },
+        "gain_vs_base": {
+          "estimate": 0.010779029887310143,
+          "ci95": [
+            0.003902391456874101,
+            0.017658930373360242
+          ],
+          "numerator": 22.0,
+          "denominator": 2041.0
+        },
+        "harm": {
+          "estimate": 0.008099352051835854,
+          "ci95": [
+            0.004326604592694371,
+            0.01253284350433215
+          ],
+          "numerator": 15.0,
+          "denominator": 1852.0
+        },
+        "invalid": {
+          "estimate": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "numerator": 0.0,
+          "denominator": 2041.0
+        },
+        "tie": {
+          "estimate": 0.0009799118079372856,
+          "ci95": [
+            0.0,
+            0.0024826216484607746
+          ],
+          "numerator": 2.0,
+          "denominator": 2041.0
+        },
+        "abc_mass": {
+          "estimate": 0.9999968513211218,
+          "ci95": [
+            0.9999939690303115,
+            0.9999989274427639
+          ],
+          "numerator": 2040.9935735464096,
+          "denominator": 2041.0
+        },
+        "bootstrap_draws": 5000,
+        "bootstrap_seed": 20261102,
+        "cluster": "dialogue"
+      }
+    },
+    "arms": {
+      "main_only": {
+        "point_estimate_retention": true,
+        "confidence_qualified_retention": true
+      },
+      "generic": {
+        "point_estimate_retention": true,
+        "confidence_qualified_retention": true
+      },
+      "order": {
+        "point_estimate_retention": true,
+        "confidence_qualified_retention": true
+      },
+      "source": {
+        "point_estimate_retention": true,
+        "confidence_qualified_retention": true
+      }
+    },
+    "input_sha256": {
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\base.jsonl": "a25de9a6117301d58d957b9fe0433c1cbbc352b8ec585408116b36c6e05fc709",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\main_only_s17.jsonl": "132a905685e92c4f468d115628091358476b59964b2da19c4e0090e87643acde",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\generic_s17.jsonl": "b1213db57b1233d791282f3270a7a74c7fc92094e20d6676c1c059b14d90a5e8",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\order_s17.jsonl": "b3d42ad1d30db75acc677f7bb157df84d99b809e6371e847d0aba2105739a758",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\source_s17.jsonl": "0eb0e6bae708f41f1d2afa2bcf6b2d84af29b85b3bbf5c66af62168a4c525cad",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\main_only_s29.jsonl": "ee731e87e42fa64d406f831af8b62f6f1649dcf1c14800ecaa65fc229a40556c",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\generic_s29.jsonl": "ba6714a57573ea8f05fea2baa6e871c2cf5ae3d1c0ed1c138d1c14bf64dfd951",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\order_s29.jsonl": "33edd2e2c470a96a0fbb90ce4b0756d46696247b8a57fe6ec756b73b2eb137a9",
+      "${WORKSPACE}\\research_design2\\external\\dream\\results\\source_s29.jsonl": "f092f7b6b2419219b25ae4c2407f6b29516625d17e8f4772e3f6e10107af1ba3"
+    },
+    "original_weights_identical": true,
+    "base_replay_exact": true,
+    "base_parameter_sha256": "5d6c70ec1a7793d8c25cb348696f38947616ff9cc068236be62fbee73819517b",
+    "base_replay_sha256": "a25de9a6117301d58d957b9fe0433c1cbbc352b8ec585408116b36c6e05fc709"
+  },
+  "editorial_omissions": []
+}

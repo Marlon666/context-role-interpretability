@@ -1,0 +1,89 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/results/validation.json",
+  "original_sha256": "2c1a45dd35b94636dc02ab368630ef25770524b65088058333ad7844e8fb3dac",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": [
+      "Natural split components are disjoint; canonical pairs are unique.",
+      "Synthetic labels are exactly balanced per response and context; all four conditions remain grouped; no diagnostic truncation.",
+      "Synthetic event templates have 24/12/12 train/validation/test families, never split variants across folds.",
+      "Embedding-layer probes are exactly chance; all seven primary probe selections were saved without test scores.",
+      "Self-patching, final response structural null, and final CLS donor recovery all pass in FP32 for all three seeds.",
+      "Reloaded response-only and paired checkpoints reproduce saved natural test margins within 1e-5.",
+      "Original protocol hash matches the pre-result provenance record."
+    ],
+    "probe_summary": {
+      "pretrained": {
+        "layer0_auc": [
+          0.5,
+          0.5
+        ],
+        "selected_before_test": true
+      },
+      "response_context_17": {
+        "layer0_auc": [
+          0.5,
+          0.5
+        ],
+        "selected_before_test": true
+      },
+      "response_context_29": {
+        "layer0_auc": [
+          0.5,
+          0.5
+        ],
+        "selected_before_test": true
+      },
+      "response_context_43": {
+        "layer0_auc": [
+          0.5,
+          0.5
+        ],
+        "selected_before_test": true
+      },
+      "response_only_17": {
+        "layer0_auc": [
+          0.5,
+          0.5
+        ],
+        "selected_before_test": true
+      },
+      "response_only_29": {
+        "layer0_auc": [
+          0.5,
+          0.5
+        ],
+        "selected_before_test": true
+      },
+      "response_only_43": {
+        "layer0_auc": [
+          0.5,
+          0.5
+        ],
+        "selected_before_test": true
+      }
+    },
+    "checkpoint_reload_max_error": {
+      "response_only": 7.223510722909054e-08,
+      "response_context": 4.7607422004602995e-08
+    },
+    "source_hashes": {
+      "bootstrap.py": "19218a0ab4dbf2b43684b2db8d428098e6ab2b029b2d052660f7e3e82ff4540d",
+      "common.py": "071ff1be56683172e8f95f68f0f77211898e19ea4dc2cd3020ece49d76d42da0",
+      "diagnostics.py": "37f1789b9b5ab672c3e80a3e90dd1d8597e8ed6fc832dac94415162c1d22dd44",
+      "make_report.py": "1b8a631ef8999d6e8db2f0019d0d7e13ecff5ace654780b9d933dea2f381b185",
+      "run_pilot.py": "df2bf388f5a65f053854bee10507b4273090bd7458eb25b3e90bc2ec82c13bd6",
+      "synthetic_cases.py": "23b7520a750557393811effa6ebdd35ba8d82d90b5cdb72a60e61ef3db084810",
+      "train_models.py": "f274fc0a8cdb0de7460b654ce2c5fbf70c518e07c029e4d0996da8157fa284fe",
+      "validate_results.py": "0be5a43b7b260552107132a2e9661ae81122f26412d38b766fa367372a99d1ca",
+      "protocol.json": "1e6215e271269077651d064e7afbab3530cd8169041e51d9a84d70b9dd3e4d86",
+      "data\\synthetic_cases.jsonl": "86655093eca853f70c1f19cfd19ebedc6a59edc3d72e38fccc63df067fce32b1",
+      "data\\natural_split.jsonl": "b5661bffed17dba92bc85a496b14aa229a783becb76fc700a0154723a8d23c3c"
+    },
+    "timestamp": 1792737667.8590627
+  },
+  "editorial_omissions": []
+}

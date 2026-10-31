@@ -1,0 +1,25 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/mechanistic_v2/results/verification.json",
+  "original_sha256": "4d495e91a7642f4e94d9807d0f6848e50a60640f047e221d8693a94e66b80f05",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": [
+      "Discovery and confirmation source groups are disjoint.",
+      "Context swaps preserve exact response tokens; response masking changes response positions only.",
+      "All rationale controls match token count and exclude evidence positions.",
+      "All nine primary recovery scores recompute from raw bidirectional effects in float64 within 1e-6.",
+      "Selected/random heads and units have matched per-layer counts and no within-set duplicates.",
+      "Seven intervention implementation checks pass in each of three seeds.",
+      "Protocol hash remains identical to its pre-result record.",
+      "Reloaded checkpoint reproduces saved forward and reverse head patches on 16 cases."
+    ],
+    "score_recompute_max_error": 1.5594722047040932e-07,
+    "checkpoint_replay_max_error": 4.76837158203125e-07,
+    "protocol_sha256": "cde971222082d1991ae37ecbbd70bee278a1cc3ef4baee1ff03fd04b4a9ecca2",
+    "timestamp": 1792742565.562975
+  },
+  "editorial_omissions": []
+}

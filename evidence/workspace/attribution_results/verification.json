@@ -1,0 +1,21 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/attribution_results/verification.json",
+  "original_sha256": "eb6966dd6cdcac3c246032bbb9664fcdc7aaa65963eaa3128d764fba4c10e6c2",
+  "selected_fields_only": true,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": 75035,
+    "failures": [],
+    "notes": [
+      "Post-phase-one exploratory follow-up, not a new independent confirmation of the original hypothesis.",
+      "Only four confirmation template families; bootstrap precision cannot establish population-wide validity.",
+      "The 576-case token audit covers the exact neutral mechanism configurations: four owner/reporter cells per block, one preselected candidate/sentence order. It is not a span audit of every behavioral factorial cell.",
+      "Reporter spans cannot represent later text under causal masking, but the second reporter can see the first statement. Owner-name spans precede their event phrases, so patches may pass identity information for downstream binding. Position controls are count/layer matched, not matched for causal visibility.",
+      "Reporter-intervention margins use the owner=0 answer direction, not necessarily the correct answer for their fixed owner condition.",
+      "Residual-state patches do not isolate semantic variables."
+    ]
+  },
+  "editorial_omissions": []
+}

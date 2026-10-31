@@ -1,0 +1,67 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/d1_followup/results/decisions.json",
+  "original_sha256": "95c50fd3caa9e9bf95b2cf0dffec2c79adbc6e0d101de3b6cb217a5e7e216eb6",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "E1": {
+      "per_seed": {
+        "17": false,
+        "29": true,
+        "43": false
+      },
+      "late_layer_concentrated": false
+    },
+    "E2": {
+      "per_seed": {
+        "17": {
+          "equal_mask_donors": "value",
+          "mask": "inconclusive_or_mixed",
+          "shuffle": "value"
+        },
+        "29": {
+          "equal_mask_donors": "value",
+          "mask": "pattern",
+          "shuffle": "value"
+        },
+        "43": {
+          "equal_mask_donors": "value",
+          "mask": "inconclusive_or_mixed",
+          "shuffle": "value"
+        }
+      },
+      "consistent_dominance": {
+        "pattern": false,
+        "value": true
+      }
+    },
+    "E3": {
+      "per_seed": {
+        "17": {
+          "mask": false,
+          "shuffle": false
+        },
+        "29": {
+          "mask": false,
+          "shuffle": false
+        },
+        "43": {
+          "mask": false,
+          "shuffle": false
+        }
+      },
+      "robust_selectivity": false
+    },
+    "E4": {
+      "per_seed": {
+        "17": true,
+        "29": true,
+        "43": true
+      },
+      "interaction_followup": true
+    },
+    "interpretation": "Exploratory project milestones, not paper acceptance criteria or complete causal explanations"
+  },
+  "editorial_omissions": []
+}

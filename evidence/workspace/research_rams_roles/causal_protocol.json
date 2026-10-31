@@ -1,0 +1,134 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/causal_protocol.json",
+  "original_sha256": "95b17d638826237e77687afdb01458f48b83a338f494e89a2c9013dd7fe7d7f3",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "rams-native-role-query-causal-devscreen-v1",
+    "status": "DESIGN_FIXED_BEFORE_PATCH_OUTPUTS_PENDING_INDEPENDENT_IMPLEMENTATION_AUDIT",
+    "stage": "DEV_ONLY_CAUSAL_SCREEN_NO_TEST_NEURAL_OUTPUTS",
+    "parent_protocol": {
+      "path": "research_rams_roles/protocol.json",
+      "sha256": "5ca5cc9a145af0143acaff578a06ff9f692e9728d702bf7f19c1f81506a91a8d",
+      "scope": "This document does not change the training protocol, dataset, training gates, thresholds or checkpoint selection. Some ordinary DEV task scores were known when writing this protocol; no neural activation-patching results were available. This is a prospectively fixed local DEV screen, not an externally registered confirmatory study."
+    },
+    "question_zh": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "claim_boundary": "Test causal influence of native role-query hidden states on role-conditioned span selection. An internal query-state effect is more informative than directly replacing final argument logits, but query states may already contain answer-specific information. This screen alone cannot distinguish abstract routing from answer information stored in query states, prove humanlike role understanding, identify a unique circuit, or establish a new algorithm.",
+    "prerequisites": {
+      "capability": "The existing TRAIN/DEV pilot must pass its independent implementation/data audit and both original full-task gates: full DEV microF1>=0.40 and full minus roleblind>=0.10. Preserve all baseline results, including the frozen-encoder result. Do not redefine these gates using patch outputs.",
+      "model": "Use the full arm's seed17 checkpoint and threshold selected solely by the existing full-task DEV epoch/threshold rule. Snapshot their paths, hashes and selected values before running interventions. No training or threshold fitting occurs during this screen.",
+      "precision": "FP32 parameters, FP32 computation, eval mode, no_grad, disabled dropout, original attention implementation and masks. Disable TF32 for numerical sanity checks. Use the same inference batch shape/order for compared runs wherever possible.",
+      "audit": "Independently audit pair construction, hook locations, decoder equivalence and endpoint expectations. Save this protocol hash, implementation hash, checkpoint hash, preparation hash and the entire pair manifest before the first patch output."
+    },
+    "population_and_alignment": {
+      "split": "Official DEV only. No TEST forward pass, patching, threshold fitting or layer selection in this phase.",
+      "eligible_event": "Use the existing complete RAMS event records. Within one event/trigger, choose two different canonical roles, each with exactly one original gold link entry; their gold spans must be distinct and nonoverlapping. Two duplicate entries count as two entries and therefore do not qualify as a single-gold role.",
+      "equal_query_shape": "Require equal active role-subtoken counts, equal ontology output capacities and exactly equal full attention masks. The full input ID arrays must be identical outside the active role-prefix positions. The two role input strings must actually differ. The context word/subword alignment, window, trigger/type fields, decoding masks and null position must be identical.",
+      "fixed_window": "Choose the first prepared window by ascending window_index that fully contains both gold spans. If none exists, exclude only from this local mechanism subset and report the count. Never choose a window using a model output. These local-window outcomes do not replace the complete global multiwindow extraction metrics.",
+      "role_sites": "All and only the active role-field subtoken positions from the preparation manifest, excluding the literal role: framing and masked padding. Do not patch only a convenient subset of a multi-subtoken role.",
+      "context_control_sites": "For each unordered event-role pair and selected window, hash-order original context subtoken positions by SHA256 of doc_key, window_index, the smaller prepared query index, the larger query index, literal 'control' and token position, joined with '|'. Interpret the first8 digest bytes as an unsigned little-endian integer, with token position breaking any ties. Exclude all subtokens in either gold span, every visible trigger word even if the whole trigger is not contained in the window, structural markers, prefix tokens and padding. Select exactly as many positions as there are active role subtokens; require enough eligible positions. Use this same control set in both directions and at every layer.",
+      "pair_order": "Sort events by doc_key and queries within each event by canonical role string, using the stable prepared query index to break any ties; evaluate both directed orientations of every eligible unordered pair. The control hash still uses the original prepared query indices. No sampling or exclusion based on patch success or natural correctness.",
+      "coverage": "Publish a sequential eligibility table in actual filtering order, covering original DEV events/roles, single-gold distinct-span pairs, equal capacity, co-visible windows, equal role-token count/attention mask, identical non-role input and alignment, adequate context controls and final directed pairs/source URLs. Keep excluded-pair IDs with their reasons.",
+      "both_correct": "After fixing the pair manifest, define a secondary natural-both-correct subset where the unchanged local roleA run decodes exactly Counter({goldA:1}) and unchanged local roleB run decodes exactly Counter({goldB:1}), with the previously selected threshold and identical capacity. Report its count, independent source URLs and fraction of all eligible pairs. It never replaces the all-eligible population."
+    },
+    "interventions": {
+      "layer_definition": "Layer0 is the native embedding module output after its normalization/dropout. Layer l in1..6 is the output hidden-state tensor of native transformer block l, before the next block. Continue all remaining original blocks and the unchanged tokenwise span head. Save the actual module names used.",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "primary_internal_layers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "natural_reference": "For directed roleA recipient and roleB donor, run both full natural questions with identical story/window. Cache their native states at every specified boundary and their complete raw span logits. These are two independently labelled natural questions, not an invented counterfactual story.",
+      "target_query_patch": "At the selected layer, replace all active role-query states in the roleA recipient by the roleB donor's states at the identical positions. Preserve all other recipient states, weights and masks. Resume the native computation once with no subsequent intervention.",
+      "random_delta_control": "For each directed pair, layer and fixed replicate seed in[103,211,307,401], compute delta=donor_query_state-recipient_query_state over the exact target site tensor. Generate Gaussian noise with NumPy default_rng seeded by the first8 SHA256 digest bytes, interpreted little-endian, of '|'.join([directed_pair_id,layer,replicate_seed]). The pair ID already encodes direction. Cast standard-normal noise to FP32, scale it to the same entire tensor Frobenius norm as delta, then add it to recipient query states. If delta norm is0, use an exact zero intervention. Do not normalize each token independently. Retain every replicate and average their outcomes only for the predeclared contrasts.",
+      "random_replicates": 4,
+      "random_replicate_seeds": [
+        103,
+        211,
+        307,
+        401
+      ],
+      "context_patch_control": "At the same layer, replace the fixed count-matched nonanswer context positions with the natural donor states at those identical positions. Record its actual Frobenius norm and per-token norms; it is count-matched, not norm-matched to the query intervention. An effective context intervention may reveal distributed influence and is not automatically a failed control.",
+      "self_patch": "At each layer replace the role-query positions by the cached recipient's own states. Compare the resulting logits and decoded answer to the untouched recipient.",
+      "replay_and_restore": "Run an identity-hook replay once per batch and an unmodified recipient forward after removing all hooks at the end of each layer's interventions. Use try/finally or equivalent cleanup for every individual hook. Save these raw logits and check them against the recipient. These runs detect execution differences and accidentally persistent interventions.",
+      "no_training": "No weights, learned directions, optimization steps, intervention strengths, temperatures or partial-patch fractions are fitted in this screen. Replacement strength is exactly1; all raw outcomes remain visible."
+    },
+    "sanity_checks": {
+      "absolute_logit_tolerance": 1e-05,
+      "replay_self_restore": "Maximum absolute raw-logit difference from the ordinary recipient must be<=1e-5, with identical decoded Counter. Compare the complete logit tensor for these identity operations.",
+      "layer0_endpoint": "Because inputs differ only at the patched active role positions, replacing the complete role-site embedding output must reproduce the natural donor logits to maximum absolute difference<=1e-5 and its decoded Counter. This is an execution sanity check, not a discovery.",
+      "layer6_endpoint": "Replacing only final-layer query states cannot affect context or CLS logits under the tokenwise linear span head. Compare only answer-eligible context start/end coordinates and CLS null coordinates to the recipient, requiring maximum absolute difference<=1e-5 and identical decoded Counter. Query-position logits may legitimately change and must not be included in this equality check. This expected zero is a graph-structure sanity check, not absence of role information.",
+      "failure_policy": "If a numerical or decoder sanity fails, preserve raw outputs, stop interpreting effects and fix the implementation or document a specific numerical issue before rerunning. Do not silently loosen tolerances or turn a failed endpoint into a scientific finding."
+    },
+    "outcomes": {
+      "span_score": "For any eligible original-word span x mapped to subtoken endpoints, S(x)=max over slots k in{0,1} of [start_k[x_start]+end_k[x_end]-start_k[CLS]-end_k[CLS]]. Slot identity has no role semantics. These are uncalibrated logit scores, not probabilities.",
+      "margin": "For directed recipient answerA and donor answerB, M=S(B)-S(A). For intervention z, deltaM_z=M_z-M_recipient. Report raw M_recipient, M_natural_donor, M_z and deltaM_z. Never divide by a possibly near-zero donor-minus-recipient margin gap.",
+      "primary_contrast": "At each layer on all eligible directed pairs, mean[deltaM_target - mean_r(deltaM_random_r)]. This paired contrast is in raw logit units. Also report target and each control separately, both directions and source-group distributions.",
+      "actual_B_switch": "Decode the local window with the unchanged valid-span rules, threshold, slot multiplicity and equal role capacity. Define exact donor-answer success as the complete predicted span Counter equalling Counter({goldB:1}). A shift toward B's score while still selecting another span does not count. Report its rate and its paired rate change versus the untouched recipient, plus target-minus-random rate difference.",
+      "other_behavior": "Report goldB inclusion, goldA exact-answer retention, full decoded-Counter agreement with the natural donor, null rate, extra/wrong-span rate, and count-matched context results. Full-Counter success is primary; inclusion alone cannot hide extra answers.",
+      "populations": "Report all metrics for every eligible directed pair first, then for the predeclared natural-both-correct subset with explicit coverage. Keep role direction, role pair, event type, query length and original answer order as descriptive strata; do not select favourable strata for the headline.",
+      "uncertainty": "Use2000 source-URL cluster bootstrap replicates with seed1729, resampling full source groups and retaining every event/pair/direction/control from a selected source. Report percentile95percent intervals for paired contrasts. DEV is used to select a layer, so these intervals are exploratory descriptions, not independent confirmatory significance tests."
+    },
+    "dev_selection_and_decision": {
+      "status": "PROJECT_PLANNING_RULE_NOT_OFFICIAL_CS230_OR_PUBLICATION_STANDARD",
+      "minimum_both_correct_directed_pairs": 100,
+      "minimum_both_correct_independent_source_urls": 50,
+      "qualifying_layer": "An internal layer1..5 qualifies only if its all-eligible primary target-minus-random mean margin contrast is strictly positive, and on the natural-both-correct subset its exact goldB Counter success increases by at least0.10 versus untouched recipient and by at least0.05 versus the mean of the four random controls. All implementation/endpoints and both minimum-coverage requirements must also pass.",
+      "minimum_exact_B_success_gain_vs_recipient": 0.1,
+      "minimum_exact_B_success_gain_vs_random": 0.05,
+      "select": "Among qualifying internal layers choose the largest all-eligible primary margin contrast; exact ties choose the earlier layer. Do not select layer0 or6. Save the entire layer/control table including failures and the selection calculation.",
+      "go": "A qualified selected layer supports investing in a separately frozen confirmation study, with at least three training seeds and one untouched TEST evaluation. It establishes a potentially useful internal intervention, not a complete mechanism or publication-ready result.",
+      "insufficient_coverage": "If natural-both-correct coverage is below the fixed minimum, do not lower it retrospectively. Report the exploratory effects and improve task competence or broaden a clearly specified mechanistic design under a new protocol before confirmation.",
+      "no_go_for_this_claim": "If no internal layer qualifies, retain the result and do not call native role-query-state replacement a successful explanation. A null partial intervention does not prove role information is absent: distributed computation, redundancy, nontransferable states or incompatible patched states can block the effect. Any alternative method or intervention is a new prospectively documented experiment, not a relabelled success of this one.",
+      "context_control_interpretation": "If count-matched context replacement is comparably effective, report distributed query-dependent state; do not claim role-prefix positions are uniquely responsible. Large random effects or general output disruption weaken semantic interpretation even if a score contrast passes."
+    },
+    "artifacts_and_audit": {
+      "required": [
+        "Protocol, code, model and preparation hashes",
+        "Full pair and exclusion manifests with chosen windows/sites",
+        "Natural hidden-state cache metadata",
+        "All natural and intervened raw FP32 span logits, indexed by pair/direction/layer/control/replicate",
+        "Intervention tensor norms and deterministic random seeds",
+        "Decoded local Counters and all raw span margins",
+        "Sanity checks with maximum differences",
+        "All-population and both-correct coverage",
+        "Complete layer/control curves and bootstrap outputs",
+        "Selection and go/no-go calculation"
+      ],
+      "storage": "Raw logits may be losslessly compressed and sharded, but do not keep only successful cases, only argmax answers, or quantized logits. Hidden states may be recomputed deterministically from hashed inputs/checkpoint; record whether they were retained.",
+      "main_task_boundary": "The existing complete official DEV score remains separate. No local paired-window score is presented as global RAMS microF1 or as a TEST result."
+    },
+    "proposed_additional_phase_not_executed": {
+      "cross_story_paired_donors": "For recipient story B with roleA/roleB answers, choose a different-source story D with both role questions and pre-fixed same-event-type, token-shape and capacity constraints. Compare query patches from D_roleB versus D_roleA at the same layer in the same recipient. The target answer remains B's annotated roleB span. This paired-donor contrast better controls donor-story information than unrelated donors.",
+      "answer_order_strata": "Predefine whether roleA precedes roleB in each story. Include and separately report donor/recipient stories with opposite answer order; a role effect should follow the recipient's gold role rather than the donor's earlier/later answer position. Selection uses annotations, not favourable neural effects.",
+      "copy_limit": "An extractive head cannot produce a donor name absent from the recipient passage. A zero name-copy rate without a copying opportunity is not evidence against answer copying. Any copy diagnostic must report whether donor text is available as a recipient span.",
+      "other_future_controls": "Role paraphrases, comparable answer-type contrasts, more than one independently trained seed, held-out event/role combinations and carefully trained low-rank interventions can strengthen interpretation. They require their own frozen fit/evaluation rules and are not part of the present screen."
+    },
+    "literature_and_course_boundary": {
+      "prior_rams_analysis": "https://aclanthology.org/2020.blackboxnlp-1.1/",
+      "prior_qa_layer_analysis": "https://arxiv.org/abs/1909.04925",
+      "patching_methodology": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/06a52a54c8ee03cd86771136bc91eb1f-Abstract-Conference.html",
+      "novelty": "Attention-head role probing, QA layer analysis and activation patching already exist. Potential contribution is a carefully controlled causal analysis of an actually trained role-conditioned extractor using two valid human-labelled answers. Novelty is modest and depends on reproducible findings and stronger generalization controls, not the existence of a heatmap.",
+      "cs230": "https://cs230.stanford.edu/project/",
+      "assessment": "This supplements substantive neural training, baselines and complete held-out task evaluation with explicit mechanistic hypotheses. Passing a local screen does not guarantee course marks or a paper; students must understand, analyze and communicate the evidence and limitations themselves."
+    }
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.question_zh",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

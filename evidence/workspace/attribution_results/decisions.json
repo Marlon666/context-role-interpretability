@@ -1,0 +1,20 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/attribution_results/decisions.json",
+  "original_sha256": "43f51238b7db32157cd4134f027afac0f11362e03ef00f22704a7a676c6071ab",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "reporter_confusion_lead": {
+      "support_neutral": true,
+      "support_warm": true,
+      "factual_neutral": true
+    },
+    "upstream_owner_gate": true,
+    "selected_site": "experiencer_name_tokens",
+    "selected_layer": 5,
+    "seconds": 92.11664009094238,
+    "interpretation": "Post-phase-one exploration; four heldout grammar families; full residual interventions do not isolate a semantic variable."
+  },
+  "editorial_omissions": []
+}

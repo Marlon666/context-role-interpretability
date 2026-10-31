@@ -1,0 +1,1948 @@
+{
+  "split": "TEST",
+  "primary_population": "opposite answer order",
+  "source_pattern": "research_rams_roles/results/cross_story_confirmation/seed_*/summary.json",
+  "seeds": [
+    {
+      "seed": 17,
+      "layer": 2,
+      "groups": {
+        "all_eligible": {
+          "count": 1456,
+          "recipient_source_urls": 233,
+          "donor_source_urls": 487,
+          "metrics": {
+            "role_margin": 21.35706638058796,
+            "specificity_margin": 20.17678222663964,
+            "same_role_A_retention": 0.41346153846153844,
+            "cross_B_rate": 0.41277472527472525,
+            "same_B_rate": 0.018543956043956044,
+            "random_B_rate": 0.018200549450549452,
+            "cross_minus_same_B": 0.3942307692307692,
+            "cross_minus_random_B": 0.3945741758241758,
+            "cross_A_retention": 0.020604395604395604,
+            "natural_A_B_rate": 0.018543956043956044,
+            "cross_minus_natural_B": 0.3942307692307692
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 0.4100274725274725,
+              "B_exact": 0.018543956043956044,
+              "B_inclusion": 0.018543956043956044,
+              "null_prediction": 0.25892857142857145,
+              "not_target_nonempty": 0.7225274725274725,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "natural_b": {
+              "A_exact": 0.018543956043956044,
+              "B_exact": 0.4100274725274725,
+              "B_inclusion": 0.4100274725274725,
+              "null_prediction": 0.25892857142857145,
+              "not_target_nonempty": 0.33104395604395603,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "same_role": {
+              "A_exact": 0.41346153846153844,
+              "B_exact": 0.018543956043956044,
+              "B_inclusion": 0.018543956043956044,
+              "null_prediction": 0.2616758241758242,
+              "not_target_nonempty": 0.7197802197802198,
+              "replacement_norm": 4.983962615276431,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "cross_role": {
+              "A_exact": 0.020604395604395604,
+              "B_exact": 0.41277472527472525,
+              "B_inclusion": 0.41277472527472525,
+              "null_prediction": 0.2616758241758242,
+              "not_target_nonempty": 0.32554945054945056,
+              "replacement_norm": 24.26960088132502,
+              "increment_from_da_norm": 24.077009643827164,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "self": {
+              "A_exact": 0.4100274725274725,
+              "B_exact": 0.018543956043956044,
+              "B_inclusion": 0.018543956043956044,
+              "null_prediction": 0.25892857142857145,
+              "not_target_nonempty": 0.7225274725274725,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.983962615276431,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "random_103": {
+              "A_exact": 0.38461538461538464,
+              "B_exact": 0.019230769230769232,
+              "B_inclusion": 0.019230769230769232,
+              "null_prediction": 0.3083791208791209,
+              "not_target_nonempty": 0.6723901098901099,
+              "replacement_norm": 24.626391541826855,
+              "increment_from_da_norm": 24.07700961107736,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "random_211": {
+              "A_exact": 0.38873626373626374,
+              "B_exact": 0.017170329670329672,
+              "B_inclusion": 0.017170329670329672,
+              "null_prediction": 0.30425824175824173,
+              "not_target_nonempty": 0.6785714285714286,
+              "replacement_norm": 24.623514293314336,
+              "increment_from_da_norm": 24.077009638587196,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.3942307692307692,
+              "B_exact": 0.018543956043956044,
+              "B_inclusion": 0.018543956043956044,
+              "null_prediction": 0.30975274725274726,
+              "not_target_nonempty": 0.6717032967032966,
+              "replacement_norm": 24.62520027553642,
+              "increment_from_da_norm": 24.077009594047464,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.3949175824175824,
+              "B_exact": 0.017857142857142856,
+              "B_inclusion": 0.017857142857142856,
+              "null_prediction": 0.3001373626373626,
+              "not_target_nonempty": 0.6820054945054945,
+              "replacement_norm": 24.630567338440443,
+              "increment_from_da_norm": 24.077009666097034,
+              "donor_surface_copy": 0.0006868131868131869
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.45467032967032966,
+          "copy_opportunity_cases": 118,
+          "conditional_ci95": {
+            "role_margin": [
+              20.242699372202235,
+              22.46718616301504
+            ],
+            "specificity_margin": [
+              19.113291330408885,
+              21.239597065596005
+            ],
+            "same_role_A_retention": [
+              0.3769537743973834,
+              0.45087216294996607
+            ],
+            "cross_B_rate": [
+              0.3756172049804578,
+              0.4493836972810961
+            ],
+            "same_B_rate": [
+              0.010809937092264679,
+              0.027778697571743925
+            ],
+            "random_B_rate": [
+              0.01118647536910317,
+              0.027123194774647173
+            ],
+            "cross_minus_same_B": [
+              0.35518488239659013,
+              0.4351608338689279
+            ],
+            "cross_minus_random_B": [
+              0.3561022490087398,
+              0.43459365156490853
+            ],
+            "cross_A_retention": [
+              0.012161342609455818,
+              0.03074917729329494
+            ],
+            "natural_A_B_rate": [
+              0.010851885697889117,
+              0.027822779926380242
+            ],
+            "cross_minus_natural_B": [
+              0.3552408818726184,
+              0.4345386299655927
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "recipient_both_correct": {
+          "count": 276,
+          "recipient_source_urls": 75,
+          "donor_source_urls": 126,
+          "metrics": {
+            "role_margin": 30.359472741514605,
+            "specificity_margin": 28.85961906802908,
+            "same_role_A_retention": 0.9818840579710145,
+            "cross_B_rate": 0.9818840579710145,
+            "same_B_rate": 0.0,
+            "random_B_rate": 0.008152173913043478,
+            "cross_minus_same_B": 0.9818840579710145,
+            "cross_minus_random_B": 0.9737318840579711,
+            "cross_A_retention": 0.0,
+            "natural_A_B_rate": 0.0,
+            "cross_minus_natural_B": 0.9818840579710145
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.0,
+              "B_exact": 1.0,
+              "B_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 0.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.9818840579710145,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.010869565217391304,
+              "not_target_nonempty": 0.9891304347826086,
+              "replacement_norm": 4.952797974365345,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.0,
+              "B_exact": 0.9818840579710145,
+              "B_inclusion": 0.9818840579710145,
+              "null_prediction": 0.010869565217391304,
+              "not_target_nonempty": 0.007246376811594203,
+              "replacement_norm": 23.923680298570275,
+              "increment_from_da_norm": 23.693126291468523,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.952797974365345,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.8731884057971014,
+              "B_exact": 0.010869565217391304,
+              "B_inclusion": 0.010869565217391304,
+              "null_prediction": 0.06159420289855073,
+              "not_target_nonempty": 0.927536231884058,
+              "replacement_norm": 24.231813755588256,
+              "increment_from_da_norm": 23.69312632602194,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.8768115942028986,
+              "B_exact": 0.010869565217391304,
+              "B_inclusion": 0.010869565217391304,
+              "null_prediction": 0.08695652173913043,
+              "not_target_nonempty": 0.9021739130434783,
+              "replacement_norm": 24.23763672510783,
+              "increment_from_da_norm": 23.693126298379205,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.9021739130434783,
+              "B_exact": 0.007246376811594203,
+              "B_inclusion": 0.007246376811594203,
+              "null_prediction": 0.06159420289855073,
+              "not_target_nonempty": 0.9311594202898551,
+              "replacement_norm": 24.23978234719539,
+              "increment_from_da_norm": 23.693126222361688,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.9021739130434783,
+              "B_exact": 0.0036231884057971015,
+              "B_inclusion": 0.0036231884057971015,
+              "null_prediction": 0.043478260869565216,
+              "not_target_nonempty": 0.9528985507246377,
+              "replacement_norm": 24.234988226406816,
+              "increment_from_da_norm": 23.693126402039457,
+              "donor_surface_copy": 0.0036231884057971015
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.5,
+          "copy_opportunity_cases": 26,
+          "conditional_ci95": {
+            "role_margin": [
+              29.097839761774775,
+              31.52292115318233
+            ],
+            "specificity_margin": [
+              27.630056691932598,
+              29.986247744789875
+            ],
+            "same_role_A_retention": [
+              0.9652777777777778,
+              0.9961538461538462
+            ],
+            "cross_B_rate": [
+              0.9652777777777778,
+              0.9961538461538462
+            ],
+            "same_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0008799760367762129,
+              0.01838235294117647
+            ],
+            "cross_minus_same_B": [
+              0.9652777777777778,
+              0.9961538461538462
+            ],
+            "cross_minus_random_B": [
+              0.9552845528455285,
+              0.9890513800182481
+            ],
+            "cross_A_retention": [
+              0.0,
+              0.0
+            ],
+            "natural_A_B_rate": [
+              0.0,
+              0.0
+            ],
+            "cross_minus_natural_B": [
+              0.9652777777777778,
+              0.9961538461538462
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "overlap_excluded_all": {
+          "count": 1358,
+          "recipient_source_urls": 219,
+          "donor_source_urls": 461,
+          "metrics": {
+            "role_margin": 21.609079362899998,
+            "specificity_margin": 20.418188817039564,
+            "same_role_A_retention": 0.422680412371134,
+            "cross_B_rate": 0.4212076583210604,
+            "same_B_rate": 0.01914580265095729,
+            "random_B_rate": 0.018409425625920472,
+            "cross_minus_same_B": 0.4020618556701031,
+            "cross_minus_random_B": 0.4027982326951399,
+            "cross_A_retention": 0.021354933726067747,
+            "natural_A_B_rate": 0.01914580265095729,
+            "cross_minus_natural_B": 0.4020618556701031
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 0.4212076583210604,
+              "B_exact": 0.01914580265095729,
+              "B_inclusion": 0.01914580265095729,
+              "null_prediction": 0.25257731958762886,
+              "not_target_nonempty": 0.7282768777614138,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "natural_b": {
+              "A_exact": 0.01914580265095729,
+              "B_exact": 0.4212076583210604,
+              "B_inclusion": 0.4212076583210604,
+              "null_prediction": 0.25257731958762886,
+              "not_target_nonempty": 0.32621502209131076,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "same_role": {
+              "A_exact": 0.422680412371134,
+              "B_exact": 0.01914580265095729,
+              "B_inclusion": 0.01914580265095729,
+              "null_prediction": 0.25846833578792344,
+              "not_target_nonempty": 0.7223858615611193,
+              "replacement_norm": 4.945739767863929,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "cross_role": {
+              "A_exact": 0.021354933726067747,
+              "B_exact": 0.4212076583210604,
+              "B_inclusion": 0.4212076583210604,
+              "null_prediction": 0.25846833578792344,
+              "not_target_nonempty": 0.32032400589101623,
+              "replacement_norm": 24.23789421693917,
+              "increment_from_da_norm": 24.05032934601774,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "self": {
+              "A_exact": 0.4212076583210604,
+              "B_exact": 0.01914580265095729,
+              "B_inclusion": 0.01914580265095729,
+              "null_prediction": 0.25257731958762886,
+              "not_target_nonempty": 0.7282768777614138,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.945739767863929,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "random_103": {
+              "A_exact": 0.3946980854197349,
+              "B_exact": 0.019882179675994108,
+              "B_inclusion": 0.019882179675994108,
+              "null_prediction": 0.3026509572901325,
+              "not_target_nonempty": 0.6774668630338734,
+              "replacement_norm": 24.587795671904033,
+              "increment_from_da_norm": 24.050329329163407,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "random_211": {
+              "A_exact": 0.39690721649484534,
+              "B_exact": 0.017673048600883652,
+              "B_inclusion": 0.017673048600883652,
+              "null_prediction": 0.29896907216494845,
+              "not_target_nonempty": 0.6833578792341679,
+              "replacement_norm": 24.588946272241877,
+              "increment_from_da_norm": 24.050329341804154,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.4027982326951399,
+              "B_exact": 0.017673048600883652,
+              "B_inclusion": 0.017673048600883652,
+              "null_prediction": 0.30559646539027985,
+              "not_target_nonempty": 0.6767304860088366,
+              "replacement_norm": 24.589780200739145,
+              "increment_from_da_norm": 24.05032930247738,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.40427098674521356,
+              "B_exact": 0.018409425625920472,
+              "B_inclusion": 0.018409425625920472,
+              "null_prediction": 0.2930780559646539,
+              "not_target_nonempty": 0.6885125184094256,
+              "replacement_norm": 24.5963363296329,
+              "increment_from_da_norm": 24.050329379726403,
+              "donor_surface_copy": 0.0007363770250368188
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.4491899852724595,
+          "copy_opportunity_cases": 108,
+          "conditional_ci95": {
+            "role_margin": [
+              20.46464778252912,
+              22.780009342945075
+            ],
+            "specificity_margin": [
+              19.321355642186877,
+              21.542839875737453
+            ],
+            "same_role_A_retention": [
+              0.38596491228070173,
+              0.4609693834120525
+            ],
+            "cross_B_rate": [
+              0.383597551248305,
+              0.45950941992088046
+            ],
+            "same_B_rate": [
+              0.01077569628647215,
+              0.02879222674863227
+            ],
+            "random_B_rate": [
+              0.010813387171912771,
+              0.027134250520697727
+            ],
+            "cross_minus_same_B": [
+              0.3621525409066192,
+              0.4436558819278849
+            ],
+            "cross_minus_random_B": [
+              0.36401040516670347,
+              0.4434828332350695
+            ],
+            "cross_A_retention": [
+              0.012402940611185855,
+              0.031734053270430974
+            ],
+            "natural_A_B_rate": [
+              0.010796639407104522,
+              0.028787985188968336
+            ],
+            "cross_minus_natural_B": [
+              0.3625120237094552,
+              0.4436175231071308
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "overlap_excluded_both": {
+          "count": 268,
+          "recipient_source_urls": 71,
+          "donor_source_urls": 122,
+          "metrics": {
+            "role_margin": 30.381718105615686,
+            "specificity_margin": 28.92078656303599,
+            "same_role_A_retention": 0.9813432835820896,
+            "cross_B_rate": 0.9813432835820896,
+            "same_B_rate": 0.0,
+            "random_B_rate": 0.007462686567164179,
+            "cross_minus_same_B": 0.9813432835820896,
+            "cross_minus_random_B": 0.9738805970149254,
+            "cross_A_retention": 0.0,
+            "natural_A_B_rate": 0.0,
+            "cross_minus_natural_B": 0.9813432835820896
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.0,
+              "B_exact": 1.0,
+              "B_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 0.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.9813432835820896,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.011194029850746268,
+              "not_target_nonempty": 0.9888059701492538,
+              "replacement_norm": 4.961186610940677,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.0,
+              "B_exact": 0.9813432835820896,
+              "B_inclusion": 0.9813432835820896,
+              "null_prediction": 0.011194029850746268,
+              "not_target_nonempty": 0.007462686567164179,
+              "replacement_norm": 23.95344327101067,
+              "increment_from_da_norm": 23.723159007172086,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.961186610940677,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.8731343283582089,
+              "B_exact": 0.011194029850746268,
+              "B_inclusion": 0.011194029850746268,
+              "null_prediction": 0.05970149253731343,
+              "not_target_nonempty": 0.9291044776119403,
+              "replacement_norm": 24.259359260103597,
+              "increment_from_da_norm": 23.723159035639977,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.8768656716417911,
+              "B_exact": 0.011194029850746268,
+              "B_inclusion": 0.011194029850746268,
+              "null_prediction": 0.08582089552238806,
+              "not_target_nonempty": 0.9029850746268657,
+              "replacement_norm": 24.269407343508593,
+              "increment_from_da_norm": 23.72315902140603,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.9029850746268657,
+              "B_exact": 0.0037313432835820895,
+              "B_inclusion": 0.0037313432835820895,
+              "null_prediction": 0.06343283582089553,
+              "not_target_nonempty": 0.9328358208955224,
+              "replacement_norm": 24.272340468506314,
+              "increment_from_da_norm": 23.723158950236307,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.9067164179104478,
+              "B_exact": 0.0037313432835820895,
+              "B_inclusion": 0.0037313432835820895,
+              "null_prediction": 0.041044776119402986,
+              "not_target_nonempty": 0.9552238805970149,
+              "replacement_norm": 24.263862161494014,
+              "increment_from_da_norm": 23.72315912816062,
+              "donor_surface_copy": 0.0037313432835820895
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.5149253731343284,
+          "copy_opportunity_cases": 24,
+          "conditional_ci95": {
+            "role_margin": [
+              29.095742604205412,
+              31.605188695725545
+            ],
+            "specificity_margin": [
+              27.678876282085895,
+              30.13431188338251
+            ],
+            "same_role_A_retention": [
+              0.9632352941176471,
+              0.9958333333333333
+            ],
+            "cross_B_rate": [
+              0.9632352941176471,
+              0.9958333333333333
+            ],
+            "same_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0,
+              0.018521973466003296
+            ],
+            "cross_minus_same_B": [
+              0.9632352941176471,
+              0.9958333333333333
+            ],
+            "cross_minus_random_B": [
+              0.9535360731963402,
+              0.9901970358455883
+            ],
+            "cross_A_retention": [
+              0.0,
+              0.0
+            ],
+            "natural_A_B_rate": [
+              0.0,
+              0.0
+            ],
+            "cross_minus_natural_B": [
+              0.9632352941176471,
+              0.9958333333333333
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "both_correct_fraction": 0.18956043956043955
+      }
+    },
+    {
+      "seed": 29,
+      "layer": 2,
+      "groups": {
+        "all_eligible": {
+          "count": 1456,
+          "recipient_source_urls": 233,
+          "donor_source_urls": 487,
+          "metrics": {
+            "role_margin": 22.486749182273584,
+            "specificity_margin": 20.961555753883797,
+            "same_role_A_retention": 0.4320054945054945,
+            "cross_B_rate": 0.4320054945054945,
+            "same_B_rate": 0.022664835164835164,
+            "random_B_rate": 0.022664835164835164,
+            "cross_minus_same_B": 0.40934065934065933,
+            "cross_minus_random_B": 0.40934065934065933,
+            "cross_A_retention": 0.023351648351648352,
+            "natural_A_B_rate": 0.024725274725274724,
+            "cross_minus_natural_B": 0.4072802197802198
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 0.43612637362637363,
+              "B_exact": 0.024725274725274724,
+              "B_inclusion": 0.024725274725274724,
+              "null_prediction": 0.18612637362637363,
+              "not_target_nonempty": 0.7891483516483516,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.024725274725274724,
+              "B_exact": 0.43612637362637363,
+              "B_inclusion": 0.43612637362637363,
+              "null_prediction": 0.18612637362637363,
+              "not_target_nonempty": 0.37774725274725274,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.4320054945054945,
+              "B_exact": 0.022664835164835164,
+              "B_inclusion": 0.022664835164835164,
+              "null_prediction": 0.19162087912087913,
+              "not_target_nonempty": 0.7857142857142857,
+              "replacement_norm": 4.946745077987294,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.023351648351648352,
+              "B_exact": 0.4320054945054945,
+              "B_inclusion": 0.4320054945054945,
+              "null_prediction": 0.19162087912087913,
+              "not_target_nonempty": 0.37637362637362637,
+              "replacement_norm": 23.488671496674254,
+              "increment_from_da_norm": 23.282004314464526,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 0.43612637362637363,
+              "B_exact": 0.024725274725274724,
+              "B_inclusion": 0.024725274725274724,
+              "null_prediction": 0.18612637362637363,
+              "not_target_nonempty": 0.7891483516483516,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.946745077987294,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.40796703296703296,
+              "B_exact": 0.02403846153846154,
+              "B_inclusion": 0.02403846153846154,
+              "null_prediction": 0.25206043956043955,
+              "not_target_nonempty": 0.7239010989010989,
+              "replacement_norm": 23.842529764542213,
+              "increment_from_da_norm": 23.282004284334707,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.41552197802197804,
+              "B_exact": 0.022664835164835164,
+              "B_inclusion": 0.022664835164835164,
+              "null_prediction": 0.2396978021978022,
+              "not_target_nonempty": 0.7376373626373627,
+              "replacement_norm": 23.841997584143837,
+              "increment_from_da_norm": 23.28200434590434,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.4072802197802198,
+              "B_exact": 0.019917582417582416,
+              "B_inclusion": 0.019917582417582416,
+              "null_prediction": 0.24793956043956045,
+              "not_target_nonempty": 0.7321428571428571,
+              "replacement_norm": 23.841719164953126,
+              "increment_from_da_norm": 23.282004309224558,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.4059065934065934,
+              "B_exact": 0.02403846153846154,
+              "B_inclusion": 0.02403846153846154,
+              "null_prediction": 0.2506868131868132,
+              "not_target_nonempty": 0.7252747252747253,
+              "replacement_norm": 23.84589302932823,
+              "increment_from_da_norm": 23.282004314464526,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.5082417582417582,
+          "copy_opportunity_cases": 118,
+          "conditional_ci95": {
+            "role_margin": [
+              21.374710757780793,
+              23.638168179524143
+            ],
+            "specificity_margin": [
+              19.9159389417528,
+              22.05990958919987
+            ],
+            "same_role_A_retention": [
+              0.3950048891547796,
+              0.46971818679077354
+            ],
+            "cross_B_rate": [
+              0.3953231840528971,
+              0.4681004897711512
+            ],
+            "same_B_rate": [
+              0.013377702859800047,
+              0.033968064878679635
+            ],
+            "random_B_rate": [
+              0.013965517587818532,
+              0.03284445297658149
+            ],
+            "cross_minus_same_B": [
+              0.36930768194497277,
+              0.45023380882902647
+            ],
+            "cross_minus_random_B": [
+              0.36912231733289647,
+              0.4508780203505887
+            ],
+            "cross_A_retention": [
+              0.01386903872826203,
+              0.034777318785148816
+            ],
+            "natural_A_B_rate": [
+              0.015269725845956544,
+              0.03611215325147794
+            ],
+            "cross_minus_natural_B": [
+              0.3668431844971732,
+              0.44847332704886045
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "recipient_both_correct": {
+          "count": 300,
+          "recipient_source_urls": 81,
+          "donor_source_urls": 133,
+          "metrics": {
+            "role_margin": 31.937855800477166,
+            "specificity_margin": 30.054873868593326,
+            "same_role_A_retention": 0.98,
+            "cross_B_rate": 0.9766666666666667,
+            "same_B_rate": 0.0,
+            "random_B_rate": 0.0016666666666666668,
+            "cross_minus_same_B": 0.9766666666666667,
+            "cross_minus_random_B": 0.975,
+            "cross_A_retention": 0.0,
+            "natural_A_B_rate": 0.0,
+            "cross_minus_natural_B": 0.9766666666666667
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.0,
+              "B_exact": 1.0,
+              "B_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 0.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.98,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0033333333333333335,
+              "not_target_nonempty": 0.9966666666666667,
+              "replacement_norm": 4.844307172298431,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.0,
+              "B_exact": 0.9766666666666667,
+              "B_inclusion": 0.9766666666666667,
+              "null_prediction": 0.0033333333333333335,
+              "not_target_nonempty": 0.02,
+              "replacement_norm": 23.187306880950928,
+              "increment_from_da_norm": 22.95525177001953,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.844307172298431,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.8833333333333333,
+              "B_exact": 0.006666666666666667,
+              "B_inclusion": 0.006666666666666667,
+              "null_prediction": 0.07666666666666666,
+              "not_target_nonempty": 0.9166666666666666,
+              "replacement_norm": 23.49814329147339,
+              "increment_from_da_norm": 22.955251795450845,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.91,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.05333333333333334,
+              "not_target_nonempty": 0.9466666666666667,
+              "replacement_norm": 23.492972081502277,
+              "increment_from_da_norm": 22.955251795450845,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.8833333333333333,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.06,
+              "not_target_nonempty": 0.94,
+              "replacement_norm": 23.499523970286052,
+              "increment_from_da_norm": 22.955251757303873,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.8866666666666667,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.07333333333333333,
+              "not_target_nonempty": 0.9266666666666666,
+              "replacement_norm": 23.49373389561971,
+              "increment_from_da_norm": 22.955251731872558,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.5266666666666666,
+          "copy_opportunity_cases": 32,
+          "conditional_ci95": {
+            "role_margin": [
+              30.80866089410917,
+              33.02638768420852
+            ],
+            "specificity_margin": [
+              28.936332308944596,
+              31.104550577196317
+            ],
+            "same_role_A_retention": [
+              0.9607115800865801,
+              0.9959701231902464
+            ],
+            "cross_B_rate": [
+              0.954225352112676,
+              0.9937106918238994
+            ],
+            "same_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0,
+              0.004195339424995462
+            ],
+            "cross_minus_same_B": [
+              0.954225352112676,
+              0.9937106918238994
+            ],
+            "cross_minus_random_B": [
+              0.9521780477153627,
+              0.9930555555555556
+            ],
+            "cross_A_retention": [
+              0.0,
+              0.0
+            ],
+            "natural_A_B_rate": [
+              0.0,
+              0.0
+            ],
+            "cross_minus_natural_B": [
+              0.954225352112676,
+              0.9937106918238994
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "overlap_excluded_all": {
+          "count": 1358,
+          "recipient_source_urls": 219,
+          "donor_source_urls": 461,
+          "metrics": {
+            "role_margin": 22.66530119631966,
+            "specificity_margin": 21.117432726229595,
+            "same_role_A_retention": 0.4410898379970545,
+            "cross_B_rate": 0.4418262150220913,
+            "same_B_rate": 0.022827687776141383,
+            "random_B_rate": 0.02264359351988218,
+            "cross_minus_same_B": 0.41899852724594994,
+            "cross_minus_random_B": 0.41918262150220914,
+            "cross_A_retention": 0.023564064801178203,
+            "natural_A_B_rate": 0.025036818851251842,
+            "cross_minus_natural_B": 0.4167893961708395
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 0.44624447717231225,
+              "B_exact": 0.025036818851251842,
+              "B_inclusion": 0.025036818851251842,
+              "null_prediction": 0.18409425625920472,
+              "not_target_nonempty": 0.7908689248895434,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.025036818851251842,
+              "B_exact": 0.44624447717231225,
+              "B_inclusion": 0.44624447717231225,
+              "null_prediction": 0.18409425625920472,
+              "not_target_nonempty": 0.3696612665684831,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.4410898379970545,
+              "B_exact": 0.022827687776141383,
+              "B_inclusion": 0.022827687776141383,
+              "null_prediction": 0.1877761413843888,
+              "not_target_nonempty": 0.7893961708394698,
+              "replacement_norm": 4.9118008297567695,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.023564064801178203,
+              "B_exact": 0.4418262150220913,
+              "B_inclusion": 0.4418262150220913,
+              "null_prediction": 0.1877761413843888,
+              "not_target_nonempty": 0.3703976435935199,
+              "replacement_norm": 23.466086858151062,
+              "increment_from_da_norm": 23.26441880845532,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 0.44624447717231225,
+              "B_exact": 0.025036818851251842,
+              "B_inclusion": 0.025036818851251842,
+              "null_prediction": 0.18409425625920472,
+              "not_target_nonempty": 0.7908689248895434,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.9118008297567695,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.41310751104565535,
+              "B_exact": 0.024300441826215022,
+              "B_inclusion": 0.024300441826215022,
+              "null_prediction": 0.24815905743740796,
+              "not_target_nonempty": 0.727540500736377,
+              "replacement_norm": 23.815699287998836,
+              "increment_from_da_norm": 23.26441877755571,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.42341678939617083,
+              "B_exact": 0.022827687776141383,
+              "B_inclusion": 0.022827687776141383,
+              "null_prediction": 0.23564064801178203,
+              "not_target_nonempty": 0.7415316642120766,
+              "replacement_norm": 23.816972843501635,
+              "increment_from_da_norm": 23.264418828118707,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.4182621502209131,
+              "B_exact": 0.019882179675994108,
+              "B_inclusion": 0.019882179675994108,
+              "null_prediction": 0.24300441826215022,
+              "not_target_nonempty": 0.7371134020618557,
+              "replacement_norm": 23.81521161771839,
+              "increment_from_da_norm": 23.264418798623627,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.41384388807069217,
+              "B_exact": 0.023564064801178203,
+              "B_inclusion": 0.023564064801178203,
+              "null_prediction": 0.24521354933726067,
+              "not_target_nonempty": 0.7312223858615611,
+              "replacement_norm": 23.820191352462206,
+              "increment_from_da_norm": 23.264418800028153,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.5022091310751104,
+          "copy_opportunity_cases": 108,
+          "conditional_ci95": {
+            "role_margin": [
+              21.455911459850736,
+              23.862081655354807
+            ],
+            "specificity_margin": [
+              19.976886820716935,
+              22.257470604765274
+            ],
+            "same_role_A_retention": [
+              0.4035743638759288,
+              0.4797487585916315
+            ],
+            "cross_B_rate": [
+              0.4045584045584046,
+              0.4812605963373453
+            ],
+            "same_B_rate": [
+              0.012911152616465206,
+              0.03422063912282163
+            ],
+            "random_B_rate": [
+              0.013603806907378335,
+              0.03305226142782804
+            ],
+            "cross_minus_same_B": [
+              0.3782725396072854,
+              0.4618834804926942
+            ],
+            "cross_minus_random_B": [
+              0.3784236208679702,
+              0.46250045487627367
+            ],
+            "cross_A_retention": [
+              0.013434959434900676,
+              0.03507562378944969
+            ],
+            "natural_A_B_rate": [
+              0.014958117669731843,
+              0.03593163743234886
+            ],
+            "cross_minus_natural_B": [
+              0.3763032029098992,
+              0.4597623301154136
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "overlap_excluded_both": {
+          "count": 290,
+          "recipient_source_urls": 77,
+          "donor_source_urls": 128,
+          "metrics": {
+            "role_margin": 31.94353573694183,
+            "specificity_margin": 30.081046362889225,
+            "same_role_A_retention": 0.9793103448275862,
+            "cross_B_rate": 0.9758620689655172,
+            "same_B_rate": 0.0,
+            "random_B_rate": 0.0017241379310344827,
+            "cross_minus_same_B": 0.9758620689655172,
+            "cross_minus_random_B": 0.9741379310344828,
+            "cross_A_retention": 0.0,
+            "natural_A_B_rate": 0.0,
+            "cross_minus_natural_B": 0.9758620689655172
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.0,
+              "B_exact": 1.0,
+              "B_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 0.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.9793103448275862,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0034482758620689655,
+              "not_target_nonempty": 0.996551724137931,
+              "replacement_norm": 4.838490370224262,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.0,
+              "B_exact": 0.9758620689655172,
+              "B_inclusion": 0.9758620689655172,
+              "null_prediction": 0.0034482758620689655,
+              "not_target_nonempty": 0.020689655172413793,
+              "replacement_norm": 23.204213122663827,
+              "increment_from_da_norm": 22.97895965576172,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.838490370224262,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.8793103448275862,
+              "B_exact": 0.006896551724137931,
+              "B_inclusion": 0.006896551724137931,
+              "null_prediction": 0.07931034482758621,
+              "not_target_nonempty": 0.9137931034482759,
+              "replacement_norm": 23.51758617532664,
+              "increment_from_da_norm": 22.97895966891585,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.906896551724138,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.05517241379310345,
+              "not_target_nonempty": 0.9448275862068966,
+              "replacement_norm": 23.518214337579135,
+              "increment_from_da_norm": 22.978959682069977,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.8896551724137931,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.06206896551724138,
+              "not_target_nonempty": 0.9379310344827586,
+              "replacement_norm": 23.522753978597706,
+              "increment_from_da_norm": 22.978959636030527,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.8862068965517241,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.07241379310344828,
+              "not_target_nonempty": 0.9275862068965517,
+              "replacement_norm": 23.512934566366262,
+              "increment_from_da_norm": 22.97895960972227,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.5241379310344828,
+          "copy_opportunity_cases": 30,
+          "conditional_ci95": {
+            "role_margin": [
+              30.81509307798578,
+              33.04251395586279
+            ],
+            "specificity_margin": [
+              29.01316244913596,
+              31.150556340761455
+            ],
+            "same_role_A_retention": [
+              0.9601413043478262,
+              0.9961247763864043
+            ],
+            "cross_B_rate": [
+              0.9525197242933934,
+              0.9960332961309524
+            ],
+            "same_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0,
+              0.004438530219780216
+            ],
+            "cross_minus_same_B": [
+              0.9525197242933934,
+              0.9960332961309524
+            ],
+            "cross_minus_random_B": [
+              0.950353757501364,
+              0.9944444444444445
+            ],
+            "cross_A_retention": [
+              0.0,
+              0.0
+            ],
+            "natural_A_B_rate": [
+              0.0,
+              0.0
+            ],
+            "cross_minus_natural_B": [
+              0.9525197242933934,
+              0.9960332961309524
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "both_correct_fraction": 0.20604395604395603
+      }
+    },
+    {
+      "seed": 43,
+      "layer": 2,
+      "groups": {
+        "all_eligible": {
+          "count": 1456,
+          "recipient_source_urls": 233,
+          "donor_source_urls": 487,
+          "metrics": {
+            "role_margin": 19.09422372386581,
+            "specificity_margin": 17.44496557576509,
+            "same_role_A_retention": 0.40934065934065933,
+            "cross_B_rate": 0.40041208791208793,
+            "same_B_rate": 0.028846153846153848,
+            "random_B_rate": 0.027472527472527472,
+            "cross_minus_same_B": 0.3715659340659341,
+            "cross_minus_random_B": 0.37293956043956045,
+            "cross_A_retention": 0.03021978021978022,
+            "natural_A_B_rate": 0.028846153846153848,
+            "cross_minus_natural_B": 0.3715659340659341
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 0.39629120879120877,
+              "B_exact": 0.028846153846153848,
+              "B_inclusion": 0.028846153846153848,
+              "null_prediction": 0.27953296703296704,
+              "not_target_nonempty": 0.6916208791208791,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "natural_b": {
+              "A_exact": 0.028846153846153848,
+              "B_exact": 0.39629120879120877,
+              "B_inclusion": 0.39629120879120877,
+              "null_prediction": 0.27953296703296704,
+              "not_target_nonempty": 0.3241758241758242,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "same_role": {
+              "A_exact": 0.40934065934065933,
+              "B_exact": 0.028846153846153848,
+              "B_inclusion": 0.028846153846153848,
+              "null_prediction": 0.26854395604395603,
+              "not_target_nonempty": 0.7026098901098901,
+              "replacement_norm": 4.508789332358392,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "cross_role": {
+              "A_exact": 0.03021978021978022,
+              "B_exact": 0.40041208791208793,
+              "B_inclusion": 0.40041208791208793,
+              "null_prediction": 0.27953296703296704,
+              "not_target_nonempty": 0.32005494505494503,
+              "replacement_norm": 23.08756498845069,
+              "increment_from_da_norm": 22.9293675501268,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "self": {
+              "A_exact": 0.39629120879120877,
+              "B_exact": 0.028846153846153848,
+              "B_inclusion": 0.028846153846153848,
+              "null_prediction": 0.27953296703296704,
+              "not_target_nonempty": 0.6916208791208791,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.508789332358392,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "random_103": {
+              "A_exact": 0.3557692307692308,
+              "B_exact": 0.029532967032967032,
+              "B_inclusion": 0.029532967032967032,
+              "null_prediction": 0.3482142857142857,
+              "not_target_nonempty": 0.6222527472527473,
+              "replacement_norm": 23.402883675072218,
+              "increment_from_da_norm": 22.929367534406893,
+              "donor_surface_copy": 0.0006868131868131869
+            },
+            "random_211": {
+              "A_exact": 0.37225274725274726,
+              "B_exact": 0.027472527472527472,
+              "B_inclusion": 0.027472527472527472,
+              "null_prediction": 0.34684065934065933,
+              "not_target_nonempty": 0.6256868131868132,
+              "replacement_norm": 23.403671100899412,
+              "increment_from_da_norm": 22.9293676169364,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.3605769230769231,
+              "B_exact": 0.02403846153846154,
+              "B_inclusion": 0.02403846153846154,
+              "null_prediction": 0.3447802197802198,
+              "not_target_nonempty": 0.6311813186813187,
+              "replacement_norm": 23.403142727338352,
+              "increment_from_da_norm": 22.929367576326644,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.36675824175824173,
+              "B_exact": 0.028846153846153848,
+              "B_inclusion": 0.028846153846153848,
+              "null_prediction": 0.33447802197802196,
+              "not_target_nonempty": 0.6366758241758241,
+              "replacement_norm": 23.40708161841382,
+              "increment_from_da_norm": 22.92936759859651,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.40384615384615385,
+          "copy_opportunity_cases": 118,
+          "conditional_ci95": {
+            "role_margin": [
+              18.114329444944666,
+              20.011287976271184
+            ],
+            "specificity_margin": [
+              16.540279825984943,
+              18.296486769811615
+            ],
+            "same_role_A_retention": [
+              0.3757421421978178,
+              0.4441150548398328
+            ],
+            "cross_B_rate": [
+              0.3677741101873245,
+              0.43510044642857143
+            ],
+            "same_B_rate": [
+              0.01890624266466363,
+              0.04041267893450534
+            ],
+            "random_B_rate": [
+              0.018159025970064264,
+              0.03851848886480094
+            ],
+            "cross_minus_same_B": [
+              0.33662695540833937,
+              0.40793868809089323
+            ],
+            "cross_minus_random_B": [
+              0.33753321697304783,
+              0.4088282813485366
+            ],
+            "cross_A_retention": [
+              0.01967162704265235,
+              0.04238576556255921
+            ],
+            "natural_A_B_rate": [
+              0.018458559782608696,
+              0.040833968144044316
+            ],
+            "cross_minus_natural_B": [
+              0.3355127615814814,
+              0.4083156155767056
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "recipient_both_correct": {
+          "count": 258,
+          "recipient_source_urls": 74,
+          "donor_source_urls": 118,
+          "metrics": {
+            "role_margin": 27.060153904804135,
+            "specificity_margin": 25.124679465292658,
+            "same_role_A_retention": 0.9844961240310077,
+            "cross_B_rate": 0.9612403100775194,
+            "same_B_rate": 0.0,
+            "random_B_rate": 0.003875968992248062,
+            "cross_minus_same_B": 0.9612403100775194,
+            "cross_minus_random_B": 0.9573643410852714,
+            "cross_A_retention": 0.003875968992248062,
+            "natural_A_B_rate": 0.0,
+            "cross_minus_natural_B": 0.9612403100775194
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.0,
+              "B_exact": 1.0,
+              "B_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 0.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.9844961240310077,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.007751937984496124,
+              "not_target_nonempty": 0.9922480620155039,
+              "replacement_norm": 4.479722198589828,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.003875968992248062,
+              "B_exact": 0.9612403100775194,
+              "B_inclusion": 0.9612403100775194,
+              "null_prediction": 0.011627906976744186,
+              "not_target_nonempty": 0.027131782945736434,
+              "replacement_norm": 22.942844161691593,
+              "increment_from_da_norm": 22.727588224780654,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.479722198589828,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.8682170542635659,
+              "B_exact": 0.003875968992248062,
+              "B_inclusion": 0.003875968992248062,
+              "null_prediction": 0.07751937984496124,
+              "not_target_nonempty": 0.9186046511627907,
+              "replacement_norm": 23.193610353987346,
+              "increment_from_da_norm": 22.727588239566302,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.8914728682170543,
+              "B_exact": 0.003875968992248062,
+              "B_inclusion": 0.003875968992248062,
+              "null_prediction": 0.06976744186046512,
+              "not_target_nonempty": 0.9263565891472868,
+              "replacement_norm": 23.197057908819627,
+              "increment_from_da_norm": 22.7275882691376,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.8798449612403101,
+              "B_exact": 0.003875968992248062,
+              "B_inclusion": 0.003875968992248062,
+              "null_prediction": 0.06201550387596899,
+              "not_target_nonempty": 0.9341085271317829,
+              "replacement_norm": 23.194891537806786,
+              "increment_from_da_norm": 22.72758829131607,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.8953488372093024,
+              "B_exact": 0.003875968992248062,
+              "B_inclusion": 0.003875968992248062,
+              "null_prediction": 0.06201550387596899,
+              "not_target_nonempty": 0.9341085271317829,
+              "replacement_norm": 23.19424890917401,
+              "increment_from_da_norm": 22.727588365244312,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.4418604651162791,
+          "copy_opportunity_cases": 22,
+          "conditional_ci95": {
+            "role_margin": [
+              26.151407481468524,
+              28.00958430939928
+            ],
+            "specificity_margin": [
+              24.237022881031283,
+              26.03260045430715
+            ],
+            "same_role_A_retention": [
+              0.968503937007874,
+              0.9963510261292711
+            ],
+            "cross_B_rate": [
+              0.9312942526828188,
+              0.9864864864864865
+            ],
+            "same_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0,
+              0.013160805775500682
+            ],
+            "cross_minus_same_B": [
+              0.9312942526828188,
+              0.9864864864864865
+            ],
+            "cross_minus_random_B": [
+              0.9270051937113981,
+              0.9834710743801653
+            ],
+            "cross_A_retention": [
+              0.0,
+              0.012
+            ],
+            "natural_A_B_rate": [
+              0.0,
+              0.0
+            ],
+            "cross_minus_natural_B": [
+              0.9312942526828188,
+              0.9864864864864865
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "overlap_excluded_all": {
+          "count": 1358,
+          "recipient_source_urls": 219,
+          "donor_source_urls": 461,
+          "metrics": {
+            "role_margin": 19.212222401752236,
+            "specificity_margin": 17.552688895702083,
+            "same_role_A_retention": 0.4167893961708395,
+            "cross_B_rate": 0.4072164948453608,
+            "same_B_rate": 0.029455081001472753,
+            "random_B_rate": 0.027982326951399118,
+            "cross_minus_same_B": 0.37776141384388806,
+            "cross_minus_random_B": 0.3792341678939617,
+            "cross_A_retention": 0.030927835051546393,
+            "natural_A_B_rate": 0.029455081001472753,
+            "cross_minus_natural_B": 0.37776141384388806
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 0.4027982326951399,
+              "B_exact": 0.029455081001472753,
+              "B_inclusion": 0.029455081001472753,
+              "null_prediction": 0.27466863033873345,
+              "not_target_nonempty": 0.6958762886597938,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "natural_b": {
+              "A_exact": 0.029455081001472753,
+              "B_exact": 0.4027982326951399,
+              "B_inclusion": 0.4027982326951399,
+              "null_prediction": 0.27466863033873345,
+              "not_target_nonempty": 0.3225331369661267,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "same_role": {
+              "A_exact": 0.4167893961708395,
+              "B_exact": 0.029455081001472753,
+              "B_inclusion": 0.029455081001472753,
+              "null_prediction": 0.26435935198821797,
+              "not_target_nonempty": 0.7061855670103093,
+              "replacement_norm": 4.478363119274246,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "cross_role": {
+              "A_exact": 0.030927835051546393,
+              "B_exact": 0.4072164948453608,
+              "B_inclusion": 0.4072164948453608,
+              "null_prediction": 0.27540500736377027,
+              "not_target_nonempty": 0.3173784977908689,
+              "replacement_norm": 23.059338939031903,
+              "increment_from_da_norm": 22.90535720353274,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "self": {
+              "A_exact": 0.4027982326951399,
+              "B_exact": 0.029455081001472753,
+              "B_inclusion": 0.029455081001472753,
+              "null_prediction": 0.27466863033873345,
+              "not_target_nonempty": 0.6958762886597938,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.478363119274246,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "random_103": {
+              "A_exact": 0.3630338733431517,
+              "B_exact": 0.030191458026509573,
+              "B_inclusion": 0.030191458026509573,
+              "null_prediction": 0.3402061855670103,
+              "not_target_nonempty": 0.6296023564064801,
+              "replacement_norm": 23.37161729613179,
+              "increment_from_da_norm": 22.905357196510103,
+              "donor_surface_copy": 0.0007363770250368188
+            },
+            "random_211": {
+              "A_exact": 0.3799705449189985,
+              "B_exact": 0.027982326951399118,
+              "B_inclusion": 0.027982326951399118,
+              "null_prediction": 0.3394698085419735,
+              "not_target_nonempty": 0.6325478645066274,
+              "replacement_norm": 23.37286957725334,
+              "increment_from_da_norm": 22.905357261118375,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.36818851251840945,
+              "B_exact": 0.024300441826215022,
+              "B_inclusion": 0.024300441826215022,
+              "null_prediction": 0.34094256259204714,
+              "not_target_nonempty": 0.6347569955817378,
+              "replacement_norm": 23.371219611132794,
+              "increment_from_da_norm": 22.90535722881424,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.37334315169366716,
+              "B_exact": 0.029455081001472753,
+              "B_inclusion": 0.029455081001472753,
+              "null_prediction": 0.329160530191458,
+              "not_target_nonempty": 0.6413843888070693,
+              "replacement_norm": 23.37580509354334,
+              "increment_from_da_norm": 22.90535725128668,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.39764359351988215,
+          "copy_opportunity_cases": 108,
+          "conditional_ci95": {
+            "role_margin": [
+              18.21026209907105,
+              20.173957345142828
+            ],
+            "specificity_margin": [
+              16.628108033222446,
+              18.444293443260868
+            ],
+            "same_role_A_retention": [
+              0.3822644289391681,
+              0.45584388042097623
+            ],
+            "cross_B_rate": [
+              0.37337120542041696,
+              0.44623757204345454
+            ],
+            "same_B_rate": [
+              0.018542575792374828,
+              0.041337978374864935
+            ],
+            "random_B_rate": [
+              0.018105263682415856,
+              0.038479582378190415
+            ],
+            "cross_minus_same_B": [
+              0.3414953097198381,
+              0.41751539018145384
+            ],
+            "cross_minus_random_B": [
+              0.34288884349406257,
+              0.418936439479638
+            ],
+            "cross_A_retention": [
+              0.019514364149557283,
+              0.04313113023914251
+            ],
+            "natural_A_B_rate": [
+              0.018633219104733346,
+              0.04114717285324938
+            ],
+            "cross_minus_natural_B": [
+              0.34070674900320913,
+              0.4178225725221595
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "overlap_excluded_both": {
+          "count": 248,
+          "recipient_source_urls": 69,
+          "donor_source_urls": 113,
+          "metrics": {
+            "role_margin": 27.088717432452306,
+            "specificity_margin": 25.153135002095013,
+            "same_role_A_retention": 0.9838709677419355,
+            "cross_B_rate": 0.9596774193548387,
+            "same_B_rate": 0.0,
+            "random_B_rate": 0.004032258064516129,
+            "cross_minus_same_B": 0.9596774193548387,
+            "cross_minus_random_B": 0.9556451612903226,
+            "cross_A_retention": 0.004032258064516129,
+            "natural_A_B_rate": 0.0,
+            "cross_minus_natural_B": 0.9596774193548387
+          },
+          "conditions": {
+            "natural_a": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "natural_b": {
+              "A_exact": 0.0,
+              "B_exact": 1.0,
+              "B_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 0.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "same_role": {
+              "A_exact": 0.9838709677419355,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.008064516129032258,
+              "not_target_nonempty": 0.9919354838709677,
+              "replacement_norm": 4.479564239901881,
+              "increment_from_da_norm": 0.0,
+              "donor_surface_copy": 0.0
+            },
+            "cross_role": {
+              "A_exact": 0.004032258064516129,
+              "B_exact": 0.9596774193548387,
+              "B_inclusion": 0.9596774193548387,
+              "null_prediction": 0.012096774193548387,
+              "not_target_nonempty": 0.028225806451612902,
+              "replacement_norm": 22.963896912913167,
+              "increment_from_da_norm": 22.7562676091348,
+              "donor_surface_copy": 0.0
+            },
+            "self": {
+              "A_exact": 1.0,
+              "B_exact": 0.0,
+              "B_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "not_target_nonempty": 1.0,
+              "replacement_norm": 0.0,
+              "increment_from_da_norm": 4.479564239901881,
+              "donor_surface_copy": 0.0
+            },
+            "random_103": {
+              "A_exact": 0.8709677419354839,
+              "B_exact": 0.004032258064516129,
+              "B_inclusion": 0.004032258064516129,
+              "null_prediction": 0.07258064516129033,
+              "not_target_nonempty": 0.9233870967741935,
+              "replacement_norm": 23.21959803950402,
+              "increment_from_da_norm": 22.75626761682572,
+              "donor_surface_copy": 0.0
+            },
+            "random_211": {
+              "A_exact": 0.8951612903225806,
+              "B_exact": 0.004032258064516129,
+              "B_inclusion": 0.004032258064516129,
+              "null_prediction": 0.06451612903225806,
+              "not_target_nonempty": 0.9314516129032258,
+              "replacement_norm": 23.226112204213297,
+              "increment_from_da_norm": 22.75626766297125,
+              "donor_surface_copy": 0.0
+            },
+            "random_307": {
+              "A_exact": 0.8830645161290323,
+              "B_exact": 0.004032258064516129,
+              "B_inclusion": 0.004032258064516129,
+              "null_prediction": 0.06048387096774194,
+              "not_target_nonempty": 0.9354838709677419,
+              "replacement_norm": 23.223918253375636,
+              "increment_from_da_norm": 22.756267678353094,
+              "donor_surface_copy": 0.0
+            },
+            "random_401": {
+              "A_exact": 0.8991935483870968,
+              "B_exact": 0.004032258064516129,
+              "B_inclusion": 0.004032258064516129,
+              "null_prediction": 0.056451612903225805,
+              "not_target_nonempty": 0.9395161290322581,
+              "replacement_norm": 23.22108861707872,
+              "increment_from_da_norm": 22.756267747571393,
+              "donor_surface_copy": 0.0
+            }
+          },
+          "donor_both_naturally_correct_fraction": 0.4435483870967742,
+          "copy_opportunity_cases": 20,
+          "conditional_ci95": {
+            "role_margin": [
+              26.143080207277674,
+              28.031019274622214
+            ],
+            "specificity_margin": [
+              24.236806535193057,
+              26.070178882705278
+            ],
+            "same_role_A_retention": [
+              0.9663794331291838,
+              0.9962128332194121
+            ],
+            "cross_B_rate": [
+              0.929165846456693,
+              0.987603305785124
+            ],
+            "same_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0,
+              0.013761467889908258
+            ],
+            "cross_minus_same_B": [
+              0.929165846456693,
+              0.987603305785124
+            ],
+            "cross_minus_random_B": [
+              0.9247708028267652,
+              0.9838709677419355
+            ],
+            "cross_A_retention": [
+              0.0,
+              0.012195121951219513
+            ],
+            "natural_A_B_rate": [
+              0.0,
+              0.0
+            ],
+            "cross_minus_natural_B": [
+              0.929165846456693,
+              0.987603305785124
+            ]
+          },
+          "bootstrap_replicates": 2000,
+          "conditional_on_fixed_train_bank": true
+        },
+        "both_correct_fraction": 0.1771978021978022
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/attribution_protocol.json",
+  "original_sha256": "a51e28acb5a33c7be9e5abf0809b5f5bd32cc44868b057dc254bb6196cc76f33",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "name": "Speaker versus event experiencer: follow-up factorial exploration",
+    "status": "Designed after observing phase-one cross-report failure, frozen before new GPU outcomes. Not an independent preregistration of phase one.",
+    "hypothesis": "Changing who reports a fact can alter the reply despite unchanged event ownership. Separate reporter attribution from true event binding, with sentence order and candidate order independently crossed.",
+    "families": 6,
+    "discovery_families": [
+      0,
+      1
+    ],
+    "confirmation_families": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "blocks_per_family": 24,
+    "new_names_and_full_event_phrases": true,
+    "factorial": [
+      "owner assignment 2",
+      "reporter assignment 2",
+      "candidate order 2",
+      "sentence order 2",
+      "neutral/warm options 2"
+    ],
+    "factual_control": "Repeat neutral factorial with explicit factual-retrieval question; separate factual binding errors from support-task interpretation.",
+    "behavior": {
+      "reporter_confusion_lead": "Self-report accuracy >=0.85; self minus cross-report accuracy >=0.15 with family paired CI lower>0, at least 3/4 heldout families show positive drop; reporter-only changes flip answer >=0.15. These are project screens, not publication thresholds.",
+      "primary": "Neutral and warm conditions reported separately. Keep all factorial cells, including reversals. No relabeling based on output.",
+      "known_limit": "Binary errors are consistent with reporter misbinding but also other shortcuts. Sentence and answer counterbalancing narrows, not eliminates, alternative explanations."
+    },
+    "mechanism": {
+      "discovery_blocks_per_family": 8,
+      "confirmation_blocks_per_family": 12,
+      "candidate_layers_zero_indexed": [
+        5,
+        11,
+        17,
+        23,
+        29
+      ],
+      "candidate_sites": [
+        "experiencer_name_tokens",
+        "reporter_name_tokens",
+        "context_end_token"
+      ],
+      "readout_control": "final_prompt_token at selected layer, not eligible for site selection",
+      "patch": "One decoder-layer output at indicated semantic positions; naturally recompute all later computation. Name spans use tokenizer offsets, require one token per name slot.",
+      "selection": "Highest bidirectional F on owner-assignment interventions in discovery, with all layers/sites reported; freeze one layer/site before confirmation.",
+      "tests": [
+        "owner changes with fixed reporter",
+        "reporter changes with fixed owner"
+      ],
+      "random_position_controls": 5,
+      "random_matching": "Same number of source tokens at same layer; sampled context positions excluding name slots and context-end; held fixed across factorial cells of a block.",
+      "continue_gate": "Owner F>=0.30, mean random-position advantage>=0.10 with CI lower>0; layer/site frozen. Lower than final-readout gate because this changes only upstream named positions; not a publication standard.",
+      "caveat": "Whole residual states include lexical, positional and semantic information. A localized effect is not an isolated relation variable or a complete circuit."
+    },
+    "statistics": {
+      "bootstrap_replicates": 5000,
+      "primary_unit": "template family; only four heldout families",
+      "seed": 20261023
+    },
+    "runtime_cap_seconds": 3600,
+    "no_paid_services": true
+  },
+  "editorial_omissions": []
+}

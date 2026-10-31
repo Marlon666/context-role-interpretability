@@ -1,0 +1,1473 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/causal_confirmation/seed_43/summary.json",
+  "original_sha256": "376ba4e51f9f26d7333680d8e138dd91b1ab1eac86ca8965b617a61945789d7e",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "TEST_ANALYSIS_PENDING_INDEPENDENT_AUDIT",
+    "seed": 43,
+    "frozen_layer": 2,
+    "layers": [
+      {
+        "layer": 0,
+        "all_eligible": {
+          "count": 1496,
+          "source_urls": 236,
+          "means": {
+            "query_minus_random_margin": 17.418664921521934,
+            "query_delta_margin": 19.117155130511836,
+            "query_minus_natural_B_rate": 0.3643048128342246,
+            "query_minus_random_B_rate": 0.3638034759358289,
+            "query_B_rate": 0.393048128342246,
+            "random_B_rate": 0.02924465240641711,
+            "context_B_rate": 0.02874331550802139
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              16.39069682779626,
+              18.311347410942044
+            ],
+            "query_delta_margin": [
+              18.071881868245228,
+              20.05674239306631
+            ],
+            "query_minus_natural_B_rate": [
+              0.32577329717025183,
+              0.3998809523809524
+            ],
+            "query_minus_random_B_rate": [
+              0.3266685997695479,
+              0.39832515113583156
+            ],
+            "query_B_rate": [
+              0.3582919097511609,
+              0.4269779135338346
+            ],
+            "random_B_rate": [
+              0.019471762099038333,
+              0.039871105094694645
+            ],
+            "context_B_rate": [
+              0.01826719777820598,
+              0.03994628099173553
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "natural_b": {
+              "donor_exact": 0.393048128342246,
+              "recipient_exact": 0.02874331550802139,
+              "donor_inclusion": 0.393048128342246,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.32486631016042783,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.393048128342246,
+              "recipient_exact": 0.02874331550802139,
+              "donor_inclusion": 0.393048128342246,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.32486631016042783,
+              "donor_natural_match": 1.0
+            },
+            "self": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "context": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "random_103": {
+              "donor_exact": 0.026737967914438502,
+              "recipient_exact": 0.34558823529411764,
+              "donor_inclusion": 0.026737967914438502,
+              "null_prediction": 0.3502673796791444,
+              "extra_or_wrong": 0.6229946524064172,
+              "donor_natural_match": 0.1657754010695187
+            },
+            "random_211": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.35561497326203206,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.3335561497326203,
+              "extra_or_wrong": 0.6377005347593583,
+              "donor_natural_match": 0.1590909090909091
+            },
+            "random_307": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.34558823529411764,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.34759358288770054,
+              "extra_or_wrong": 0.6236631016042781,
+              "donor_natural_match": 0.16644385026737968
+            },
+            "random_401": {
+              "donor_exact": 0.032754010695187165,
+              "recipient_exact": 0.35093582887700536,
+              "donor_inclusion": 0.032754010695187165,
+              "null_prediction": 0.34759358288770054,
+              "extra_or_wrong": 0.6196524064171123,
+              "donor_natural_match": 0.16109625668449198
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "both_correct": {
+          "count": 260,
+          "source_urls": 75,
+          "means": {
+            "query_minus_random_margin": 25.122230206894724,
+            "query_delta_margin": 27.264971991227224,
+            "query_minus_natural_B_rate": 1.0,
+            "query_minus_random_B_rate": 0.9913461538461539,
+            "query_B_rate": 1.0,
+            "random_B_rate": 0.008653846153846154,
+            "context_B_rate": 0.0
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              24.235713615410607,
+              25.965585042239454
+            ],
+            "query_delta_margin": [
+              26.34807035979801,
+              28.16300567006742
+            ],
+            "query_minus_natural_B_rate": [
+              1.0,
+              1.0
+            ],
+            "query_minus_random_B_rate": [
+              0.9798915653008963,
+              0.9989406779661016
+            ],
+            "query_B_rate": [
+              1.0,
+              1.0
+            ],
+            "random_B_rate": [
+              0.001059322033898305,
+              0.020108434699103693
+            ],
+            "context_B_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "natural_b": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "self": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "context": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_103": {
+              "donor_exact": 0.007692307692307693,
+              "recipient_exact": 0.8192307692307692,
+              "donor_inclusion": 0.007692307692307693,
+              "null_prediction": 0.11923076923076924,
+              "extra_or_wrong": 0.8730769230769231,
+              "donor_natural_match": 0.007692307692307693
+            },
+            "random_211": {
+              "donor_exact": 0.0038461538461538464,
+              "recipient_exact": 0.8538461538461538,
+              "donor_inclusion": 0.0038461538461538464,
+              "null_prediction": 0.08076923076923077,
+              "extra_or_wrong": 0.9153846153846154,
+              "donor_natural_match": 0.0038461538461538464
+            },
+            "random_307": {
+              "donor_exact": 0.011538461538461539,
+              "recipient_exact": 0.85,
+              "donor_inclusion": 0.011538461538461539,
+              "null_prediction": 0.07307692307692308,
+              "extra_or_wrong": 0.9153846153846154,
+              "donor_natural_match": 0.011538461538461539
+            },
+            "random_401": {
+              "donor_exact": 0.011538461538461539,
+              "recipient_exact": 0.8423076923076923,
+              "donor_inclusion": 0.011538461538461539,
+              "null_prediction": 0.1076923076923077,
+              "extra_or_wrong": 0.8807692307692307,
+              "donor_natural_match": 0.011538461538461539
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "overlap_excluded_all": {
+          "count": 1392,
+          "source_urls": 222,
+          "means": {
+            "query_minus_random_margin": 17.477503956302073,
+            "query_delta_margin": 19.205474033844713,
+            "query_minus_natural_B_rate": 0.3706896551724138,
+            "query_minus_random_B_rate": 0.3703304597701149,
+            "query_B_rate": 0.3994252873563218,
+            "random_B_rate": 0.029094827586206896,
+            "context_B_rate": 0.028735632183908046
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              16.48224484937877,
+              18.50462899912885
+            ],
+            "query_delta_margin": [
+              18.16822628063759,
+              20.259097216975928
+            ],
+            "query_minus_natural_B_rate": [
+              0.3301489245551934,
+              0.4117260856668921
+            ],
+            "query_minus_random_B_rate": [
+              0.33164569704628805,
+              0.41039808396975813
+            ],
+            "query_B_rate": [
+              0.36301994906621393,
+              0.4388228036467752
+            ],
+            "random_B_rate": [
+              0.019633163684576155,
+              0.03956192285717746
+            ],
+            "context_B_rate": [
+              0.017990575790536104,
+              0.040503945359473575
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "natural_b": {
+              "donor_exact": 0.3994252873563218,
+              "recipient_exact": 0.028735632183908046,
+              "donor_inclusion": 0.3994252873563218,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.3218390804597701,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.3994252873563218,
+              "recipient_exact": 0.028735632183908046,
+              "donor_inclusion": 0.3994252873563218,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.3218390804597701,
+              "donor_natural_match": 1.0
+            },
+            "self": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "context": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "random_103": {
+              "donor_exact": 0.02658045977011494,
+              "recipient_exact": 0.35201149425287354,
+              "donor_inclusion": 0.02658045977011494,
+              "null_prediction": 0.34339080459770116,
+              "extra_or_wrong": 0.6300287356321839,
+              "donor_natural_match": 0.16666666666666666
+            },
+            "random_211": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3599137931034483,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.32830459770114945,
+              "extra_or_wrong": 0.6429597701149425,
+              "donor_natural_match": 0.16020114942528735
+            },
+            "random_307": {
+              "donor_exact": 0.028017241379310345,
+              "recipient_exact": 0.35201149425287354,
+              "donor_inclusion": 0.028017241379310345,
+              "null_prediction": 0.34123563218390807,
+              "extra_or_wrong": 0.6307471264367817,
+              "donor_natural_match": 0.16666666666666666
+            },
+            "random_401": {
+              "donor_exact": 0.033045977011494254,
+              "recipient_exact": 0.35704022988505746,
+              "donor_inclusion": 0.033045977011494254,
+              "null_prediction": 0.34123563218390807,
+              "extra_or_wrong": 0.6257183908045977,
+              "donor_natural_match": 0.16235632183908047
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "overlap_excluded_both": {
+          "count": 250,
+          "source_urls": 70,
+          "means": {
+            "query_minus_random_margin": 25.115958902546204,
+            "query_delta_margin": 27.284051224827767,
+            "query_minus_natural_B_rate": 1.0,
+            "query_minus_random_B_rate": 0.991,
+            "query_B_rate": 1.0,
+            "random_B_rate": 0.009,
+            "context_B_rate": 0.0
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              24.171834797388676,
+              26.031948981664232
+            ],
+            "query_delta_margin": [
+              26.27580961415873,
+              28.253592432653726
+            ],
+            "query_minus_natural_B_rate": [
+              1.0,
+              1.0
+            ],
+            "query_minus_random_B_rate": [
+              0.9794772787846482,
+              0.998821566124286
+            ],
+            "query_B_rate": [
+              1.0,
+              1.0
+            ],
+            "random_B_rate": [
+              0.0011784338757140384,
+              0.02052272121535181
+            ],
+            "context_B_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "natural_b": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "self": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "context": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_103": {
+              "donor_exact": 0.008,
+              "recipient_exact": 0.82,
+              "donor_inclusion": 0.008,
+              "null_prediction": 0.116,
+              "extra_or_wrong": 0.876,
+              "donor_natural_match": 0.008
+            },
+            "random_211": {
+              "donor_exact": 0.004,
+              "recipient_exact": 0.852,
+              "donor_inclusion": 0.004,
+              "null_prediction": 0.08,
+              "extra_or_wrong": 0.916,
+              "donor_natural_match": 0.004
+            },
+            "random_307": {
+              "donor_exact": 0.012,
+              "recipient_exact": 0.848,
+              "donor_inclusion": 0.012,
+              "null_prediction": 0.072,
+              "extra_or_wrong": 0.916,
+              "donor_natural_match": 0.012
+            },
+            "random_401": {
+              "donor_exact": 0.012,
+              "recipient_exact": 0.844,
+              "donor_inclusion": 0.012,
+              "null_prediction": 0.104,
+              "extra_or_wrong": 0.884,
+              "donor_natural_match": 0.012
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        }
+      },
+      {
+        "layer": 2,
+        "all_eligible": {
+          "count": 1496,
+          "source_urls": 236,
+          "means": {
+            "query_minus_random_margin": 17.317482921465132,
+            "query_delta_margin": 18.880182313638176,
+            "query_minus_natural_B_rate": 0.3609625668449198,
+            "query_minus_random_B_rate": 0.36263368983957217,
+            "query_B_rate": 0.3897058823529412,
+            "random_B_rate": 0.027072192513368985,
+            "context_B_rate": 0.02874331550802139
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              16.362204709990763,
+              18.204989844917844
+            ],
+            "query_delta_margin": [
+              17.854872925197878,
+              19.815267975357305
+            ],
+            "query_minus_natural_B_rate": [
+              0.3240015502914548,
+              0.39702465503246753
+            ],
+            "query_minus_random_B_rate": [
+              0.32622880591630593,
+              0.3986035531370038
+            ],
+            "query_B_rate": [
+              0.3551690248241972,
+              0.4232864357864357
+            ],
+            "random_B_rate": [
+              0.017528018485772543,
+              0.03735093593019227
+            ],
+            "context_B_rate": [
+              0.01826719777820598,
+              0.03994628099173553
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "natural_b": {
+              "donor_exact": 0.393048128342246,
+              "recipient_exact": 0.02874331550802139,
+              "donor_inclusion": 0.393048128342246,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.32486631016042783,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.3897058823529412,
+              "recipient_exact": 0.029411764705882353,
+              "donor_inclusion": 0.3897058823529412,
+              "null_prediction": 0.28810160427807485,
+              "extra_or_wrong": 0.32219251336898397,
+              "donor_natural_match": 0.9572192513368984
+            },
+            "self": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "context": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "random_103": {
+              "donor_exact": 0.02406417112299465,
+              "recipient_exact": 0.3482620320855615,
+              "donor_inclusion": 0.02406417112299465,
+              "null_prediction": 0.35962566844919786,
+              "extra_or_wrong": 0.6163101604278075,
+              "donor_natural_match": 0.1570855614973262
+            },
+            "random_211": {
+              "donor_exact": 0.030080213903743314,
+              "recipient_exact": 0.3516042780748663,
+              "donor_inclusion": 0.030080213903743314,
+              "null_prediction": 0.3502673796791444,
+              "extra_or_wrong": 0.6196524064171123,
+              "donor_natural_match": 0.1570855614973262
+            },
+            "random_307": {
+              "donor_exact": 0.02606951871657754,
+              "recipient_exact": 0.3549465240641711,
+              "donor_inclusion": 0.02606951871657754,
+              "null_prediction": 0.34558823529411764,
+              "extra_or_wrong": 0.6283422459893048,
+              "donor_natural_match": 0.1497326203208556
+            },
+            "random_401": {
+              "donor_exact": 0.02807486631016043,
+              "recipient_exact": 0.3582887700534759,
+              "donor_inclusion": 0.02807486631016043,
+              "null_prediction": 0.3522727272727273,
+              "extra_or_wrong": 0.6196524064171123,
+              "donor_natural_match": 0.15441176470588236
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "both_correct": {
+          "count": 260,
+          "source_urls": 75,
+          "means": {
+            "query_minus_random_margin": 25.05529013713822,
+            "query_delta_margin": 26.978081281497502,
+            "query_minus_natural_B_rate": 0.9576923076923077,
+            "query_minus_random_B_rate": 0.9576923076923077,
+            "query_B_rate": 0.9576923076923077,
+            "random_B_rate": 0.0,
+            "context_B_rate": 0.0
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              24.17689738111759,
+              25.928160435466726
+            ],
+            "query_delta_margin": [
+              26.035165059627307,
+              27.8762192999685
+            ],
+            "query_minus_natural_B_rate": [
+              0.9242363636363636,
+              0.988
+            ],
+            "query_minus_random_B_rate": [
+              0.9242363636363636,
+              0.988
+            ],
+            "query_B_rate": [
+              0.9242363636363636,
+              0.988
+            ],
+            "random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "context_B_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "natural_b": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.9576923076923077,
+              "recipient_exact": 0.0038461538461538464,
+              "donor_inclusion": 0.9576923076923077,
+              "null_prediction": 0.011538461538461539,
+              "extra_or_wrong": 0.03076923076923077,
+              "donor_natural_match": 0.9576923076923077
+            },
+            "self": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "context": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_103": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.8423076923076923,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.10384615384615385,
+              "extra_or_wrong": 0.8961538461538462,
+              "donor_natural_match": 0.0
+            },
+            "random_211": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.8461538461538461,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.09615384615384616,
+              "extra_or_wrong": 0.9038461538461539,
+              "donor_natural_match": 0.0
+            },
+            "random_307": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.8615384615384616,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.10384615384615385,
+              "extra_or_wrong": 0.8961538461538462,
+              "donor_natural_match": 0.0
+            },
+            "random_401": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.8730769230769231,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.08461538461538462,
+              "extra_or_wrong": 0.9153846153846154,
+              "donor_natural_match": 0.0
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "overlap_excluded_all": {
+          "count": 1392,
+          "source_urls": 222,
+          "means": {
+            "query_minus_random_margin": 17.39198261885114,
+            "query_delta_margin": 18.965096475928487,
+            "query_minus_natural_B_rate": 0.3670977011494253,
+            "query_minus_random_B_rate": 0.36889367816091956,
+            "query_B_rate": 0.3958333333333333,
+            "random_B_rate": 0.02693965517241379,
+            "context_B_rate": 0.028735632183908046
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              16.441266437630215,
+              18.37388944102294
+            ],
+            "query_delta_margin": [
+              17.926845122430265,
+              20.01188194449466
+            ],
+            "query_minus_natural_B_rate": [
+              0.32674556077412115,
+              0.40774142282136466
+            ],
+            "query_minus_random_B_rate": [
+              0.3286220112637709,
+              0.40894344414826733
+            ],
+            "query_B_rate": [
+              0.3594549707260758,
+              0.4341621856549058
+            ],
+            "random_B_rate": [
+              0.017021257125946234,
+              0.037950148809523784
+            ],
+            "context_B_rate": [
+              0.017990575790536104,
+              0.040503945359473575
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "natural_b": {
+              "donor_exact": 0.3994252873563218,
+              "recipient_exact": 0.028735632183908046,
+              "donor_inclusion": 0.3994252873563218,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.3218390804597701,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.3958333333333333,
+              "recipient_exact": 0.029454022988505746,
+              "donor_inclusion": 0.3958333333333333,
+              "null_prediction": 0.28448275862068967,
+              "extra_or_wrong": 0.319683908045977,
+              "donor_natural_match": 0.9547413793103449
+            },
+            "self": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "context": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "random_103": {
+              "donor_exact": 0.02442528735632184,
+              "recipient_exact": 0.35560344827586204,
+              "donor_inclusion": 0.02442528735632184,
+              "null_prediction": 0.35344827586206895,
+              "extra_or_wrong": 0.6221264367816092,
+              "donor_natural_match": 0.15876436781609196
+            },
+            "random_211": {
+              "donor_exact": 0.029454022988505746,
+              "recipient_exact": 0.35704022988505746,
+              "donor_inclusion": 0.029454022988505746,
+              "null_prediction": 0.3448275862068966,
+              "extra_or_wrong": 0.6257183908045977,
+              "donor_natural_match": 0.15948275862068967
+            },
+            "random_307": {
+              "donor_exact": 0.02586206896551724,
+              "recipient_exact": 0.3613505747126437,
+              "donor_inclusion": 0.02586206896551724,
+              "null_prediction": 0.3390804597701149,
+              "extra_or_wrong": 0.6350574712643678,
+              "donor_natural_match": 0.15229885057471265
+            },
+            "random_401": {
+              "donor_exact": 0.028017241379310345,
+              "recipient_exact": 0.3635057471264368,
+              "donor_inclusion": 0.028017241379310345,
+              "null_prediction": 0.34770114942528735,
+              "extra_or_wrong": 0.6242816091954023,
+              "donor_natural_match": 0.15732758620689655
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "overlap_excluded_both": {
+          "count": 250,
+          "source_urls": 70,
+          "means": {
+            "query_minus_random_margin": 25.065647270780058,
+            "query_delta_margin": 26.999307501003145,
+            "query_minus_natural_B_rate": 0.956,
+            "query_minus_random_B_rate": 0.956,
+            "query_B_rate": 0.956,
+            "random_B_rate": 0.0,
+            "context_B_rate": 0.0
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              24.16114535187593,
+              25.96671094037785
+            ],
+            "query_delta_margin": [
+              26.02708865727435,
+              27.950889589220512
+            ],
+            "query_minus_natural_B_rate": [
+              0.9190117053673391,
+              0.9847441334464234
+            ],
+            "query_minus_random_B_rate": [
+              0.9190117053673391,
+              0.9847441334464234
+            ],
+            "query_B_rate": [
+              0.9190117053673391,
+              0.9847441334464234
+            ],
+            "random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "context_B_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "natural_b": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.956,
+              "recipient_exact": 0.004,
+              "donor_inclusion": 0.956,
+              "null_prediction": 0.012,
+              "extra_or_wrong": 0.032,
+              "donor_natural_match": 0.956
+            },
+            "self": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "context": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_103": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.848,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.096,
+              "extra_or_wrong": 0.904,
+              "donor_natural_match": 0.0
+            },
+            "random_211": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.844,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.096,
+              "extra_or_wrong": 0.904,
+              "donor_natural_match": 0.0
+            },
+            "random_307": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.86,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.104,
+              "extra_or_wrong": 0.896,
+              "donor_natural_match": 0.0
+            },
+            "random_401": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.872,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.084,
+              "extra_or_wrong": 0.916,
+              "donor_natural_match": 0.0
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        }
+      },
+      {
+        "layer": 6,
+        "all_eligible": {
+          "count": 1496,
+          "source_urls": 236,
+          "means": {
+            "query_minus_random_margin": 0.0,
+            "query_delta_margin": 0.0,
+            "query_minus_natural_B_rate": 0.0,
+            "query_minus_random_B_rate": 0.0,
+            "query_B_rate": 0.02874331550802139,
+            "random_B_rate": 0.02874331550802139,
+            "context_B_rate": 0.02874331550802139
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              0.0,
+              0.0
+            ],
+            "query_delta_margin": [
+              0.0,
+              0.0
+            ],
+            "query_minus_natural_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_minus_random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_B_rate": [
+              0.01826719777820598,
+              0.03994628099173553
+            ],
+            "random_B_rate": [
+              0.01826719777820598,
+              0.03994628099173553
+            ],
+            "context_B_rate": [
+              0.01826719777820598,
+              0.03994628099173553
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "natural_b": {
+              "donor_exact": 0.393048128342246,
+              "recipient_exact": 0.02874331550802139,
+              "donor_inclusion": 0.393048128342246,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.32486631016042783,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "self": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "context": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.39237967914438504,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.28141711229946526,
+              "extra_or_wrong": 0.6898395721925134,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "random_103": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "random_211": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "random_307": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            },
+            "random_401": {
+              "donor_exact": 0.02874331550802139,
+              "recipient_exact": 0.393048128342246,
+              "donor_inclusion": 0.02874331550802139,
+              "null_prediction": 0.2820855614973262,
+              "extra_or_wrong": 0.6891711229946524,
+              "donor_natural_match": 0.13368983957219252
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "both_correct": {
+          "count": 260,
+          "source_urls": 75,
+          "means": {
+            "query_minus_random_margin": 0.0,
+            "query_delta_margin": 0.0,
+            "query_minus_natural_B_rate": 0.0,
+            "query_minus_random_B_rate": 0.0,
+            "query_B_rate": 0.0,
+            "random_B_rate": 0.0,
+            "context_B_rate": 0.0
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              0.0,
+              0.0
+            ],
+            "query_delta_margin": [
+              0.0,
+              0.0
+            ],
+            "query_minus_natural_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_minus_random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "context_B_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "natural_b": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "self": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "context": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.9961538461538462,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_103": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_211": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_307": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_401": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "overlap_excluded_all": {
+          "count": 1392,
+          "source_urls": 222,
+          "means": {
+            "query_minus_random_margin": 0.0,
+            "query_delta_margin": 0.0,
+            "query_minus_natural_B_rate": 0.0,
+            "query_minus_random_B_rate": 0.0,
+            "query_B_rate": 0.028735632183908046,
+            "random_B_rate": 0.028735632183908046,
+            "context_B_rate": 0.028735632183908046
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              0.0,
+              0.0
+            ],
+            "query_delta_margin": [
+              0.0,
+              0.0
+            ],
+            "query_minus_natural_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_minus_random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_B_rate": [
+              0.017990575790536104,
+              0.040503945359473575
+            ],
+            "random_B_rate": [
+              0.017990575790536104,
+              0.040503945359473575
+            ],
+            "context_B_rate": [
+              0.017990575790536104,
+              0.040503945359473575
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "natural_b": {
+              "donor_exact": 0.3994252873563218,
+              "recipient_exact": 0.028735632183908046,
+              "donor_inclusion": 0.3994252873563218,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.3218390804597701,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "self": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "context": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.39870689655172414,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27801724137931033,
+              "extra_or_wrong": 0.6932471264367817,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "random_103": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "random_211": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "random_307": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            },
+            "random_401": {
+              "donor_exact": 0.028735632183908046,
+              "recipient_exact": 0.3994252873563218,
+              "donor_inclusion": 0.028735632183908046,
+              "null_prediction": 0.27873563218390807,
+              "extra_or_wrong": 0.6925287356321839,
+              "donor_natural_match": 0.13649425287356323
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        },
+        "overlap_excluded_both": {
+          "count": 250,
+          "source_urls": 70,
+          "means": {
+            "query_minus_random_margin": 0.0,
+            "query_delta_margin": 0.0,
+            "query_minus_natural_B_rate": 0.0,
+            "query_minus_random_B_rate": 0.0,
+            "query_B_rate": 0.0,
+            "random_B_rate": 0.0,
+            "context_B_rate": 0.0
+          },
+          "ci95": {
+            "query_minus_random_margin": [
+              0.0,
+              0.0
+            ],
+            "query_delta_margin": [
+              0.0,
+              0.0
+            ],
+            "query_minus_natural_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_minus_random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "query_B_rate": [
+              0.0,
+              0.0
+            ],
+            "random_B_rate": [
+              0.0,
+              0.0
+            ],
+            "context_B_rate": [
+              0.0,
+              0.0
+            ]
+          },
+          "conditions": {
+            "natural_a": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "natural_b": {
+              "donor_exact": 1.0,
+              "recipient_exact": 0.0,
+              "donor_inclusion": 1.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 0.0,
+              "donor_natural_match": 1.0
+            },
+            "query": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "self": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "context": {
+              "donor_exact": 0.0,
+              "recipient_exact": 0.996,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_103": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_211": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_307": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            },
+            "random_401": {
+              "donor_exact": 0.0,
+              "recipient_exact": 1.0,
+              "donor_inclusion": 0.0,
+              "null_prediction": 0.0,
+              "extra_or_wrong": 1.0,
+              "donor_natural_match": 0.0
+            }
+          },
+          "bootstrap_replicates": 2000,
+          "bootstrap_seed": 1729
+        }
+      }
+    ],
+    "gates": {
+      "all_primary_ci_positive": true,
+      "sufficient_both_count": true,
+      "sufficient_both_sources": true,
+      "actual_B_gain": true,
+      "actual_B_random_gap": true,
+      "actual_B_random_ci_positive": true
+    },
+    "native_claim_passed": true,
+    "coverage": {
+      "original_directed_nonoverlap_single_gold_pairs": 3126,
+      "eligible_directed_pairs": 1496,
+      "eligible_events": 392,
+      "eligible_urls": 236,
+      "excluded": {
+        "different_role_length_or_mask": 1614,
+        "different_capacity": 16
+      },
+      "eligibility_uses_predictions": false
+    },
+    "selection_on_test": false
+  },
+  "editorial_omissions": []
+}

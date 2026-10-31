@@ -1,0 +1,4064 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_fusion/results/analysis_summary.json",
+  "original_sha256": "15644e83e002c9f153207ea0cd4dfa75042c960a33f4661ee49b8948c87e88f8",
+  "selected_fields_only": true,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "natural_fixed_seed_mean": {
+      "val": {
+        "response_only": {
+          "macro_f1": {
+            "estimate": 0.8467143087061394,
+            "ci95": [
+              0.8141080050293201,
+              0.8785681260950582
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.852180339985218,
+            "ci95": [
+              0.8212440870387892,
+              0.8829639440765269
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.42216996506923204,
+            "ci95": [
+              0.3267511586579691,
+              0.5246973044944918
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 3.8531663412903145,
+            "ci95": [
+              3.5364292203100685,
+              4.171064082423541
+            ]
+          }
+        },
+        "context_CE": {
+          "macro_f1": {
+            "estimate": 0.8487227052743274,
+            "ci95": [
+              0.8169897479146584,
+              0.8795448419617219
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8543976348854397,
+            "ci95": [
+              0.8240946045824096,
+              0.8844451802796174
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.40998822049067174,
+            "ci95": [
+              0.3233501461601455,
+              0.5058274267497123
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 3.6316128929671527,
+            "ci95": [
+              3.337519943742239,
+              3.9302975341454287
+            ]
+          }
+        },
+        "context_CE_plus_correspondence": {
+          "macro_f1": {
+            "estimate": 0.8509900887388616,
+            "ci95": [
+              0.8192725888956318,
+              0.8819824192878871
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8566149297856614,
+            "ci95": [
+              0.8266954277286136,
+              0.88641425389755
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.40578778691448275,
+            "ci95": [
+              0.3197796513121125,
+              0.5012425108516815
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 3.498234378692955,
+            "ci95": [
+              3.211485353394774,
+              3.789281249294355
+            ]
+          }
+        }
+      },
+      "test": {
+        "response_only": {
+          "macro_f1": {
+            "estimate": 0.861244396923711,
+            "ci95": [
+              0.8299923538109883,
+              0.8903840932203883
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.862094395280236,
+            "ci95": [
+              0.8314855875831486,
+              0.8908611175800858
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.3976471605494724,
+            "ci95": [
+              0.3082189475004202,
+              0.4942817644088508
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 3.8484885439290086,
+            "ci95": [
+              3.5230930111020804,
+              4.166167929069587
+            ]
+          }
+        },
+        "context_CE": {
+          "macro_f1": {
+            "estimate": 0.8578819825110745,
+            "ci95": [
+              0.8272461055460896,
+              0.8871814395242421
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8591445427728613,
+            "ci95": [
+              0.8285714285714286,
+              0.8888888888888888
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.4004780663288088,
+            "ci95": [
+              0.3124329185288177,
+              0.4944389500129878
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 3.615385996628001,
+            "ci95": [
+              3.3140660317435877,
+              3.910488156841757
+            ]
+          }
+        },
+        "context_CE_plus_correspondence": {
+          "macro_f1": {
+            "estimate": 0.8512044083191567,
+            "ci95": [
+              0.8204603585477059,
+              0.8802838618142026
+            ]
+          },
+          "accuracy": {
+            "estimate": 0.8525073746312684,
+            "ci95": [
+              0.8226164079822617,
+              0.8817442719881744
+            ]
+          },
+          "cross_entropy": {
+            "estimate": 0.387385169649042,
+            "ci95": [
+              0.30518649704551254,
+              0.47381142153171235
+            ]
+          },
+          "gold_logit_margin": {
+            "estimate": 3.4918954326372162,
+            "ci95": [
+              3.2024925111492526,
+              3.7749082136542222
+            ]
+          }
+        }
+      }
+    },
+    "quartet_fixed_seed_mean": {
+      "val": {
+        "response_only": {
+          "baseline": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context_CE": {
+          "baseline": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5243243243243244,
+                  "ci95": [
+                    0.48108108108108105,
+                    0.5675675675675675
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.021264198921654407,
+                  "ci95": [
+                    -0.03109981528740284,
+                    0.07316798238140351
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.4828828828828829,
+                  "ci95": [
+                    0.4396396396396396,
+                    0.5261261261261261
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.017328442586166365,
+                  "ci95": [
+                    -0.029902341000658157,
+                    0.06255323646130737
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.48828828828828835,
+                  "ci95": [
+                    0.4468468468468469,
+                    0.5279729729729724
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.002138982041159997,
+                  "ci95": [
+                    -0.006774417909820824,
+                    0.011379083418793364
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5207207207207207,
+                  "ci95": [
+                    0.47927927927927927,
+                    0.5621621621621622
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.003898080455470696,
+                  "ci95": [
+                    -0.005766826873940945,
+                    0.013642238911594206
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context_CE_plus_correspondence": {
+          "baseline": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5099099099099099,
+                  "ci95": [
+                    0.4666666666666666,
+                    0.554954954954955
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.03797785092380133,
+                  "ci95": [
+                    -0.02135039339374818,
+                    0.09935493289140629
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.48648648648648646,
+                  "ci95": [
+                    0.4432432432432432,
+                    0.5315315315315315
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.004190127935831074,
+                  "ci95": [
+                    -0.057625185350241415,
+                    0.06880754972115859
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5927927927927928,
+                  "ci95": [
+                    0.5423423423423422,
+                    0.645045045045045
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.06534146795029383,
+                  "ci95": [
+                    0.023564343251797123,
+                    0.10806730090093539
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.572972972972973,
+                  "ci95": [
+                    0.5243243243243243,
+                    0.6234234234234234
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.046314716768773016,
+                  "ci95": [
+                    0.005080722766224509,
+                    0.08710143940482168
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      },
+      "test": {
+        "response_only": {
+          "baseline": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "blind_context_mean": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "uniform_context": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context_CE": {
+          "baseline": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.47322970639032813,
+                  "ci95": [
+                    0.4300518134715026,
+                    0.5164075993091537
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": -0.03084716881063987,
+                  "ci95": [
+                    -0.0835248877830596,
+                    0.020804692465007296
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.4386873920552677,
+                  "ci95": [
+                    0.39378238341968913,
+                    0.48186528497409326
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": -0.03137538089844783,
+                  "ci95": [
+                    -0.08773182662670775,
+                    0.02383702307339756
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.48186528497409326,
+                  "ci95": [
+                    0.44214162348877367,
+                    0.5233160621761658
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0024621908694492825,
+                  "ci95": [
+                    -0.008323657910231161,
+                    0.0135904098329762
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.47668393782383417,
+                  "ci95": [
+                    0.4335060449050086,
+                    0.5198618307426598
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.003403669192024631,
+                  "ci95": [
+                    -0.0064578386331367145,
+                    0.01313004948440875
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "blind_context_mean": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "uniform_context": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.4715025906735752,
+                  "ci95": [
+                    0.42832469775474963,
+                    0.5164075993091538
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": -0.009832426728696815,
+                  "ci95": [
+                    -0.0329527439232037,
+                    0.012657807582081721
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.45250431778929184,
+                  "ci95": [
+                    0.4093264248704663,
+                    0.4974093264248705
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": -0.023043181975002183,
+                  "ci95": [
+                    -0.044503542006382506,
+                    -0.000692664303745284
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.49222797927461137,
+                  "ci95": [
+                    0.4542314335060449,
+                    0.5302245250431779
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.000596329445559821,
+                  "ci95": [
+                    -0.003928025322735056,
+                    0.005066224832983692
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5077720207253885,
+                  "ci95": [
+                    0.46977547495682215,
+                    0.5457685664939551
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0014332044075061412,
+                  "ci95": [
+                    -0.0027449010920410073,
+                    0.005445184681720593
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "context_CE_plus_correspondence": {
+          "baseline": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.4680483592400691,
+                  "ci95": [
+                    0.42314335060449054,
+                    0.5146804835924007
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.001123817174414748,
+                  "ci95": [
+                    -0.06257379414480883,
+                    0.06379277636040188
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.49222797927461137,
+                  "ci95": [
+                    0.44559585492227977,
+                    0.538860103626943
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": -0.006504724723779933,
+                  "ci95": [
+                    -0.07198068092616165,
+                    0.058941142135406764
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.535405872193437,
+                  "ci95": [
+                    0.4835924006908463,
+                    0.5855354058721928
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.04518371000385318,
+                  "ci95": [
+                    0.002821639414426519,
+                    0.08955990505531289
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5509499136442141,
+                  "ci95": [
+                    0.5043177892918825,
+                    0.5993091537132987
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.04907738360043917,
+                  "ci95": [
+                    0.010132935346387302,
+                    0.09115130141937307
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          },
+          "gate0": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "blind_context_mean": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5,
+                  "ci95": [
+                    0.5,
+                    0.5
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 1.0,
+                  "ci95": [
+                    1.0,
+                    1.0
+                  ]
+                }
+              }
+            }
+          },
+          "uniform_context": {
+            "empathy": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.48704663212435234,
+                  "ci95": [
+                    0.4404145077720207,
+                    0.5354058721934369
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": -0.0012800412024138099,
+                  "ci95": [
+                    -0.036173141861072254,
+                    0.032696713006649857
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5008635578583766,
+                  "ci95": [
+                    0.45077720207253885,
+                    0.5509499136442142
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": -0.010057845059621418,
+                  "ci95": [
+                    -0.046867096136462436,
+                    0.026000146195010978
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            },
+            "membership": {
+              "random": {
+                "quartet_accuracy": {
+                  "estimate": 0.5440414507772021,
+                  "ci95": [
+                    0.48877374784110533,
+                    0.5993091537132987
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.04509261489629871,
+                  "ci95": [
+                    0.004234958827754545,
+                    0.08655424786414963
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "hard": {
+                "quartet_accuracy": {
+                  "estimate": 0.5854922279792746,
+                  "ci95": [
+                    0.5319516407599308,
+                    0.6390328151986183
+                  ]
+                },
+                "mean_interaction": {
+                  "estimate": 0.053718495087288744,
+                  "ci95": [
+                    0.019022433206721312,
+                    0.09053843067048634
+                  ]
+                },
+                "tie_rate": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "natural_contrasts": {
+      "val": {
+        "context_CE_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    -0.01702707712980659,
+                    0.017592534837407456
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    -0.015590200445434355,
+                    0.01758241758241763
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.015863615610100967,
+                  "ci95": [
+                    -0.04442031427213686,
+                    0.014409905677924124
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.07561755370546974,
+                  "ci95": [
+                    -0.15924234402662726,
+                    0.0048043298468301
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.015521064301552107,
+                "ci95": [
+                  0.004454342984409799,
+                  0.02869757174392936
+                ],
+                "count": 7
+              },
+              "rescue": {
+                "estimate": 0.015521064301552107,
+                "ci95": [
+                  0.004454342984409799,
+                  0.02869757174392936
+                ],
+                "count": 7
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.01060015420040461,
+                  "ci95": [
+                    -0.010007987395090064,
+                    0.0320295692384961
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.011086474501108667,
+                  "ci95": [
+                    -0.008849557522123908,
+                    0.031180400890868598
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.014853631001233436,
+                  "ci95": [
+                    -0.051095942743182576,
+                    0.019377161700979483
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.1330208833512132,
+                  "ci95": [
+                    -0.2365171872542324,
+                    -0.02753938053777358
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.017738359201773836,
+                "ci95": [
+                  0.0066518847006651885,
+                  0.031042128603104215
+                ],
+                "count": 8
+              },
+              "rescue": {
+                "estimate": 0.028824833702882482,
+                "ci95": [
+                  0.015384615384615385,
+                  0.04625805934008223
+                ],
+                "count": 13
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.0045749644958408275,
+                  "ci95": [
+                    -0.018838247531406647,
+                    0.009220829752133649
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0044345898004434225,
+                  "ci95": [
+                    -0.017817371937639215,
+                    0.008869179600886956
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.005827987124346401,
+                  "ci95": [
+                    -0.027447985923591333,
+                    0.01652532676140318
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.4560219079128025,
+                  "ci95": [
+                    -0.5339738090855702,
+                    -0.3811622288519048
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.013303769401330377,
+                "ci95": [
+                  0.004415011037527594,
+                  0.024500253539611813
+                ],
+                "count": 6
+              },
+              "rescue": {
+                "estimate": 0.008869179600886918,
+                "ci95": [
+                  0.0022026431718061676,
+                  0.017817371937639197
+                ],
+                "count": 4
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 0.0020083965681879277,
+              "ci95": [
+                -0.007099398771768161,
+                0.01108885610057743
+              ]
+            },
+            "accuracy": {
+              "estimate": 0.002217294900221748,
+              "ci95": [
+                -0.006651884700665171,
+                0.011086474501108667
+              ]
+            },
+            "cross_entropy": {
+              "estimate": -0.012181744578560269,
+              "ci95": [
+                -0.033825099947059414,
+                0.008605181981999247
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.22155344832316182,
+              "ci95": [
+                -0.28523706108170654,
+                -0.16194318121988277
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.015521064301552109,
+            "ci95": [
+              0.008928571428571428,
+              0.022426267364007088
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.017738359201773832,
+            "ci95": [
+              0.011037527593818985,
+              0.0252426854650546
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "context_CE_plus_correspondence_minus_context_CE": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.004887984274498658,
+                  "ci95": [
+                    -0.007221276405932516,
+                    0.018319420029353075
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0044345898004434225,
+                  "ci95": [
+                    -0.006696428571428603,
+                    0.017660044150110354
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.009949084338430114,
+                  "ci95": [
+                    -0.023874287601122802,
+                    0.0025576823373251335
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.283418888791966,
+                  "ci95": [
+                    -0.3386190151532848,
+                    -0.22844781735154235
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.0066518847006651885,
+                "ci95": [
+                  0.0,
+                  0.015521064301552107
+                ],
+                "count": 3
+              },
+              "rescue": {
+                "estimate": 0.011086474501108648,
+                "ci95": [
+                  0.0022222222222222222,
+                  0.022125120185232404
+                ],
+                "count": 5
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0029689926894101992,
+                  "ci95": [
+                    -0.015701306736926147,
+                    0.021097682398070937
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0022172949002217113,
+                  "ci95": [
+                    -0.015486725663716783,
+                    0.019694733962916062
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.01232499241798296,
+                  "ci95": [
+                    -0.03723898086883928,
+                    0.012371665024653202
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.11192416180825582,
+                  "ci95": [
+                    -0.19095074946258794,
+                    -0.03060985230170731
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.015521064301552107,
+                "ci95": [
+                  0.004454342984409799,
+                  0.02869757174392936
+                ],
+                "count": 7
+              },
+              "rescue": {
+                "estimate": 0.017738359201773836,
+                "ci95": [
+                  0.00663716814159292,
+                  0.031042128603104215
+                ],
+                "count": 8
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.0010548265703063109,
+                  "ci95": [
+                    -0.0190484758121428,
+                    0.01659371563144314
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0,
+                  "ci95": [
+                    -0.01750643018925866,
+                    0.017545791792255884
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.00967277602784622,
+                  "ci95": [
+                    -0.015419277888917959,
+                    0.035708178140510596
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.004792492222371436,
+                  "ci95": [
+                    -0.07802432469100955,
+                    0.06767078704628511
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.015521064301552107,
+                "ci95": [
+                  0.004454342984409799,
+                  0.028634361233480177
+                ],
+                "count": 7
+              },
+              "rescue": {
+                "estimate": 0.015521064301552107,
+                "ci95": [
+                  0.004454342984409799,
+                  0.02869757174392936
+                ],
+                "count": 7
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 0.002267383464534182,
+              "ci95": [
+                -0.006985252679115028,
+                0.011815424953566918
+              ]
+            },
+            "accuracy": {
+              "estimate": 0.0022172949002217113,
+              "ci95": [
+                -0.006622516556291388,
+                0.011160714285714265
+              ]
+            },
+            "cross_entropy": {
+              "estimate": -0.0042004335761889515,
+              "ci95": [
+                -0.017968904270279865,
+                0.009271481327708168
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.13337851427419775,
+              "ci95": [
+                -0.1788575344416516,
+                -0.0863436630713236
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.012564671101256468,
+            "ci95": [
+              0.005965697240865026,
+              0.01991150442477876
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.014781966001478195,
+            "ci95": [
+              0.008130081300813009,
+              0.022810890360559236
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "context_CE_plus_correspondence_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.004887984274498658,
+                  "ci95": [
+                    -0.009180421233670768,
+                    0.019474893332281005
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0044345898004434225,
+                  "ci95": [
+                    -0.008888888888888835,
+                    0.017857142857142794
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.02581269994853108,
+                  "ci95": [
+                    -0.05255475917271487,
+                    0.0013183994973407483
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.3590364424974357,
+                  "ci95": [
+                    -0.4374995366385625,
+                    -0.2819153593265198
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.008869179600886918,
+                "ci95": [
+                  0.0022026431718061676,
+                  0.017817371937639197
+                ],
+                "count": 4
+              },
+              "rescue": {
+                "estimate": 0.013303769401330377,
+                "ci95": [
+                  0.004424778761061947,
+                  0.024498886414253896
+                ],
+                "count": 6
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.01356914688981481,
+                  "ci95": [
+                    -0.006377209911370909,
+                    0.03480553373491743
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.013303769401330379,
+                  "ci95": [
+                    -0.006593406593406573,
+                    0.03340757238307346
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.027178623419216397,
+                  "ci95": [
+                    -0.05976040097879259,
+                    0.004276645264741974
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.24494504515946902,
+                  "ci95": [
+                    -0.33578894010064736,
+                    -0.1528472339512485
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.015521064301552107,
+                "ci95": [
+                  0.0044742729306487695,
+                  0.02869757174392936
+                ],
+                "count": 7
+              },
+              "rescue": {
+                "estimate": 0.028824833702882482,
+                "ci95": [
+                  0.015302675732956569,
+                  0.046357615894039736
+                ],
+                "count": 13
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.005629791066147138,
+                  "ci95": [
+                    -0.02530033420491686,
+                    0.012946189259174954
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0044345898004434225,
+                  "ci95": [
+                    -0.022271714922049046,
+                    0.013333333333333308
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.0038447889034998184,
+                  "ci95": [
+                    -0.02635496011583914,
+                    0.03550861817890774
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.46081440013517394,
+                  "ci95": [
+                    -0.5596650491104522,
+                    -0.35916267270145297
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.022172949002217297,
+                "ci95": [
+                  0.008928571428571428,
+                  0.037527593818984545
+                ],
+                "count": 10
+              },
+              "rescue": {
+                "estimate": 0.017738359201773836,
+                "ci95": [
+                  0.0066518847006651885,
+                  0.031042128603104215
+                ],
+                "count": 8
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": 0.00427578003272211,
+              "ci95": [
+                -0.0074331578789539575,
+                0.015708494660388855
+              ]
+            },
+            "accuracy": {
+              "estimate": 0.00443458980044346,
+              "ci95": [
+                -0.006651884700665171,
+                0.015555555555555545
+              ]
+            },
+            "cross_entropy": {
+              "estimate": -0.01638217815474922,
+              "ci95": [
+                -0.0399373940876946,
+                0.006490078633852274
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.35493196259735954,
+              "ci95": [
+                -0.42672197593576733,
+                -0.2850422559892566
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.015521064301552109,
+            "ci95": [
+              0.00883002207505519,
+              0.024229074889867846
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.019955654101995565,
+            "ci95": [
+              0.011878247958426133,
+              0.02888888888888889
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        }
+      },
+      "test": {
+        "context_CE_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.006266227827560367,
+                  "ci95": [
+                    -0.012079977029975765,
+                    0.02614016899617153
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.006637168141592875,
+                  "ci95": [
+                    -0.011111111111111072,
+                    0.026431718061673992
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.01034446138882611,
+                  "ci95": [
+                    -0.038806425220947086,
+                    0.0181202744846133
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.07930896558337341,
+                  "ci95": [
+                    -0.15494675733990373,
+                    -0.002494651708139035
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.017699115044247787,
+                "ci95": [
+                  0.006622516556291391,
+                  0.030973451327433628
+                ],
+                "count": 8
+              },
+              "rescue": {
+                "estimate": 0.024336283185840708,
+                "ci95": [
+                  0.011061946902654867,
+                  0.039735099337748346
+                ],
+                "count": 11
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.011635170485025381,
+                  "ci95": [
+                    -0.031368996307761465,
+                    0.008314886209379023
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.011061946902654829,
+                  "ci95": [
+                    -0.03083700440528636,
+                    0.008830022075055122
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.0281347680706327,
+                  "ci95": [
+                    -0.009875423462906213,
+                    0.06668447081256167
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.18650939530359167,
+                  "ci95": [
+                    -0.29585619789630596,
+                    -0.07548145540210345
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.028761061946902654,
+                "ci95": [
+                  0.015281356269359376,
+                  0.044444444444444446
+                ],
+                "count": 13
+              },
+              "rescue": {
+                "estimate": 0.017699115044247787,
+                "ci95": [
+                  0.006622516556291391,
+                  0.03090507726269316
+                ],
+                "count": 8
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.0047183005804448674,
+                  "ci95": [
+                    -0.022206560741605572,
+                    0.013049041626435037
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.004424778761061954,
+                  "ci95": [
+                    -0.02207505518763797,
+                    0.013215859030836996
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.00929758934379743,
+                  "ci95": [
+                    -0.030032832226895127,
+                    0.010106736143337293
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.43348928101606,
+                  "ci95": [
+                    -0.512740996710052,
+                    -0.3531716315168848
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.01991150442477876,
+                "ci95": [
+                  0.008771929824561403,
+                  0.03333333333333333
+                ],
+                "count": 9
+              },
+              "rescue": {
+                "estimate": 0.015486725663716814,
+                "ci95": [
+                  0.004454342984409799,
+                  0.026726057906458798
+                ],
+                "count": 7
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": -0.0033624144126366273,
+              "ci95": [
+                -0.015953370081232203,
+                0.009180493527330823
+              ]
+            },
+            "accuracy": {
+              "estimate": -0.002949852507374636,
+              "ci95": [
+                -0.01548672566371682,
+                0.00956585724797643
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.0028309057793363865,
+              "ci95": [
+                -0.019706145148422196,
+                0.025150984753132186
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.23310254730100835,
+              "ci95": [
+                -0.30161879662210633,
+                -0.16585367576447788
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.022123893805309738,
+            "ci95": [
+              0.013245033112582781,
+              0.032236207258233666
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.0191740412979351,
+            "ci95": [
+              0.011695906432748537,
+              0.027779304029304005
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "context_CE_plus_correspondence_minus_context_CE": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.013145017653790725,
+                  "ci95": [
+                    -0.024317448496509058,
+                    -0.004322480397745146
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.01327433628318575,
+                  "ci95": [
+                    -0.02444444444444449,
+                    -0.00439560439560438
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.02500217661252996,
+                  "ci95": [
+                    -0.03987117655824599,
+                    -0.011506214766197828
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.24885635790559313,
+                  "ci95": [
+                    -0.30138168002812027,
+                    -0.19682310426113195
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.01327433628318584,
+                "ci95": [
+                  0.004395604395604396,
+                  0.024444444444444446
+                ],
+                "count": 6
+              },
+              "rescue": {
+                "estimate": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ],
+                "count": 0
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.0024330765926945386,
+                  "ci95": [
+                    -0.02060019825076868,
+                    0.01544099866460493
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.0022123893805310324,
+                  "ci95": [
+                    -0.019955654101995624,
+                    0.01545339330715579
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.032027236200655784,
+                  "ci95": [
+                    -0.06561261602349136,
+                    0.00285850208711569
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.105924506202975,
+                  "ci95": [
+                    -0.19532602790102532,
+                    -0.022667279880751637
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.01991150442477876,
+                "ci95": [
+                  0.008830022075055188,
+                  0.03333333333333333
+                ],
+                "count": 9
+              },
+              "rescue": {
+                "estimate": 0.017699115044247787,
+                "ci95": [
+                  0.006622516556291391,
+                  0.03090507726269316
+                ],
+                "count": 8
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.004454628329268129,
+                  "ci95": [
+                    -0.02422303451117798,
+                    0.015437511049476507
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.004424778761061954,
+                  "ci95": [
+                    -0.0241758241758242,
+                    0.015452538631346657
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.017750722773885397,
+                  "ci95": [
+                    -0.01051087245235224,
+                    0.04673915001340609
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.015690827863785284,
+                  "ci95": [
+                    -0.09462662566154972,
+                    0.06271960073882796
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.024336283185840708,
+                "ci95": [
+                  0.011061946902654867,
+                  0.039735099337748346
+                ],
+                "count": 11
+              },
+              "rescue": {
+                "estimate": 0.01991150442477876,
+                "ci95": [
+                  0.008791208791208791,
+                  0.03333333333333333
+                ],
+                "count": 9
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": -0.006677574191917797,
+              "ci95": [
+                -0.01685676695286275,
+                0.0031584530468153488
+              ]
+            },
+            "accuracy": {
+              "estimate": -0.0066371681415929125,
+              "ci95": [
+                -0.016776075857038664,
+                0.002969561989606518
+              ]
+            },
+            "cross_entropy": {
+              "estimate": -0.013092896679766782,
+              "ci95": [
+                -0.02973794111993118,
+                0.0029235685361550575
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.12349056399078447,
+              "ci95": [
+                -0.16782532565641584,
+                -0.07968212774135992
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.0191740412979351,
+            "ci95": [
+              0.01177336276674025,
+              0.027407407407407408
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.012536873156342184,
+            "ci95": [
+              0.006651884700665189,
+              0.019174041297935103
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "context_CE_plus_correspondence_minus_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.006878789826230358,
+                  "ci95": [
+                    -0.02539299476623148,
+                    0.011089277133985085
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.006637168141592875,
+                  "ci95": [
+                    -0.024445805493689726,
+                    0.011061946902654832
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.03534663800135607,
+                  "ci95": [
+                    -0.06414987762781622,
+                    -0.007135319055968101
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.32816532348896654,
+                  "ci95": [
+                    -0.4077089283765857,
+                    -0.2502654500124846
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.022123893805309734,
+                "ci95": [
+                  0.008869179600886918,
+                  0.037444933920704845
+                ],
+                "count": 10
+              },
+              "rescue": {
+                "estimate": 0.015486725663716814,
+                "ci95": [
+                  0.0044444444444444444,
+                  0.02851033834586464
+                ],
+                "count": 7
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.01406824707771992,
+                  "ci95": [
+                    -0.035977324936579874,
+                    0.007464221676756599
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.013274336283185861,
+                  "ci95": [
+                    -0.03524229074889873,
+                    0.00879120879120876
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": -0.0038924681300230857,
+                  "ci95": [
+                    -0.036684398969171784,
+                    0.029140364725235558
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.2924339015065667,
+                  "ci95": [
+                    -0.3813573862082628,
+                    -0.20113915383998093
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.033185840707964605,
+                "ci95": [
+                  0.017738359201773836,
+                  0.05077262693156733
+                ],
+                "count": 15
+              },
+              "rescue": {
+                "estimate": 0.01991150442477876,
+                "ci95": [
+                  0.008791208791208791,
+                  0.033261271249076095
+                ],
+                "count": 9
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.009172928909712996,
+                  "ci95": [
+                    -0.03176008841429162,
+                    0.013517401112806374
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.008849557522123908,
+                  "ci95": [
+                    -0.03111111111111109,
+                    0.013392857142857206
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.008453133430087967,
+                  "ci95": [
+                    -0.027984728790891013,
+                    0.04315560165211449
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": -0.4491801088798453,
+                  "ci95": [
+                    -0.5571551976935504,
+                    -0.336579065123341
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.035398230088495575,
+                "ci95": [
+                  0.01978021978021978,
+                  0.05321507760532151
+                ],
+                "count": 16
+              },
+              "rescue": {
+                "estimate": 0.02654867256637168,
+                "ci95": [
+                  0.013215859030837005,
+                  0.04213094358216306
+                ],
+                "count": 12
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": -0.010039988604554425,
+              "ci95": [
+                -0.02412041612151104,
+                0.0036976744927802283
+              ]
+            },
+            "accuracy": {
+              "estimate": -0.009587020648967548,
+              "ci95": [
+                -0.02359882005899701,
+                0.0037366413332288644
+              ]
+            },
+            "cross_entropy": {
+              "estimate": -0.010261990900430396,
+              "ci95": [
+                -0.03745370992415605,
+                0.015821794987208867
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": -0.35659311129179283,
+              "ci95": [
+                -0.4335174994436887,
+                -0.27760044163578756
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.03023598820058997,
+            "ci95": [
+              0.01978021978021978,
+              0.04203772835194158
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.02064896755162242,
+            "ci95": [
+              0.012509197939661515,
+              0.029565574443623205
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        },
+        "response_only_minus_historical_response_only": {
+          "seeds": {
+            "17": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0017603664993015578,
+                  "ci95": [
+                    -0.022875952569688572,
+                    0.026491410605647654
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0022123893805309214,
+                  "ci95": [
+                    -0.02212389380530977,
+                    0.026548672566371615
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.0855177035481749,
+                  "ci95": [
+                    0.02293109054547045,
+                    0.15536894219216718
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 2.2393797286859516,
+                  "ci95": [
+                    2.017290686245833,
+                    2.4679058765474178
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.033185840707964605,
+                "ci95": [
+                  0.017738359201773836,
+                  0.050997782705099776
+                ],
+                "count": 15
+              },
+              "rescue": {
+                "estimate": 0.035398230088495575,
+                "ci95": [
+                  0.019867549668874173,
+                  0.05321507760532151
+                ],
+                "count": 16
+              }
+            },
+            "29": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": -0.00671821746462109,
+                  "ci95": [
+                    -0.02698685902996317,
+                    0.013580366479453742
+                  ]
+                },
+                "accuracy": {
+                  "estimate": -0.006637168141592875,
+                  "ci95": [
+                    -0.026607538802660757,
+                    0.013333333333333308
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.05395874347084356,
+                  "ci95": [
+                    0.012584241882350852,
+                    0.09913609079891245
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 1.3541602783047066,
+                  "ci95": [
+                    1.1727421771426942,
+                    1.53284511919752
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.02654867256637168,
+                "ci95": [
+                  0.013215859030837005,
+                  0.04212860310421286
+                ],
+                "count": 12
+              },
+              "rescue": {
+                "estimate": 0.01991150442477876,
+                "ci95": [
+                  0.008733624454148471,
+                  0.03325942350332594
+                ],
+                "count": 9
+              }
+            },
+            "43": {
+              "direction": "left minus right; harm is right-correct to left-wrong",
+              "metrics": {
+                "macro_f1": {
+                  "estimate": 0.0029847260089564953,
+                  "ci95": [
+                    -0.017359595719426656,
+                    0.02313544425634218
+                  ]
+                },
+                "accuracy": {
+                  "estimate": 0.0022123893805309214,
+                  "ci95": [
+                    -0.017738359201773912,
+                    0.022172949002217224
+                  ]
+                },
+                "cross_entropy": {
+                  "estimate": 0.03254671105186385,
+                  "ci95": [
+                    -0.012158007416907103,
+                    0.08079374860024158
+                  ]
+                },
+                "gold_logit_margin": {
+                  "estimate": 1.628453579077342,
+                  "ci95": [
+                    1.4544031067538308,
+                    1.8013392430573518
+                  ]
+                }
+              },
+              "harm": {
+                "estimate": 0.022123893805309734,
+                "ci95": [
+                  0.008908685968819599,
+                  0.035634743875278395
+                ],
+                "count": 10
+              },
+              "rescue": {
+                "estimate": 0.024336283185840708,
+                "ci95": [
+                  0.011061946902654867,
+                  0.03982300884955752
+                ],
+                "count": 11
+              }
+            }
+          },
+          "fixed_seed_mean": {
+            "macro_f1": {
+              "estimate": -0.000657708318787679,
+              "ci95": [
+                -0.015526971338305457,
+                0.014149144869531513
+              ]
+            },
+            "accuracy": {
+              "estimate": -0.0007374631268436774,
+              "ci95": [
+                -0.015386313465783683,
+                0.013889652014652063
+              ]
+            },
+            "cross_entropy": {
+              "estimate": 0.0573410526902941,
+              "ci95": [
+                0.0131922307683761,
+                0.10797627425610093
+              ]
+            },
+            "gold_logit_margin": {
+              "estimate": 1.7406645286893336,
+              "ci95": [
+                1.558503151389741,
+                1.9266458299657936
+              ]
+            }
+          },
+          "fixed_seed_harm": {
+            "estimate": 0.02728613569321534,
+            "ci95": [
+              0.017463468118489953,
+              0.03835020832106951
+            ]
+          },
+          "fixed_seed_rescue": {
+            "estimate": 0.02654867256637168,
+            "ci95": [
+              0.01696165191740413,
+              0.03720238095238095
+            ]
+          },
+          "scope": "Mean of three fixed fitted runs; bootstrap data groups, not the population of training seeds"
+        }
+      }
+    },
+    "mechanism_fixed_seed_mean": {
+      "response_only": {
+        "baseline": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "gate0": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_norm_101": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_norm_202": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "blind_context_mean": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "uniform_context": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "restore_original": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "baseline_replay": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_controls_mean": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "context_CE": {
+        "baseline": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "gate0": {
+          "macro_f1_loss": {
+            "estimate": -0.004481391885210018,
+            "ci95": [
+              -0.018174394679144962,
+              0.00943057528420697
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.019076224081582566,
+            "ci95": [
+              -0.03934710557886691,
+              -0.00016273603965341631
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.0036873156342182765,
+            "ci95": [
+              -0.017037985647117046,
+              0.01025697503671071
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.01991150442477876,
+            "ci95": [
+              0.011632729647535874,
+              0.030104451316561455
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.02359882005899705,
+            "ci95": [
+              0.01391941391941392,
+              0.03466076696165191
+            ]
+          }
+        },
+        "random_norm_101": {
+          "macro_f1_loss": {
+            "estimate": -0.0022769401394722166,
+            "ci95": [
+              -0.015969064764487888,
+              0.011753627688519808
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.01865606517443502,
+            "ci95": [
+              -0.03870151347343427,
+              0.0004927668689484056
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.001474926253687318,
+            "ci95": [
+              -0.015318126415601357,
+              0.012564671101256475
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.021386430678466076,
+            "ci95": [
+              0.012536873156342184,
+              0.03178299252689494
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.022861356932153392,
+            "ci95": [
+              0.013303769401330379,
+              0.033773861967694566
+            ]
+          }
+        },
+        "random_norm_202": {
+          "macro_f1_loss": {
+            "estimate": -0.004481391885210018,
+            "ci95": [
+              -0.018174394679144962,
+              0.00943057528420697
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.018320338659951103,
+            "ci95": [
+              -0.03881036874224626,
+              0.0011302677600001777
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.0036873156342182765,
+            "ci95": [
+              -0.017037985647117046,
+              0.01025697503671071
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.01991150442477876,
+            "ci95": [
+              0.011632729647535874,
+              0.030104451316561455
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.02359882005899705,
+            "ci95": [
+              0.01391941391941392,
+              0.03466076696165191
+            ]
+          }
+        },
+        "blind_context_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.00030436230101094086,
+            "ci95": [
+              -0.00947213213442749,
+              0.0092871272432008
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.009201760121045491,
+            "ci95": [
+              -0.021321445711805605,
+              0.003514205185643213
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -3.700743415417188e-17,
+            "ci95": [
+              -0.00888888888888891,
+              0.009587020648967584
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.014011799410029497,
+            "ci95": [
+              0.007374631268436578,
+              0.02197802197802198
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.014011799410029497,
+            "ci95": [
+              0.008058608058608058,
+              0.020694752402069475
+            ]
+          }
+        },
+        "uniform_context": {
+          "macro_f1_loss": {
+            "estimate": 0.005743514324164274,
+            "ci95": [
+              -0.010039330782887039,
+              0.021540937817286016
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.009269860045634645,
+            "ci95": [
+              -0.02682437051989642,
+              0.0427814072897684
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0066371681415929125,
+            "ci95": [
+              -0.008908685968819588,
+              0.02271187329557371
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.035398230088495575,
+            "ci95": [
+              0.024444444444444446,
+              0.04804138950480413
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.028761061946902654,
+            "ci95": [
+              0.018558731337127772,
+              0.03991130820399113
+            ]
+          }
+        },
+        "restore_original": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "baseline_replay": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_controls_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.003379166012341117,
+            "ci95": [
+              -0.017105651295866085,
+              0.010579711737509778
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.018488201917193064,
+            "ci95": [
+              -0.038621181076281555,
+              0.0007205607153714278
+            ]
+          }
+        }
+      },
+      "context_CE_plus_correspondence": {
+        "baseline": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "gate0": {
+          "macro_f1_loss": {
+            "estimate": -0.00968892154937262,
+            "ci95": [
+              -0.02457593109703238,
+              0.0058083780904274775
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.022738824690244224,
+            "ci95": [
+              -0.04751503716595035,
+              0.0009950469926862764
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.008849557522123908,
+            "ci95": [
+              -0.023651145602365104,
+              0.006651884700665135
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.01991150442477876,
+            "ci95": [
+              0.01032448377581121,
+              0.031180400890868598
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.028761061946902654,
+            "ci95": [
+              0.017699115044247787,
+              0.04047317294731287
+            ]
+          }
+        },
+        "random_norm_101": {
+          "macro_f1_loss": {
+            "estimate": -0.009758445714777539,
+            "ci95": [
+              -0.024663803467154927,
+              0.006107304736116782
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.0218503493278146,
+            "ci95": [
+              -0.04646156623485764,
+              0.0018684991534669362
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.008849557522123871,
+            "ci95": [
+              -0.02359882005899705,
+              0.006667037861915403
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.01991150442477876,
+            "ci95": [
+              0.01032448377581121,
+              0.031180400890868598
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.028761061946902654,
+            "ci95": [
+              0.017699115044247787,
+              0.04083375589935303
+            ]
+          }
+        },
+        "random_norm_202": {
+          "macro_f1_loss": {
+            "estimate": -0.011193409376015725,
+            "ci95": [
+              -0.02692573272721678,
+              0.004708133242271594
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.021214744700942905,
+            "ci95": [
+              -0.04643302217254835,
+              0.003278089740188052
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.010324483775811188,
+            "ci95": [
+              -0.025812640216104514,
+              0.005835476729752919
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.018436578171091445,
+            "ci95": [
+              0.00890819104182133,
+              0.029629629629629627
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.028761061946902654,
+            "ci95": [
+              0.01762114537444934,
+              0.04111600587371513
+            ]
+          }
+        },
+        "blind_context_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.01411130088885737,
+            "ci95": [
+              -0.025217068366585254,
+              -0.003139206766501303
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.0035923193392431996,
+            "ci95": [
+              -0.021076065691347505,
+              0.014340399379450763
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": -0.014011799410029502,
+            "ci95": [
+              -0.02507374631268437,
+              -0.002962962962962982
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.008849557522123894,
+            "ci95": [
+              0.003695287103715767,
+              0.015350877192982455
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.022861356932153392,
+            "ci95": [
+              0.014104635816217109,
+              0.03259259259259259
+            ]
+          }
+        },
+        "uniform_context": {
+          "macro_f1_loss": {
+            "estimate": 0.0037435710967455385,
+            "ci95": [
+              -0.009191277429417081,
+              0.01722384959900368
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.006063325459495765,
+            "ci95": [
+              -0.025230332639601966,
+              0.03551663277443542
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.004424778761061954,
+            "ci95": [
+              -0.008810572687224702,
+              0.017818366210626754
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.029498525073746312,
+            "ci95": [
+              0.019692579285830316,
+              0.04047093451066961
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.025073746312684362,
+            "ci95": [
+              0.01692420897718911,
+              0.03414996288047513
+            ]
+          }
+        },
+        "restore_original": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "baseline_replay": {
+          "macro_f1_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "ce_cost": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "accuracy_loss": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "correct_to_wrong": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "wrong_to_correct": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "random_controls_mean": {
+          "macro_f1_loss": {
+            "estimate": -0.010475927545396632,
+            "ci95": [
+              -0.02555605708567829,
+              0.005230867099199903
+            ]
+          },
+          "ce_cost": {
+            "estimate": -0.02153254701437875,
+            "ci95": [
+              -0.046336969882888664,
+              0.0022598557289427892
+            ]
+          }
+        }
+      }
+    },
+    "decisions": {
+      "auxiliary_learning": {
+        "passed": false,
+        "conditions": {
+          "random_accuracy_floor": false,
+          "random_CI_above_chance": false,
+          "random_every_seed_above_chance": false,
+          "random_context_gain": false,
+          "hard_accuracy_floor": false,
+          "hard_CI_above_chance": true,
+          "hard_every_seed_above_chance": true,
+          "hard_context_gain": false,
+          "exact_gate0_invariance": true
+        }
+      },
+      "positive_context_use_route": {
+        "passed": false,
+        "conditions": {
+          "mean_gain_at_least_2pp": false,
+          "paired_CI_lower_positive": false,
+          "no_seed_reversal_over_1pp": false,
+          "actual_context_CE_benefit_over_blind": false
+        }
+      },
+      "auxiliary_usefulness_route": {
+        "passed": false,
+        "conditions": {
+          "mean_gain_at_least_2pp": false,
+          "paired_CI_lower_positive": false,
+          "no_seed_reversal_over_1pp": false,
+          "auxiliary_learning": false,
+          "actual_context_CE_benefit_over_blind": false,
+          "noninferior_to_response_only_2pp": false
+        }
+      },
+      "bounded_dissociation_route": {
+        "passed": false,
+        "conditions": {
+          "auxiliary_learning": false,
+          "response_only_at_least_70": true,
+          "historical_response_only_noninferiority": true,
+          "full_vs_gate0_equivalent": false,
+          "full_vs_blind_equivalent": false,
+          "full_vs_independent_RO_equivalent": false
+        }
+      },
+      "historical_baseline_status": "NONINFERIOR_ESTABLISHED",
+      "scope": "Local planning thresholds, not official CS230 numeric grading standards. Auxiliary alone cannot pass the project gate.",
+      "strong_project_evidence_route_passed": false
+    },
+    "limitations": {
+      "previous_study": "The completed shared-encoder study in research_context_training passed implementation/statistical audit but failed both scientific planning gates. Its observed main-F1 effect was about +0.084 percentage points with an interval spanning zero; auxiliary pairing was about 66/63 percent, below the existing lexical baseline. These observed results motivate the new architecture; they do not supply evidence for its success.",
+      "previous_test_exposure": "All original held-out texts and earlier outcomes have already been inspected. This is a prospectively specified exploratory extension on training-held-out texts, not a pristine confirmatory experiment. No new fusion neural output is used to choose its architecture, final checkpoint or gates.",
+      "scope_change": "Retains the submitted EPITOME empathy-expression/context-use topic. This is not the synthetic role-retrieval project and does not establish that the old CLS bottleneck caused failure.",
+      "construct": "Human expression labels and provenance labels are not semantic context-fit labels.",
+      "methods": "Existing dual encoders/crossattention/auxiliary classification/ablation; controlled application, not a novel algorithm.",
+      "intervals": "Paired data bootstrap of three fixed runs; no population-of-training-seeds uncertainty or familywise guarantee."
+    }
+  },
+  "editorial_omissions": []
+}

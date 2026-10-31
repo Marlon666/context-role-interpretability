@@ -1,0 +1,5514 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_reverse_screen/results/summary.json",
+  "original_sha256": "f6968b6fc4f23e58c8fe2e38fe1a54d0cf0d05ef7fb5dc57059b864c37f275f3",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "complete": true,
+    "scope": "Screening only: the 36 original development bases are already observed. New question directions do not make these heldout or confirmatory scenarios.",
+    "screen_manifest_sha256": "e2a1f53c787e2dbb31c7ad87870287478aed69ae47436f57d7dce8aebe29c68c",
+    "methods": {
+      "base": {
+        "person_to_experience__all": {
+          "accuracy": {
+            "estimate": 0.7623456790123457,
+            "numerator": 741.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.6635802469135802,
+              0.9176954732510288
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999890505286401,
+            "numerator": 971.9893571138382,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999708113586337,
+              0.9999992097555487
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.7654320987654321,
+            "1": 0.7623456790123457,
+            "2": 0.7592592592592593
+          },
+          "by_family": {
+            "6": 0.9197530864197531,
+            "7": 0.6820987654320988,
+            "8": 0.6851851851851852
+          }
+        },
+        "person_to_experience__cross": {
+          "accuracy": {
+            "estimate": 0.6435185185185185,
+            "numerator": 417.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.49537037037037035,
+              0.8765432098765432
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999835757929602,
+            "numerator": 647.9893571138382,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999562170379508,
+              0.9999988146333231
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.6481481481481481,
+            "1": 0.6435185185185185,
+            "2": 0.6388888888888888
+          },
+          "by_family": {
+            "6": 0.8796296296296297,
+            "7": 0.5231481481481481,
+            "8": 0.5277777777777778
+          }
+        },
+        "person_to_experience__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          }
+        },
+        "person_to_report__all": {
+          "accuracy": {
+            "estimate": 0.7232510288065843,
+            "numerator": 703.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.5113168724279835,
+              0.852880658436214
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.00102880658436214,
+            "numerator": 1.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.00411522633744856
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999994439352687,
+            "numerator": 971.9994595050812,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.999998420570429,
+              0.999999976820416
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.7314814814814815,
+            "1": 0.7160493827160493,
+            "2": 0.7222222222222222
+          },
+          "by_family": {
+            "6": 0.5061728395061729,
+            "7": 0.8148148148148148,
+            "8": 0.8487654320987654
+          }
+        },
+        "person_to_report__cross": {
+          "accuracy": {
+            "estimate": 0.5848765432098766,
+            "numerator": 379.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.26697530864197533,
+              0.779320987654321
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0015432098765432098,
+            "numerator": 1.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.006172839506172839
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999165902903,
+            "numerator": 647.9994595050812,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999976308556434,
+              0.9999999652306238
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.5972222222222222,
+            "1": 0.5740740740740741,
+            "2": 0.5833333333333334
+          },
+          "by_family": {
+            "6": 0.25925925925925924,
+            "7": 0.7222222222222222,
+            "8": 0.7731481481481481
+          }
+        },
+        "person_to_report__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          }
+        },
+        "event_to_experiencer__all": {
+          "accuracy": {
+            "estimate": 0.9259259259259259,
+            "numerator": 900.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.8744855967078189,
+              0.9670781893004116
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999429246280419,
+            "numerator": 971.9445227384567,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9998382969234338,
+              0.9999948286593205
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.9197530864197531,
+            "1": 0.9259259259259259,
+            "2": 0.9320987654320988
+          },
+          "by_family": {
+            "6": 0.9660493827160493,
+            "7": 0.9012345679012346,
+            "8": 0.9104938271604939
+          }
+        },
+        "event_to_experiencer__cross": {
+          "accuracy": {
+            "estimate": 0.8888888888888888,
+            "numerator": 576.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.8117283950617284,
+              0.9506172839506173
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999143869420628,
+            "numerator": 647.9445227384567,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9997574453851507,
+              0.9999922429889808
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.8796296296296297,
+            "1": 0.8888888888888888,
+            "2": 0.8981481481481481
+          },
+          "by_family": {
+            "6": 0.9490740740740741,
+            "7": 0.8518518518518519,
+            "8": 0.8657407407407407
+          }
+        },
+        "event_to_experiencer__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          }
+        },
+        "event_to_reporter__all": {
+          "accuracy": {
+            "estimate": 0.7253086419753086,
+            "numerator": 705.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.6656378600823045,
+              0.7890946502057613
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.00411522633744856,
+            "numerator": 4.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.011342592592592219
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999254781890798,
+            "numerator": 971.9275647997856,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9997729405300853,
+              0.9999979490008005
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.7283950617283951,
+            "1": 0.7129629629629629,
+            "2": 0.7345679012345679
+          },
+          "by_family": {
+            "6": 0.6790123456790124,
+            "7": 0.7098765432098766,
+            "8": 0.7870370370370371
+          }
+        },
+        "event_to_reporter__cross": {
+          "accuracy": {
+            "estimate": 0.5879629629629629,
+            "numerator": 381.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.4984567901234568,
+              0.683641975308642
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.006172839506172839,
+            "numerator": 4.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.017013888888888325
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9998882172836198,
+            "numerator": 647.9275647997856,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9996594107951279,
+              0.9999969235012008
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.5925925925925926,
+            "1": 0.5694444444444444,
+            "2": 0.6018518518518519
+          },
+          "by_family": {
+            "6": 0.5185185185185185,
+            "7": 0.5648148148148148,
+            "8": 0.6805555555555556
+          }
+        },
+        "event_to_reporter__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          }
+        }
+      },
+      "main_only_s17": {
+        "person_to_experience__all": {
+          "accuracy": {
+            "estimate": 0.9989711934156379,
+            "numerator": 971.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9958847736625515,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 972.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 0.9969135802469136
+          },
+          "by_family": {
+            "6": 0.9969135802469136,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.2366255144032922,
+            "numerator": 230.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.07921810699588477,
+              0.33641975308641975
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 741.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9956709956709957,
+            "numerator": 230.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9662162162162162,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__cross": {
+          "accuracy": {
+            "estimate": 0.9984567901234568,
+            "numerator": 647.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9938271604938271,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 648.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 0.9953703703703703
+          },
+          "by_family": {
+            "6": 0.9953703703703703,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.3549382716049383,
+            "numerator": 230.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.11882716049382716,
+              0.5046296296296297
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 417.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9956709956709957,
+            "numerator": 230.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9662162162162162,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "person_to_report__all": {
+          "accuracy": {
+            "estimate": 0.3405349794238683,
+            "numerator": 331.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.3333333333333333,
+              0.35699588477366256
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 972.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.3425925925925926,
+            "1": 0.33641975308641975,
+            "2": 0.3425925925925926
+          },
+          "by_family": {
+            "6": 0.3549382716049383,
+            "7": 0.3333333333333333,
+            "8": 0.3333333333333333
+          },
+          "gain_vs_base": {
+            "estimate": -0.38271604938271603,
+            "numerator": -372.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.5195473251028807,
+              -0.15843621399176955
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.5291607396870555,
+            "numerator": 372.0,
+            "denominator": 703.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.31034130893736805,
+              0.609167671893848
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__cross": {
+          "accuracy": {
+            "estimate": 0.010802469135802469,
+            "numerator": 7.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.035493827160493825
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 648.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.013888888888888888,
+            "1": 0.004629629629629629,
+            "2": 0.013888888888888888
+          },
+          "by_family": {
+            "6": 0.032407407407407406,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "gain_vs_base": {
+            "estimate": -0.5740740740740741,
+            "numerator": -372.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.779320987654321,
+              -0.23765432098765432
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.9815303430079155,
+            "numerator": 372.0,
+            "denominator": 379.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.891294466403162,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_experiencer__all": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 972.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 972.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.07407407407407407,
+            "numerator": 72.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.03292181069958848,
+              0.12551440329218108
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 900.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__cross": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 648.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 648.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.1111111111111111,
+            "numerator": 72.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.04938271604938271,
+              0.1882716049382716
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 576.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_reporter__all": {
+          "accuracy": {
+            "estimate": 0.3436213991769547,
+            "numerator": 334.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.3333333333333333,
+              0.3662551440329218
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.00102880658436214,
+            "numerator": 1.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.00411522633744856
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999145176185,
+            "numerator": 971.9999169111252,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999997469255463,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.345679012345679,
+            "1": 0.3425925925925926,
+            "2": 0.3425925925925926
+          },
+          "by_family": {
+            "6": 0.36419753086419754,
+            "7": 0.3333333333333333,
+            "8": 0.3333333333333333
+          },
+          "gain_vs_base": {
+            "estimate": -0.3816872427983539,
+            "numerator": -371.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.455761316872428,
+              -0.30864197530864196
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.5276595744680851,
+            "numerator": 372.0,
+            "denominator": 705.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.4625949056086301,
+              0.5770372854122907
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.003745318352059925,
+            "numerator": 1.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.014814814814814815
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__cross": {
+          "accuracy": {
+            "estimate": 0.015432098765432098,
+            "numerator": 10.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.04938271604938271
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0015432098765432098,
+            "numerator": 1.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.006172839506172839
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999998717764278,
+            "numerator": 647.9999169111252,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999996203883195,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.018518518518518517,
+            "1": 0.013888888888888888,
+            "2": 0.013888888888888888
+          },
+          "by_family": {
+            "6": 0.046296296296296294,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "gain_vs_base": {
+            "estimate": -0.5725308641975309,
+            "numerator": -371.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.683641975308642,
+              -0.46296296296296297
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.9763779527559056,
+            "numerator": 372.0,
+            "denominator": 381.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9139440766948186,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.003745318352059925,
+            "numerator": 1.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.014814814814814815
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        }
+      },
+      "main_only_s29": {
+        "person_to_experience__all": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 972.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999988226243,
+            "numerator": 971.9999885559082,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.999999952904972,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.23765432098765432,
+            "numerator": 231.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0823045267489712,
+              0.33641975308641975
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 741.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 231.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__cross": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 648.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999823393645,
+            "numerator": 647.9999885559082,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999999293574581,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.35648148148148145,
+            "numerator": 231.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.12345679012345678,
+              0.5046296296296297
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 417.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 231.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "person_to_report__all": {
+          "accuracy": {
+            "estimate": 0.3446502057613169,
+            "numerator": 335.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.3333333333333333,
+              0.36728395061728397
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999996136736,
+            "numerator": 971.9999962449074,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999999845469439,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.35185185185185186,
+            "1": 0.3333333333333333,
+            "2": 0.3487654320987654
+          },
+          "by_family": {
+            "6": 0.36728395061728397,
+            "7": 0.3333333333333333,
+            "8": 0.3333333333333333
+          },
+          "gain_vs_base": {
+            "estimate": -0.3786008230452675,
+            "numerator": -368.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.5195473251028807,
+              -0.1440329218106996
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.5248933143669986,
+            "numerator": 369.0,
+            "denominator": 703.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.28892549443148596,
+              0.609167671893848
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.0037174721189591076,
+            "numerator": 1.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.011673151750972763
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__cross": {
+          "accuracy": {
+            "estimate": 0.016975308641975308,
+            "numerator": 11.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.05092592592592592
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999994205104,
+            "numerator": 647.9999962449074,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.999999976820416,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.027777777777777776,
+            "1": 0.0,
+            "2": 0.023148148148148147
+          },
+          "by_family": {
+            "6": 0.05092592592592592,
+            "7": 0.0,
+            "8": 0.0
+          },
+          "gain_vs_base": {
+            "estimate": -0.5679012345679012,
+            "numerator": -368.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.779320987654321,
+              -0.21604938271604937
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.9736147757255936,
+            "numerator": 369.0,
+            "denominator": 379.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.8383823262565777,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.0037174721189591076,
+            "numerator": 1.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.011673151750972763
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_experiencer__all": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 972.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 972.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.07407407407407407,
+            "numerator": 72.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.03292181069958848,
+              0.12551440329218108
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 900.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__cross": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 648.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 648.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.1111111111111111,
+            "numerator": 72.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.04938271604938271,
+              0.1882716049382716
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 576.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_reporter__all": {
+          "accuracy": {
+            "estimate": 0.3559670781893004,
+            "numerator": 346.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.3343621399176955,
+              0.39609053497942387
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999983028619869,
+            "numerator": 971.9983503818512,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999946315148117,
+              0.999999992273472
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.3611111111111111,
+            "1": 0.3487654320987654,
+            "2": 0.35802469135802467
+          },
+          "by_family": {
+            "6": 0.3950617283950617,
+            "7": 0.33641975308641975,
+            "8": 0.33641975308641975
+          },
+          "gain_vs_base": {
+            "estimate": -0.36934156378600824,
+            "numerator": -359.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.45064300411522634,
+              -0.2828960905349798
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.5120567375886524,
+            "numerator": 361.0,
+            "denominator": 705.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.42676902887139107,
+              0.5729170088699079
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.00749063670411985,
+            "numerator": 2.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.024846378285183768
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__cross": {
+          "accuracy": {
+            "estimate": 0.033950617283950615,
+            "numerator": 22.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0015432098765432098,
+              0.0941358024691358
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999974542929803,
+            "numerator": 647.9983503818512,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999919472722176,
+              0.999999988410208
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.041666666666666664,
+            "1": 0.023148148148148147,
+            "2": 0.037037037037037035
+          },
+          "by_family": {
+            "6": 0.09259259259259259,
+            "7": 0.004629629629629629,
+            "8": 0.004629629629629629
+          },
+          "gain_vs_base": {
+            "estimate": -0.5540123456790124,
+            "numerator": -359.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.6759645061728395,
+              -0.4243441358024697
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.94750656167979,
+            "numerator": 361.0,
+            "denominator": 381.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.8405305423638995,
+              0.9976249838558425
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.00749063670411985,
+            "numerator": 2.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.024846378285183768
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        }
+      },
+      "source_s17": {
+        "person_to_experience__all": {
+          "accuracy": {
+            "estimate": 0.9763374485596708,
+            "numerator": 949.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9444444444444444,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.00102880658436214,
+            "numerator": 1.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.00411522633744856
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999341405468,
+            "numerator": 971.9999359846115,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999998175680883,
+              0.999999996136736
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.9722222222222222,
+            "1": 0.9783950617283951,
+            "2": 0.9783950617283951
+          },
+          "by_family": {
+            "6": 0.9444444444444444,
+            "7": 0.9845679012345679,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.2139917695473251,
+            "numerator": 208.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.029835390946502057,
+              0.33024691358024694
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.020242914979757085,
+            "numerator": 15.0,
+            "denominator": 741.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.05140875248836934
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9653679653679653,
+            "numerator": 223.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.881110776640578,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__cross": {
+          "accuracy": {
+            "estimate": 0.9645061728395061,
+            "numerator": 625.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9166666666666666,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0015432098765432098,
+            "numerator": 1.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.006172839506172839
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999070057163,
+            "numerator": 647.9999397397041,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.999999737849942,
+              0.999999994205104
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.9583333333333334,
+            "1": 0.9675925925925926,
+            "2": 0.9675925925925926
+          },
+          "by_family": {
+            "6": 0.9166666666666666,
+            "7": 0.9768518518518519,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.32098765432098764,
+            "numerator": 208.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.044753086419753084,
+              0.49537037037037035
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.03597122302158273,
+            "numerator": 15.0,
+            "denominator": 417.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.08384887609373422
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9653679653679653,
+            "numerator": 223.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.881110776640578,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999988410208,
+            "numerator": 323.9999962449074,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999999536408318,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "person_to_report__all": {
+          "accuracy": {
+            "estimate": 0.9958847736625515,
+            "numerator": 968.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9866255144032922,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999459143039,
+            "numerator": 971.9999474287033,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999998569979098,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.9938271604938271,
+            "1": 1.0,
+            "2": 0.9938271604938271
+          },
+          "by_family": {
+            "6": 0.9876543209876543,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.2726337448559671,
+            "numerator": 265.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.147119341563786,
+              0.4773662551440329
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.001422475106685633,
+            "numerator": 1.0,
+            "denominator": 703.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.00796812749003984
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9888475836431226,
+            "numerator": 266.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9755418122852743,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__cross": {
+          "accuracy": {
+            "estimate": 0.9938271604938271,
+            "numerator": 644.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9799382716049383,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999129845772,
+            "numerator": 647.999943614006,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999997730493362,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.9907407407407407,
+            "1": 1.0,
+            "2": 0.9907407407407407
+          },
+          "by_family": {
+            "6": 0.9814814814814815,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.4089506172839506,
+            "numerator": 265.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.22067901234567902,
+              0.7160493827160493
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.002638522427440633,
+            "numerator": 1.0,
+            "denominator": 379.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.018728351778322185
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9888475836431226,
+            "numerator": 266.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9755418122852743,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.000000011773757,
+            "numerator": 324.00000381469727,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0000000470950279
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_experiencer__all": {
+          "accuracy": {
+            "estimate": 0.9989711934156379,
+            "numerator": 971.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9958847736625515,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999997639116437,
+            "numerator": 971.9997705221176,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999995541900643,
+              0.999999915132368
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 1.0,
+            "1": 0.9969135802469136,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 0.9969135802469136,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.07304526748971193,
+            "numerator": 71.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.030864197530864196,
+              0.12451131687242761
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0011111111111111111,
+            "numerator": 1.0,
+            "denominator": 900.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.004352675661003125
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__cross": {
+          "accuracy": {
+            "estimate": 0.9984567901234568,
+            "numerator": 647.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9938271604938271,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999996806368415,
+            "numerator": 647.9997930526733,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999994010928973,
+              0.9999998898969756
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 1.0,
+            "1": 0.9953703703703703,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 0.9953703703703703,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.1095679012345679,
+            "numerator": 71.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.046296296296296294,
+              0.18676697530864142
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.001736111111111111,
+            "numerator": 1.0,
+            "denominator": 576.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.00672297201708966
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999304612478,
+            "numerator": 323.9999774694443,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999998377429115,
+              0.999999988410208
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_reporter__all": {
+          "accuracy": {
+            "estimate": 0.9794238683127572,
+            "numerator": 952.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9588477366255144,
+              0.9938271604938271
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999997753174708,
+            "numerator": 971.9997816085815,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999994569921813,
+              0.9999999613673599
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.9753086419753086,
+            "1": 0.9845679012345679,
+            "2": 0.9783950617283951
+          },
+          "by_family": {
+            "6": 0.9691358024691358,
+            "7": 0.9783950617283951,
+            "8": 0.9907407407407407
+          },
+          "gain_vs_base": {
+            "estimate": 0.25411522633744854,
+            "numerator": 247.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.19958847736625515,
+              0.30761316872427985
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.014184397163120567,
+            "numerator": 10.0,
+            "denominator": 705.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.004143646408839779,
+              0.02898606040491204
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9625468164794008,
+            "numerator": 257.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9210503707722916,
+              0.9914902632527948
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__cross": {
+          "accuracy": {
+            "estimate": 0.9691358024691358,
+            "numerator": 628.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9382716049382716,
+              0.9907407407407407
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999996977455822,
+            "numerator": 647.9998041391373,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999992268734875,
+              0.9999999768227156
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.9629629629629629,
+            "1": 0.9768518518518519,
+            "2": 0.9675925925925926
+          },
+          "by_family": {
+            "6": 0.9537037037037037,
+            "7": 0.9675925925925926,
+            "8": 0.9861111111111112
+          },
+          "gain_vs_base": {
+            "estimate": 0.38117283950617287,
+            "numerator": 247.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.2993827160493827,
+              0.46141975308641975
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.026246719160104987,
+            "numerator": 10.0,
+            "denominator": 381.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0075,
+              0.056716417910447764
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9625468164794008,
+            "numerator": 257.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9210503707722916,
+              0.9914902632527948
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999999304612478,
+            "numerator": 323.9999774694443,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999998377429115,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        }
+      },
+      "source_s29": {
+        "person_to_experience__all": {
+          "accuracy": {
+            "estimate": 0.9825102880658436,
+            "numerator": 955.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.948559670781893,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.00102880658436214,
+            "numerator": 1.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.00411522633744856
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999962737285552,
+            "numerator": 971.9963780641556,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.999987479529263,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.9722222222222222,
+            "1": 0.9907407407407407,
+            "2": 0.9845679012345679
+          },
+          "by_family": {
+            "6": 0.9475308641975309,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.22016460905349794,
+            "numerator": 214.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.030864197530864196,
+              0.33641975308641975
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.022941970310391364,
+            "numerator": 17.0,
+            "denominator": 741.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.05875709346461724
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 231.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__cross": {
+          "accuracy": {
+            "estimate": 0.9737654320987654,
+            "numerator": 631.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9228395061728395,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0015432098765432098,
+            "numerator": 1.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.006172839506172839
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999944105928327,
+            "numerator": 647.9963780641556,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999812192938946,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.9583333333333334,
+            "1": 0.9861111111111112,
+            "2": 0.9768518518518519
+          },
+          "by_family": {
+            "6": 0.9212962962962963,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.33024691358024694,
+            "numerator": 214.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.046296296296296294,
+              0.5046296296296297
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0407673860911271,
+            "numerator": 17.0,
+            "denominator": 417.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.09380548637238796
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 231.0,
+            "denominator": 231.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_experience__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "person_to_report__all": {
+          "accuracy": {
+            "estimate": 0.9907407407407407,
+            "numerator": 963.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9732510288065843,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.00205761316872428,
+            "numerator": 2.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.00720164609053498
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999988211525811,
+            "numerator": 971.9988541603088,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999966188406748,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.9938271604938271,
+            "1": 0.9876543209876543,
+            "2": 0.9907407407407407
+          },
+          "by_family": {
+            "6": 0.9753086419753086,
+            "7": 0.9969135802469136,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.2674897119341564,
+            "numerator": 260.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.14506172839506173,
+              0.46296296296296297
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.005689900426742532,
+            "numerator": 4.0,
+            "denominator": 703.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.02390438247011952
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9814126394052045,
+            "numerator": 264.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9642838345864662,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__cross": {
+          "accuracy": {
+            "estimate": 0.9861111111111112,
+            "numerator": 639.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9598765432098766,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0030864197530864196,
+            "numerator": 2.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.010802469135802469
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999982317288717,
+            "numerator": 647.9988541603088,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999949282610122,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.9907407407407407,
+            "1": 0.9814814814814815,
+            "2": 0.9861111111111112
+          },
+          "by_family": {
+            "6": 0.9629629629629629,
+            "7": 0.9953703703703703,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.4012345679012346,
+            "numerator": 260.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.2175925925925926,
+              0.6944444444444444
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.010554089709762533,
+            "numerator": 4.0,
+            "denominator": 379.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.05434782608695652
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.9814126394052045,
+            "numerator": 264.0,
+            "denominator": 269.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9642838345864662,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "person_to_report__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_experiencer__all": {
+          "accuracy": {
+            "estimate": 0.9979423868312757,
+            "numerator": 970.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9917695473251029,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999851356318,
+            "numerator": 971.9998555183411,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999994904170801,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 1.0,
+            "1": 0.9969135802469136,
+            "2": 0.9969135802469136
+          },
+          "by_family": {
+            "6": 0.9938271604938271,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0720164609053498,
+            "numerator": 70.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.027777777777777776,
+              0.12448559670781893
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0022222222222222222,
+            "numerator": 2.0,
+            "denominator": 900.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.008762322015334063
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__cross": {
+          "accuracy": {
+            "estimate": 0.9969135802469136,
+            "numerator": 646.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9876543209876543,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999777034477,
+            "numerator": 647.9998555183411,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999992356256202,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 1.0,
+            "1": 0.9953703703703703,
+            "2": 0.9953703703703703
+          },
+          "by_family": {
+            "6": 0.9907407407407407,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.10802469135802469,
+            "numerator": 70.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.041666666666666664,
+              0.1867283950617284
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.003472222222222222,
+            "numerator": 2.0,
+            "denominator": 576.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.013582342954159592
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 1.0,
+            "numerator": 72.0,
+            "denominator": 72.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_experiencer__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        },
+        "event_to_reporter__all": {
+          "accuracy": {
+            "estimate": 0.9166666666666666,
+            "numerator": 891.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.8621399176954733,
+              0.9650462962962959
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.006172839506172839,
+            "numerator": 6.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.018518518518518517
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999962852570256,
+            "numerator": 971.9963892698288,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999910748835822,
+              0.99999933110803
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 972,
+          "by_order": {
+            "0": 0.9320987654320988,
+            "1": 0.9074074074074074,
+            "2": 0.9104938271604939
+          },
+          "by_family": {
+            "6": 0.8950617283950617,
+            "7": 0.8888888888888888,
+            "8": 0.9660493827160493
+          },
+          "gain_vs_base": {
+            "estimate": 0.19135802469135801,
+            "numerator": 186.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.15123456790123457,
+              0.23045267489711935
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.04680851063829787,
+            "numerator": 33.0,
+            "denominator": 705.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.020545842755424322,
+              0.0790330255514098
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.8202247191011236,
+            "numerator": 219.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.7142857142857143,
+              0.9285714285714286
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__cross": {
+          "accuracy": {
+            "estimate": 0.875,
+            "numerator": 567.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.7932098765432098,
+              0.9475694444444439
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.009259259259259259,
+            "numerator": 6.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.027777777777777776
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.9999944336804343,
+            "numerator": 647.9963930249214,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999866123253732,
+              0.9999990152586021
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 648,
+          "by_order": {
+            "0": 0.8981481481481481,
+            "1": 0.8611111111111112,
+            "2": 0.8657407407407407
+          },
+          "by_family": {
+            "6": 0.8425925925925926,
+            "7": 0.8333333333333334,
+            "8": 0.9490740740740741
+          },
+          "gain_vs_base": {
+            "estimate": 0.28703703703703703,
+            "numerator": 186.0,
+            "denominator": 648.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.22685185185185186,
+              0.345679012345679
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.08661417322834646,
+            "numerator": 33.0,
+            "denominator": 381.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.036318651754487105,
+              0.15548780487804878
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": 0.8202247191011236,
+            "numerator": 219.0,
+            "denominator": 267.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.7142857142857143,
+              0.9285714285714286
+            ],
+            "valid_draws": 5000
+          }
+        },
+        "event_to_reporter__self": {
+          "accuracy": {
+            "estimate": 1.0,
+            "numerator": 324.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "invalid": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "tie": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "mass": {
+            "estimate": 0.999999988410208,
+            "numerator": 323.9999962449074,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.9999999536408318,
+              1.0
+            ],
+            "valid_draws": 5000
+          },
+          "n_rows": 324,
+          "by_order": {
+            "0": 1.0,
+            "1": 1.0,
+            "2": 1.0
+          },
+          "by_family": {
+            "6": 1.0,
+            "7": 1.0,
+            "8": 1.0
+          },
+          "gain_vs_base": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "harm_among_base_correct": {
+            "estimate": 0.0,
+            "numerator": 0.0,
+            "denominator": 324.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "valid_draws": 5000
+          },
+          "repair_among_base_wrong": {
+            "estimate": null,
+            "numerator": 0.0,
+            "denominator": 0.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              null,
+              null
+            ],
+            "valid_draws": 0
+          }
+        }
+      }
+    },
+    "decision": {
+      "baseline_inverse_source_accuracy": 0.7253086419753086,
+      "baseline_inverse_source_at_least80pct": false,
+      "seeds": {
+        "17": {
+          "inverse_source_gain": {
+            "estimate": -0.3816872427983539,
+            "numerator": -371.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.455761316872428,
+              -0.30864197530864196
+            ],
+            "valid_draws": 5000
+          },
+          "forward_source_gain": {
+            "estimate": -0.38271604938271603,
+            "numerator": -372.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.5195473251028807,
+              -0.15843621399176955
+            ],
+            "valid_draws": 5000
+          },
+          "inverse_source_loss_at_most5pp": false,
+          "forward_source_loss_at_least15pp": true,
+          "point_criteria_pass": false,
+          "confidence_diagnostic_only": {
+            "inverse_gain_CI_lower_at_least_minus5pp": false,
+            "forward_gain_CI_upper_at_most_minus15pp": true
+          }
+        },
+        "29": {
+          "inverse_source_gain": {
+            "estimate": -0.36934156378600824,
+            "numerator": -359.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.45064300411522634,
+              -0.2828960905349798
+            ],
+            "valid_draws": 5000
+          },
+          "forward_source_gain": {
+            "estimate": -0.3786008230452675,
+            "numerator": -368.0,
+            "denominator": 972.0,
+            "bases": 36,
+            "families": 3,
+            "ci95": [
+              -0.5195473251028807,
+              -0.1440329218106996
+            ],
+            "valid_draws": 5000
+          },
+          "inverse_source_loss_at_most5pp": false,
+          "forward_source_loss_at_least15pp": true,
+          "point_criteria_pass": false,
+          "confidence_diagnostic_only": {
+            "inverse_gain_CI_lower_at_least_minus5pp": false,
+            "forward_gain_CI_upper_at_most_minus15pp": false
+          }
+        }
+      },
+      "both_seeds_pass": false,
+      "candidate_status": "reject_directional_preservation_candidate_on_this_screen",
+      "scope": "Exploratory reused-DEV screening only; neither a mechanism result nor a change to the primary study."
+    },
+    "input_sha256": {
+      "${WORKSPACE}\\research_design2\\data\\dev.jsonl": "be7dd3d5c1b797e86bbba494b4da284da1f096151099eb14ab93f53197b85a14",
+      "${WORKSPACE}\\research_design2\\engine.py": "e8378bfbe39e3bb9a6fb48144fae2d9dec12c17fc488d03dbbe5e4f436be5e70",
+      "${WORKSPACE}\\research_design2\\protocol.json": "b70cf9faeba6b1b1beff719e3839d0142f78bb7ea429ef56afa80bd5e0d8e2d1",
+      "${WORKSPACE}\\research_design2\\results\\final_checkpoint_manifest.json": "6e5045f5295bf9b0472982847e7e78b0c1273c3debf65ff0cd11dce7742aba44"
+    },
+    "output_sha256": {
+      "results\\base.predictions.jsonl": "95a42f482f1b4ebd89ec85b1ffda223cbc0d7fa86a17b73527f0e393d9d33d7f",
+      "results\\base.summary.json": "f15af7bee2f6f24508f61c1e354c5461b80f2b7514eaa6215d626cb6368e95b8",
+      "results\\main_only_s17.predictions.jsonl": "0b937f0af8f200cbab7a90d8286e454e2d929cb5aa5b00ef7b4664c80aabf28d",
+      "results\\main_only_s17.summary.json": "ad79c1df813c0beda66d239c651c66c73ea407e7607194f529aa56787139afba",
+      "results\\main_only_s29.predictions.jsonl": "a981b91386a3bc575aa7babcfe486ba153a84d677d0120504a55516339aaa853",
+      "results\\main_only_s29.summary.json": "95b8856e468ed5351cbf2d390dd9e0f014fc58806313c38512ed3b51b70aa386",
+      "results\\source_s17.predictions.jsonl": "dedb0698cfc6c397f282161ac22bbfdec371c7d49b83a46aa8884523218ece0c",
+      "results\\source_s17.summary.json": "b57f0b73babba3c7894a5c70867e7b9593218d098caa4aa60f17d513e6dffce7",
+      "results\\source_s29.predictions.jsonl": "33073f370701054e3b6cae7794e4ee374e7d09b37cbdd352f3cd712cbb6b84eb",
+      "results\\source_s29.summary.json": "84aef999c6ecabdd33bd5c03dde4280596e30e4dab7e1b93997d9f610f2474fc",
+      "results/base_replay.jsonl": "95a42f482f1b4ebd89ec85b1ffda223cbc0d7fa86a17b73527f0e393d9d33d7f"
+    },
+    "model_parameter_hash_before": "5d6c70ec1a7793d8c25cb348696f38947616ff9cc068236be62fbee73819517b",
+    "model_parameter_hash_after": "5d6c70ec1a7793d8c25cb348696f38947616ff9cc068236be62fbee73819517b",
+    "base_replay_exact": true,
+    "no_training_or_fp32_controls": true,
+    "rows_per_model": 3888,
+    "peak_allocated_gib": 7.651373863220215,
+    "seconds": 1193.726235628128
+  },
+  "editorial_omissions": []
+}

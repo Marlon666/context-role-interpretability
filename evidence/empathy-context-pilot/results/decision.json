@@ -1,0 +1,42 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/results/decision.json",
+  "original_sha256": "b4d39680a5b654d9f2e66feb8217cb0bf513c80cf155b6c600ca84809a924b69",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "timestamp": "2026-10-22T23:41:08-07:00",
+    "scope": "one architecture, original EPITOME labels plus machine-authored compatibility diagnostics",
+    "response_only_macro_f1_mean": 0.8619021052424988,
+    "response_context_macro_f1_mean": 0.819604762763866,
+    "probe_auc_range": [
+      0.6508487654320988,
+      0.6712962962962963
+    ],
+    "classifier_auc_range": [
+      0.5100308641975309,
+      0.5385802469135803
+    ],
+    "swap_flip_rate_range": [
+      0.09070796460176991,
+      0.12389380530973451
+    ],
+    "gates": {
+      "baseline_usable": true,
+      "all_seeds_probe_screen": false,
+      "all_seeds_positive_patch_ci": false,
+      "all_seeds_unrelated_control_ci": false
+    },
+    "directions": {
+      "A": "Exploratory signal, causal mechanism inconclusive; not ready for a paper claim.",
+      "B": "Not run: prerequisites unmet. Native-unit interpretability remains untested.",
+      "C": "Not run: no reliable mechanism to repair.",
+      "next": "Build independently annotated counterfactuals separating factual compatibility from sentiment/style, then replicate."
+    },
+    "elapsed_since_training_start_seconds": 706.3792233467102,
+    "total_six_run_training_and_evaluation_seconds": 56.976749658584595,
+    "spending": "No rented GPU or paid training API used.",
+    "validation": "PASS"
+  },
+  "editorial_omissions": []
+}

@@ -1,0 +1,69 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/repetition_protocol.json",
+  "original_sha256": "61271057b624494599926f5ec5b0021a4e5c9b189bb93a96d6461b29da2f600c",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "rams-role-span-repetition-v1",
+    "status": "FIXED_BEFORE_SEED29_43_NEURAL_OUTPUTS",
+    "purpose": "Repeat the unchanged TRAIN/DEV pilot recipe with seeds29 and43, and prepare a guarded one-shot TEST evaluation after separate causal DEV selection is frozen.",
+    "base_protocol": "protocol.json",
+    "base_protocol_sha256": "5ca5cc9a145af0143acaff578a06ff9f692e9728d702bf7f19c1f81506a91a8d",
+    "base_preparation_manifest_sha256": "eed98747dc154632322765c7ac3b6dd217d44a42f63bfd3bb5b5a73f4316cc25",
+    "new_seeds": [
+      29,
+      43
+    ],
+    "reporting_seeds": [
+      17,
+      29,
+      43
+    ],
+    "arms": [
+      "full",
+      "frozen_encoder",
+      "roleblind"
+    ],
+    "epochs": 3,
+    "batch_size": 16,
+    "encoder_learning_rate": 3e-05,
+    "head_learning_rate": 3e-05,
+    "weight_decay": 0.01,
+    "gradient_clip_norm": 1.0,
+    "warmup_fraction": 0.1,
+    "warmup_rounding": "ceil of0.1 times all planned updates",
+    "schedule": "NumPy default_rng(seed),one independent permutation of all prepared TRAIN window rows per epoch; keep final incomplete batch. Same saved batches across all three arms within seed.",
+    "initialization": "Create native local DistilBERT plus fresh Linear768to4 after seeding the requested seed; save one initial checkpoint and copy its actual bytes into each arm. Reset training random seed before each arm.",
+    "precision": "BF16 training autocast;FP32 evaluation and stored raw logits. TF32 disabled as in pilot.",
+    "unchanged_math": "Import the unchanged training_runner SpanModel, matching_loss, batch preparation, score/decoding helpers. No new loss, architecture, truncation, span restriction, gold filtering, or optimizer method.",
+    "threshold_grid": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "selection": "Choose epoch/threshold by complete DEV exact canonical-link Counter microF1 only. Ties use earliest epoch,then smallest absolute threshold,then smaller numeric threshold. Save and report every epoch for all seeds and arms. No TEST selection.",
+    "paths": {
+      "training_results": "results/repeated/seed_{seed}",
+      "checkpoints": "checkpoints/repeated/seed_{seed}",
+      "schedules": "data/repeated/schedule_s{seed}.json",
+      "test_preparation": "data/confirmation_test",
+      "test_outputs": "results/confirmation_test",
+      "causal_dev_selection_freeze": "results/causal_dev_selection_freeze.json"
+    },
+    "test_preparation": "CPU-only application of identical fixed prefix,word tokenizer,trigger markers,word-aligned step128 windows and within-sentence endpoint mapping to all official TEST events/ontology roles. Preserve nulls,multiple values,duplicate canonical entries and full global gold. Fail if any field overflows or any gold is uncovered. No model forward while preparing.",
+    "test_guard": "No TEST neural inference until all six repeated models and their DEV selections are locked, existing seed17 selections are hashed, and a separate causal DEV selection freeze exists with an explicitly documented status and all selected checkpoint hashes. The root agent performs final review of that freeze before invoking evaluation. TEST uses only the fixed DEV epoch/threshold and is not searched.",
+    "scope_limits": [
+      "Seed17 DEV informed the decision to repeat this recipe,so pooled DEV is developmental evidence.",
+      "Full-task TEST competence and role sensitivity alone do not establish an internal causal mechanism.",
+      "The frozen-encoder control is matched-budget,not an optimized probe upper bound.",
+      "Roleblind retains ontology capacity only as an output schema prior.",
+      "Preserve the original pilot sources,results,and hashes;new execution lives in separate directories."
+    ]
+  },
+  "editorial_omissions": []
+}

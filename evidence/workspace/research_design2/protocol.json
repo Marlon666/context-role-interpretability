@@ -1,0 +1,152 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_design2/protocol.json",
+  "original_sha256": "b70cf9faeba6b1b1beff719e3839d0142f78bb7ea429ef56afa80bd5e0d8e2d1",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "title": "How task-specific fine-tuning changes the choice between event experiencer and information source",
+    "version": 2,
+    "model": "models/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "dtype": "bfloat16",
+    "thinking": false,
+    "paid_services": false,
+    "scope": "A trained-model, controlled role-interference study. Synthetic multi-event attribution, not human empathy measurement. Methods are established; a specific causal account of role-selective interference would be the potential contribution.",
+    "hypotheses": {
+      "H1": "Fine-tuning on experiencer-grounded event selection improves that task but selectively increases source answers that instead name the target person's experienced event.",
+      "H2": "Answer-stage adapter updates can reproduce source harm even when every context-token computation and stored context K/V is exactly from the base model. This would show that altering stored context information is not necessary for that harm, not that the full trained model has lost no information.",
+      "H3": "Source-question auxiliary supervision preserves source use better than equally weighted general or same-context order supervision while retaining main-task improvement. This is an empirical training comparison, not a novel replay algorithm."
+    },
+    "data": {
+      "design": "Three people, three events; independent experiencer and reporter cyclic permutations produce nine contexts per base. Each person experiences and reports one event. Main and source questions use the same three event choices.",
+      "bases": {
+        "train": 144,
+        "dev": 36,
+        "test": 72
+      },
+      "families": {
+        "train": 6,
+        "dev": 3,
+        "test": 6
+      },
+      "disjoint": "Names, full event phrases and context grammar families across train/dev/test. Fresh test names/events relative to old test pools checked by dataset audit.",
+      "tasks": [
+        "support",
+        "factual",
+        "source",
+        "order"
+      ],
+      "main": "Equal support/factual event-selection exposure. Primary gain is their predeclared equal-weight mean on target-role-conflict cases (gold experienced event differs from gold reported event); both component accuracies are also reported and may not worsen to claim benefit. Support asks which event a reply should acknowledge; no warmth or psychological score.",
+      "auxiliary": "source and order auxiliaries share the main example's context, target and choice order; generic uses separate three-object/location retrieval examples, length matched to source as closely as available without test access.",
+      "main_test": "All nine assignments and three cyclic answer orders, 7776 rows including all four tasks. Treat base scenarios and grammar families, not every row, as statistical units.",
+      "challenges": [
+        "Fresh combinations of test vocabulary with full 6x6 owner/reporter permutations",
+        "Unseen role-question paraphrases on a fixed subset of test contexts; repeated contexts are not independent new stories"
+      ],
+      "generic_test": "Separate object/location retention task with fresh object/location vocabulary but three shared grammar templates; no claim of heldout generic grammar or broad language-model capability retention.",
+      "condition_definition": "All analyses derive target self/cross from gold_events.support == gold_events.source. Dataset condition denotes global permutation equality; these agree in cyclic main data but not necessarily in full36 challenge.",
+      "development_check": "DEV-only pilot observed support/factual/source differences before final study freeze. It selected microbatch8 without checkpointing and established feasibility; no TEST outputs used. Pilot source snapshots archived. The initially ambiguous reply question was changed before the formal study to explicitly ask about the target person's own experience; this makes gold objective but support and factual are now two phrasings of experiencer retrieval, not independent skills. Clarified DEV cross support/factual/source were 80.09/86.11/43.06 percent. This wording correction is not a training improvement. Source and order supervision have different initial difficulty; neither length matching nor equal sample counts removes that difference.",
+      "training_pool": "31104 role rows and 7776 generic rows, with three cyclic answer orders. Each run samples 2400 main rows; auxiliary runs additionally sample 2400 auxiliary rows. Pool size is not actual training exposure."
+    },
+    "training": {
+      "arms": [
+        "main_only",
+        "generic",
+        "order",
+        "source"
+      ],
+      "seeds": [
+        17,
+        29
+      ],
+      "steps": 300,
+      "checkpoints": [
+        100,
+        300
+      ],
+      "learning_rate": 0.0002,
+      "warmup_steps": 20,
+      "main_batch": 8,
+      "aux_batch": 8,
+      "main_loss_weight": 1.0,
+      "aux_loss_weight": 1.0,
+      "loss": "L = mean full-vocabulary next-ABC-token CE(main) + mean CE(aux), with aux absent for main_only. Prompt/padding has no loss. Main-only is a matched-main-exposure anchor with less auxiliary supervision/compute, not an equal-total-batch condition.",
+      "schedule": "Pre-generate the identical eight main examples per step for all arms within each seed. Four support and four factual examples per step. Separate RNGs for sampling and initialization; save every ID and token budget. No replacement of main examples by auxiliaries.",
+      "lora": {
+        "modules": [
+          "q_proj",
+          "v_proj"
+        ],
+        "layers": "all 36",
+        "rank": 8,
+        "alpha": 16,
+        "trainable_parameters": 2949120,
+        "dropout": 0
+      },
+      "optimizer": "AdamW on FP32 adapters only, weight decay .01, gradient norm clipping 1; original BF16 weights frozen. Reset to identical initialization across arms within seed.",
+      "microbatch": "Start at 8 without gradient checkpointing; preflight synthetic training steps may reduce to 4 then 2 or enable non-reentrant checkpointing if peak allocated memory exceeds 26GB or OOM. Decide once before substantive runs; same configuration for all arms, logical batch unchanged.",
+      "selection": "Report all arms and both seeds at fixed step300. Step100 dev results describe learning curves and do not select final checkpoints. No test-based tuning."
+    },
+    "evaluation": {
+      "batch": 16,
+      "max_tokens": 512,
+      "strict": "Full-vocabulary argmax must be a unique-top A/B/C candidate and equal gold; ties and other tokens incorrect.",
+      "bootstrap": 5000,
+      "statistics_seed": 20261101
+    },
+    "mechanism": {
+      "main_matrix": "C=context processing and R=remaining question/options/answer-prefix processing. Evaluate (C,R)=(0,0),(1,1),(1,0),(0,1) using base/adapted updates. All layers and ALL prefix/suffix tokens covered. Main-only and source-trained models, both seeds, fixed checkpoint300.",
+      "implementation": "Per-token scaling of Q/V LoRA residuals at all layers. The prefix ends before the question. In a causal decoder this implements the same hybrid as prefilling the complete context under C and continuing the remainder under R. Verify explicit K/V-cache continuation on representative DEV inputs.",
+      "additional_controls": [
+        "main_only: answer-stage Q updates alone",
+        "main_only: answer-stage V updates alone",
+        "main_only: full adapter with answer-stage Q updates removed",
+        "main_only: full adapter with answer-stage V updates removed",
+        "main_only: global adapter scales 0.25,0.5,0.75; scales0/1 are existing base/full endpoints"
+      ],
+      "gating": "Only public context/question boundary and module identity determine gates. No gold answer, role span, error status or target-role question intent is used to choose gates.",
+      "positive_controls": [
+        "All-zero token gates reproduce disabled adapters",
+        "All-one token gates reproduce ordinary full adapters",
+        "Context K/V at all36layers identical for (0,0)vs(0,1), and for(1,0)vs(1,1)",
+        "Remove intervention and replay predictions",
+        "Original parameter-byte hash unchanged"
+      ],
+      "interpretation": "Hybrid recovery demonstrates task-relevant information accessible to that continuation, not intact pure semantic representations. Both hybrids failing may be incompatibility. Both recovering may indicate an interaction. All-adapter-off recovery is expected with LoRA and is not a scientific finding."
+    },
+    "metrics": [
+      "main accuracy for support and factual separately",
+      "source accuracy",
+      "source harm among base-correct answers",
+      "wrong source answers choosing the experienced event vs other distractor",
+      "source invariance to owner-only changes",
+      "main invariance to reporter-only changes",
+      "joint main/source correctness on the same context and option order",
+      "generic and order retention",
+      "invalid rate",
+      "paired hybrid rescue on fixed base-correct/full-wrong rows",
+      "global-scale main/source tradeoff"
+    ],
+    "statistics": "Paired hierarchical bootstrap of grammar families and base scenarios, 5000 draws; seeds reported separately, not best-seed selection. Intervals describe the limited task/template universe. Record scenario-level any-harm counts and Wilson upper bounds for zero/rare harm; zero bootstrap intervals are not zero future risk.",
+    "decisions": {
+      "phenomenon": "Primary practical gate: for both seeds, main_only improves the equal-weight cross-support/cross-factual mean by >=10pp without either component worsening, and reduces overall source accuracy by >=10pp, with paired CI supporting mean gain and source loss. Also require an increase in experienced-event intrusion on cross-source questions with paired CI lower>0. These are predeclared project usefulness thresholds, not universal publication standards. Separately report statistical evidence of smaller interference (positive main CI, negative source CI and positive intrusion CI); failure of the practical threshold is not evidence that smaller interference does not exist. If no replicated statistical tradeoff, mechanism results cannot explain an established behavioral phenomenon.",
+      "causal": "Report every 2x2 cell and its paired differences. Answer-stage sufficiency requires answer_only minus base source accuracy <=-10pp and paired CI upper<0, with base-identical context K/V, in both seeds. Context_only rescue requires source gain over full with CI lower>0 and >=50 percent of the full source drop, defined only when full drop>=10pp, in both seeds. These conditions support a bounded stage account; full selective-mechanism claim additionally requires outperforming global weakening as defined below. Neither mixed result is forced into information-erasure language.",
+      "selectivity": "For main_only context_only and answer_only separately, compare to every predeclared global scale 0,.25,.5,.75,1 whose cross-main accuracy is at least hybrid accuracy minus3pp. Call selective advantage only if hybrid source accuracy is greater than all such scales with paired CI lower>0, hybrid main gain over base>=5pp, and this replicates in both seeds. If no eligible comparator, report not evaluable rather than pass. This discrete frontier check is not proof of superiority over every continuous adapter scale.",
+      "prevention": "Source auxiliary should improve source accuracy over both generic and order controls with paired CI lower>0, retain main-task gain (within3pp of strongest comparator, separately reported), and avoid >3pp generic-retention loss. Compare heldout grammar, full permutations and new question phrasings. Failure of any component is reported rather than hidden by averaging.",
+      "publication": "No publication guarantee. A strong project needs a replicated behavioral phenomenon, selective causal evidence beyond global adapter weakening, and out-of-template tests. A single synthetic dataset/model remains pilot evidence requiring a second architecture and more natural task validation."
+    },
+    "cs230_assessment": {
+      "official_source": "https://cs230.stanford.edu/project/",
+      "required_checks": [
+        "Substantive deep learning training rather than prompting alone",
+        "Technical quality: reproducible model/loss/training, heldout evaluation and controls",
+        "Significance: limits of synthetic constrained attribution versus natural applications",
+        "Novelty: specific new insight versus known fine-tuning interference and replay",
+        "Final report includes problem, related work, data, method, results and analysis; code and author contributions; official template and five-page limit excluding references/contributions/appendix"
+      ],
+      "rule": "Assess each item from completed evidence as satisfied, partial or missing. Separate research fit from formal submission readiness. Controlled synthetic evidence alone does not establish real-world significance. No grade or instructor acceptance guarantee. A Chinese project brief is not the official final course submission."
+    }
+  },
+  "editorial_omissions": []
+}

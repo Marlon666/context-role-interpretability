@@ -1,0 +1,92 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/role_mechanism/protocol.json",
+  "original_sha256": "854c292676cabe8d2d06294684264f6668e4969e79a805d1ac5cd819173bbab2",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "title": "Can an unchanged Qwen3-4B represent and causally use independent event roles?",
+    "version": 1,
+    "primary_hypothesis": "Experiencer (owner) representation and causal specificity; reporter is a separately reported secondary check, not a substitute success criterion.",
+    "model": "models/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "base_model_updated": false,
+    "dtype": "bfloat16",
+    "thinking": false,
+    "paid_services": false,
+    "data": "Synthetic English, three-person randomized roster, one reported event. Experiencer and reporter independently take three values; 9 states per base scenario. Names, full event phrases and grammar families disjoint across train/dev/test. No claim about empathy or everyday dialogue.",
+    "split_bases": {
+      "train": 96,
+      "dev": 24,
+      "test": 40
+    },
+    "readout": {
+      "location": "Residual output of each decoder block at the final punctuation of End of account., before the question and answer options. Layer 0 is the input embedding control.",
+      "target": "Roster slot 0/1/2 for experiencer or reporter, independently balanced.",
+      "method": "Centered ridge linear classifier on frozen activations; argmax of three scores. Global scalar feature normalization learned on train only.",
+      "regularization": [
+        0.0001,
+        0.001,
+        0.01,
+        0.1,
+        1.0
+      ],
+      "controls": [
+        "balanced chance 1/3",
+        "mean input token embedding over the account including roster",
+        "train labels randomly permuted seed 913"
+      ],
+      "selection": "Choose regularization per layer by dev accuracy; one candidate layer per band 1-12,13-24,25-36 by dev accuracy, tie lower layer then smaller regularization. Probe headline layer chosen on dev only. Test is never used for selection."
+    },
+    "intervention": {
+      "location": "One context-ending residual vector at one layer, unchanged input text and unchanged model parameters.",
+      "formula": "h_new = h + U U^T (h_donor-h); U is an orthonormal basis of the centered 3-class probe coefficient space, rank at most 2.",
+      "donors": "Same roster, event and grammar; change exactly the targeted role. Include all six ordered role transitions and all settings of the other role. Donor activations obtained before questions and options.",
+      "methods": [
+        "probe_subspace",
+        "random_rank_matched_101",
+        "random_rank_matched_202",
+        "shuffled_probe_rank_matched",
+        "same_role_donor",
+        "full_vector"
+      ],
+      "control_norms": "Random and shuffled directions scaled per example to the real probe intervention norm. Full-vector and same-role controls retain natural norms, reported separately.",
+      "same_role_donor": "Keep the targeted role unchanged and change the other role by the same cyclic amount; expected answer to both questions remains the original recipient answer.",
+      "dev_selection": "Among the three readout-selected candidate layers, choose the layer with highest joint counterfactual agreement under probe_subspace; tie lower layer. Separate selection for each role.",
+      "test_options": "Three cyclic answer orders, used without further tuning.",
+      "scope": "A single-site probe-guided diagnostic. Failure does not establish absent information, and success does not identify a unique natural circuit."
+    },
+    "evaluation": {
+      "batch": 16,
+      "max_tokens": 320,
+      "strict_answer": "Full vocabulary next-token argmax must be exactly A, B or C; tied top candidate scores count incorrect. Conditional candidate results retained as supplementary.",
+      "metrics": [
+        "heldout role readout accuracy",
+        "strict baseline answer accuracy",
+        "target question agrees with donor role",
+        "untouched question agrees with original role",
+        "both conditions hold jointly",
+        "originally correct untouched answers changed to wrong",
+        "invalid token rate",
+        "per-example intervention norm"
+      ],
+      "subgroups": [
+        "all pairs",
+        "recipient and donor both answer both role questions correctly before intervention",
+        "grammar family",
+        "answer order",
+        "same-person vs different-person roles",
+        "six ordered role transitions",
+        "equal vs unequal donor/recipient context token length",
+        "same word-bag owner/reporter swap pairs for readout",
+        "readout on originally correct vs incorrect model answers"
+      ],
+      "uncertainty": "5000 hierarchical paired bootstrap draws: resample heldout grammar families, then base scenarios within family. Repeated role assignments and option orders are not independent observations. Seed 20261031. Four test grammar families limit generalization.",
+      "continue_readout": "Accuracy exceeds chance, input-mean control and shuffled-label control; each paired 95% CI lower bound above zero, and at least 5 percentage points gain over the strongest control. This is a project screening rule, not a publication standard.",
+      "continue_causal": "Joint counterfactual agreement exceeds both random controls and shuffled control by at least 10 percentage points with paired 95% CI lower bounds above zero; upper 95% bound on untouched-question harm is at most 5%, and same-role-donor harm to previously correct two-question graphs has upper bound at most 5%. Report separately for each role; a role-specific claim requires passing that role. These are project screening tolerances, not universal scientific standards. Scientific evidence is the comparative effect and its uncertainty, distinct from these practical tolerances.",
+      "failure_followup": "If full-vector replacement also has little effect, first investigate intervention-site coverage and bypass paths. If full-vector works but probe subspace does not, investigate probe direction causality and distributed/multi-position representations. Do not relabel a negative result as positive."
+    },
+    "integrity": "Freeze source hashes and dataset hashes before model outputs. Save dev selection before test metrics. Verify original model parameter bytes unchanged and no-op replay; replay own cached context vector at selected sites, report cache-vs-actual and BF16 projection errors. Dev readout predictions use the same float32 coefficients as saved/test scoring. No test-driven parameter tuning."
+  },
+  "editorial_omissions": []
+}

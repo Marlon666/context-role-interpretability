@@ -1,0 +1,130 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/mechanistic_v2/results/decisions.json",
+  "original_sha256": "4b3c03ce6863ecf12a0bc9571262b1a51241b539fb483d667b7576507a9cbe73",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "D1": {
+      "status": "continue",
+      "passing_seeds": 3,
+      "all_positive": true,
+      "per_seed": {
+        "17": {
+          "pass_all": true,
+          "checks": {
+            "signal": true,
+            "F": true,
+            "advantage": true,
+            "advantage_ci": true,
+            "both_donors_positive": true,
+            "selectivity": true
+          }
+        },
+        "29": {
+          "pass_all": true,
+          "checks": {
+            "signal": true,
+            "F": true,
+            "advantage": true,
+            "advantage_ci": true,
+            "both_donors_positive": true,
+            "selectivity": true
+          }
+        },
+        "43": {
+          "pass_all": true,
+          "checks": {
+            "signal": true,
+            "F": true,
+            "advantage": true,
+            "advantage_ci": true,
+            "both_donors_positive": true,
+            "selectivity": true
+          }
+        }
+      }
+    },
+    "D2": {
+      "status": "current_hypothesis_unsupported",
+      "passing_seeds": 0,
+      "all_positive": true,
+      "per_seed": {
+        "17": {
+          "pass_all": false,
+          "checks": {
+            "signal": true,
+            "F": false,
+            "advantage": true,
+            "advantage_ci": true,
+            "both_donors_positive": true,
+            "selectivity": false
+          }
+        },
+        "29": {
+          "pass_all": false,
+          "checks": {
+            "signal": true,
+            "F": false,
+            "advantage": true,
+            "advantage_ci": true,
+            "both_donors_positive": true,
+            "selectivity": false
+          }
+        },
+        "43": {
+          "pass_all": false,
+          "checks": {
+            "signal": true,
+            "F": true,
+            "advantage": true,
+            "advantage_ci": true,
+            "both_donors_positive": true,
+            "selectivity": false
+          }
+        }
+      }
+    },
+    "D3": {
+      "status": "inconclusive",
+      "passing_seeds": 0,
+      "all_positive": true,
+      "per_seed": {
+        "17": {
+          "pass_all": false,
+          "checks": {
+            "signal": true,
+            "F": false,
+            "advantage": false,
+            "advantage_ci": false,
+            "both_donors_positive": true,
+            "coverage": false
+          }
+        },
+        "29": {
+          "pass_all": false,
+          "checks": {
+            "signal": true,
+            "F": true,
+            "advantage": false,
+            "advantage_ci": false,
+            "both_donors_positive": true,
+            "coverage": false
+          }
+        },
+        "43": {
+          "pass_all": false,
+          "checks": {
+            "signal": true,
+            "F": true,
+            "advantage": false,
+            "advantage_ci": false,
+            "both_donors_positive": true,
+            "coverage": false
+          }
+        }
+      }
+    }
+  },
+  "editorial_omissions": []
+}

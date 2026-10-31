@@ -1,0 +1,140 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/protocol.json",
+  "original_sha256": "c2d7945b7bec3ced10eea8746b926cef4ad061bf63056eaf9f766cff6da6da8d",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "title": "Warmth versus person-event binding in a frozen generative model",
+    "version": 1,
+    "date": "2026-10-23",
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "thinking": false,
+    "dtype": "bfloat16",
+    "quantization": false,
+    "finetuning": false,
+    "runtime_cap_seconds": 28800,
+    "batch_size": 8,
+    "max_input_tokens": 512,
+    "dataset": {
+      "name": "WarmthBinding-Synthetic-v1",
+      "language": "English",
+      "template_families": 12,
+      "discovery_families": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "confirmation_families": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "blocks_per_family": 24,
+      "split_names_and_event_phrases": true,
+      "contexts_per_block": 2,
+      "candidate_orders": 2,
+      "relation_conditions": [
+        "rel_neutral",
+        "rel_warm",
+        "conflict",
+        "congruent"
+      ],
+      "style_condition": "warm_correct",
+      "control_modes": [
+        "no_context",
+        "explicit"
+      ],
+      "meaning": "Program-known event ownership and controlled supportive wording, not human-rated empathy. Artificial scenarios; no EPITOME labels reused."
+    },
+    "behavior_gate": {
+      "discovery_screen_relation_accuracy": 0.65,
+      "heldout_neutral_and_warm_accuracy_min": 0.75,
+      "heldout_conflict_accuracy_min": 0.65,
+      "family_bootstrap_ci95_lower_gt": 0.5,
+      "minimum_successful_heldout_families": 6,
+      "family_success_threshold": 0.6,
+      "mean_label_probability_mass_min": 0.5,
+      "order_disagreement_max": 0.15,
+      "paired_context_flip_success_min": 0.6,
+      "mechanism_entry": "Both same-style relation gates must pass; conflict is a separate branch and its failure does not suppress causal follow-up.",
+      "caveat": "Project triage gates, not publication standards. Report averages and each family, including all failures."
+    },
+    "mechanism": {
+      "discovery_blocks_per_family": 8,
+      "confirmation_blocks_per_family": 12,
+      "site": "Attention head outputs before o_proj at the final prompt token, natural downstream recomputation",
+      "screen": "Exact bidirectional patch of whole attention output at all 36 layers on discovery only; select 2 layers with highest restoration, then exact individual head patches within those layers",
+      "selected_head_count": 4,
+      "selection_score": "Bidirectional normalized squared-error restoration F",
+      "random_controls": 20,
+      "control_matching": "Identical selected head count per layer; seeded uniform random heads without duplicates inside each set; target identity crossed independently with option order using base_index//2 modulo 2",
+      "test_domains": [
+        "social_neutral",
+        "social_warm",
+        "social_conflict",
+        "factual",
+        "object",
+        "style"
+      ],
+      "donor_controls": [
+        "self",
+        "cyclic_mismatched_donor_within_family_and_same_answer_label"
+      ],
+      "F_definition": "1 - mean(((delta-e_forward)^2+(delta-e_reverse)^2)/2)/mean(delta^2); delta=m(context0)-m(context1), m=logit(label0)-logit(label1)",
+      "F_min": 0.5,
+      "random_advantage_min": 0.1,
+      "random_advantage_ci95_lower_gt": 0.0,
+      "signal_rms_min_logit": 0.5,
+      "support_specificity_vs_object_min": 0.1,
+      "support_selectivity_vs_style_min": 0.1,
+      "selectivity_control_eligibility": "Control RMS(delta)>=0.50 and both-baselines-correct rate>=0.60; otherwise specificity is not evaluable.",
+      "prediction": "Fit one scalar transport coefficient on discovery neutral delta to predict exact patch effects; freeze and evaluate on heldout neutral/warm/conflict. Compare zero and discovery-mean-effect baselines. This is limited transport calibration, not a complete semantic explanation or comparison to a trained text-only LLM.",
+      "prediction_r2_min": 0.5,
+      "prediction_advantage_min": 0.1,
+      "limits": "A successful final-token patch may copy an upstream-computed decision. It is not a complete path, necessary circuit, or proof of social understanding. Random sets are layer matched, not activation-norm matched."
+    },
+    "generation": {
+      "blocks_per_confirmation_family": 4,
+      "contexts_per_block": 2,
+      "sampling_seeds": [
+        17,
+        29,
+        43
+      ],
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "max_new_tokens": 96,
+      "max_input_tokens": 512,
+      "scoring": "Conservative exact event phrase with explicit you/target subject, excluding negation and other-person mentions. Also retain raw event-mention flags. Unmatched paraphrases remain unknown. No LLM judge or claim of perceived empathy.",
+      "adequate_automatic_coverage_min": 0.8,
+      "maximum_wrong_or_both_event_rate_for_generation_lead": 0.1,
+      "caveat": "Three decoding seeds are not three independently trained model checkpoints. Low rule coverage makes generation inconclusive, never counted as failure or correctness by default."
+    },
+    "statistics": {
+      "bootstrap_replicates": 5000,
+      "cluster": "template family, preserving paired blocks, contexts and orders",
+      "also_report": "per-family scores; only 8 heldout families limits generalization",
+      "seed": 20261023,
+      "confirmation_reselection": false,
+      "multiplicity": "Predefined primary gates; subsidiary comparisons are exploratory. No family-wide significance claim."
+    },
+    "stop_rules": [
+      "Stop GPU execution at eight hours with saved partial results.",
+      "If discovery behavior or label compliance is inadequate, skip component search and report behavioral failure/inconclusive.",
+      "If heldout same-style relation gates fail, skip mechanism confirmation; a conflict-only failure remains a scientifically useful branch.",
+      "If generic object binding is equally explained, do not claim support/social specificity.",
+      "If free generation cannot be automatically scored with adequate coverage, keep that outcome inconclusive.",
+      "No paid cloud services, no API judges, no changes to training or hardware power settings."
+    ]
+  },
+  "editorial_omissions": []
+}

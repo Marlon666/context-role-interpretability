@@ -1,0 +1,535 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/confirmation_test/verification_test_task.json",
+  "original_sha256": "e8e94d7b47d51ea3b1c240a5235a15541e96a3d97ddb74f7e9e773efb20b6dcc",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": 532507,
+    "failed_checks": 0,
+    "failures": [],
+    "derived": {
+      "primary_by_model": {
+        "full_s17": {
+          "correct": 879,
+          "predicted": 1825,
+          "gold": 2023,
+          "precision": 0.48164383561643836,
+          "recall": 0.43450321304992584,
+          "f1": 0.45686070686070684
+        },
+        "frozen_encoder_s17": {
+          "correct": 11,
+          "predicted": 113,
+          "gold": 2023,
+          "precision": 0.09734513274336283,
+          "recall": 0.005437469105289174,
+          "f1": 0.010299625468164793
+        },
+        "roleblind_s17": {
+          "correct": 573,
+          "predicted": 2996,
+          "gold": 2023,
+          "precision": 0.1912550066755674,
+          "recall": 0.2832427088482452,
+          "f1": 0.228332337118948
+        },
+        "full_s29": {
+          "correct": 924,
+          "predicted": 2013,
+          "gold": 2023,
+          "precision": 0.45901639344262296,
+          "recall": 0.45674740484429066,
+          "f1": 0.4578790882061447
+        },
+        "frozen_encoder_s29": {
+          "correct": 15,
+          "predicted": 167,
+          "gold": 2023,
+          "precision": 0.08982035928143713,
+          "recall": 0.007414730598121601,
+          "f1": 0.0136986301369863
+        },
+        "roleblind_s29": {
+          "correct": 497,
+          "predicted": 2544,
+          "gold": 2023,
+          "precision": 0.19536163522012578,
+          "recall": 0.24567474048442905,
+          "f1": 0.21764834683599737
+        },
+        "full_s43": {
+          "correct": 856,
+          "predicted": 1764,
+          "gold": 2023,
+          "precision": 0.4852607709750567,
+          "recall": 0.4231339594661394,
+          "f1": 0.4520728809083707
+        },
+        "frozen_encoder_s43": {
+          "correct": 17,
+          "predicted": 159,
+          "gold": 2023,
+          "precision": 0.1069182389937107,
+          "recall": 0.008403361344537815,
+          "f1": 0.015582034830430797
+        },
+        "roleblind_s43": {
+          "correct": 509,
+          "predicted": 2478,
+          "gold": 2023,
+          "precision": 0.20540758676351897,
+          "recall": 0.25160652496292635,
+          "f1": 0.22617196178626972
+        }
+      },
+      "populations": {
+        "all_official": {
+          "events": 871,
+          "source_urls": 400,
+          "models": {
+            "full_s17": {
+              "correct": 879,
+              "predicted": 1825,
+              "gold": 2023,
+              "f1": 0.45686070686070684,
+              "ci95": [
+                0.4345251009481706,
+                0.4789999001619594
+              ]
+            },
+            "frozen_encoder_s17": {
+              "correct": 11,
+              "predicted": 113,
+              "gold": 2023,
+              "f1": 0.010299625468164793,
+              "ci95": [
+                0.0037931322470796157,
+                0.018627678115407064
+              ]
+            },
+            "roleblind_s17": {
+              "correct": 573,
+              "predicted": 2996,
+              "gold": 2023,
+              "f1": 0.228332337118948,
+              "ci95": [
+                0.2132283486853422,
+                0.24440281297741703
+              ]
+            },
+            "full_s29": {
+              "correct": 924,
+              "predicted": 2013,
+              "gold": 2023,
+              "f1": 0.4578790882061447,
+              "ci95": [
+                0.4347397710056202,
+                0.4806980944102436
+              ]
+            },
+            "frozen_encoder_s29": {
+              "correct": 15,
+              "predicted": 167,
+              "gold": 2023,
+              "f1": 0.0136986301369863,
+              "ci95": [
+                0.005633079185058976,
+                0.022959581834545547
+              ]
+            },
+            "roleblind_s29": {
+              "correct": 497,
+              "predicted": 2544,
+              "gold": 2023,
+              "f1": 0.21764834683599737,
+              "ci95": [
+                0.20089092935561972,
+                0.2354222622545319
+              ]
+            },
+            "full_s43": {
+              "correct": 856,
+              "predicted": 1764,
+              "gold": 2023,
+              "f1": 0.4520728809083707,
+              "ci95": [
+                0.42929375703843353,
+                0.47516464002327335
+              ]
+            },
+            "frozen_encoder_s43": {
+              "correct": 17,
+              "predicted": 159,
+              "gold": 2023,
+              "f1": 0.015582034830430797,
+              "ci95": [
+                0.007597135731907952,
+                0.024843745247726486
+              ]
+            },
+            "roleblind_s43": {
+              "correct": 509,
+              "predicted": 2478,
+              "gold": 2023,
+              "f1": 0.22617196178626972,
+              "ci95": [
+                0.21031743667154926,
+                0.2425150243855886
+              ]
+            }
+          },
+          "contrasts": {
+            "full_minus_roleblind_s17": {
+              "difference": 0.22852836974175886,
+              "ci95": [
+                0.20808766039824608,
+                0.2499490727989272
+              ]
+            },
+            "full_minus_roleblind_s29": {
+              "difference": 0.24023074137014733,
+              "ci95": [
+                0.21878929049306178,
+                0.2615698095113681
+              ]
+            },
+            "full_minus_roleblind_s43": {
+              "difference": 0.225900919122101,
+              "ci95": [
+                0.20520844786938708,
+                0.24569103836759504
+              ]
+            }
+          },
+          "three_fixed_seed_means": {
+            "full": {
+              "mean_f1": 0.4556042253250741,
+              "seed_range": [
+                0.4520728809083707,
+                0.4578790882061447
+              ],
+              "example_bootstrap_ci95": [
+                0.4340974452875905,
+                0.47696478796855907
+              ]
+            },
+            "frozen_encoder": {
+              "mean_f1": 0.013193430145193962,
+              "seed_range": [
+                0.010299625468164793,
+                0.015582034830430797
+              ],
+              "example_bootstrap_ci95": [
+                0.006286644322671923,
+                0.02175838768629803
+              ]
+            },
+            "roleblind": {
+              "mean_f1": 0.22405088191373837,
+              "seed_range": [
+                0.21764834683599737,
+                0.228332337118948
+              ],
+              "example_bootstrap_ci95": [
+                0.20913516143082547,
+                0.2396495843684031
+              ]
+            }
+          }
+        },
+        "overlap_excluded": {
+          "events": 834,
+          "source_urls": 381,
+          "models": {
+            "full_s17": {
+              "correct": 849,
+              "predicted": 1747,
+              "gold": 1924,
+              "f1": 0.462544265867611,
+              "ci95": [
+                0.44006405612306504,
+                0.4858060909834639
+              ]
+            },
+            "frozen_encoder_s17": {
+              "correct": 11,
+              "predicted": 110,
+              "gold": 1924,
+              "f1": 0.010816125860373648,
+              "ci95": [
+                0.004035769998222842,
+                0.019156139583197
+              ]
+            },
+            "roleblind_s17": {
+              "correct": 547,
+              "predicted": 2863,
+              "gold": 1924,
+              "f1": 0.22853561729684563,
+              "ci95": [
+                0.21327073273326133,
+                0.24479232865662884
+              ]
+            },
+            "full_s29": {
+              "correct": 891,
+              "predicted": 1926,
+              "gold": 1924,
+              "f1": 0.46285714285714286,
+              "ci95": [
+                0.4404078135063976,
+                0.4865467753274662
+              ]
+            },
+            "frozen_encoder_s29": {
+              "correct": 15,
+              "predicted": 164,
+              "gold": 1924,
+              "f1": 0.014367816091954023,
+              "ci95": [
+                0.006541219689168699,
+                0.023520625981137157
+              ]
+            },
+            "roleblind_s29": {
+              "correct": 482,
+              "predicted": 2455,
+              "gold": 1924,
+              "f1": 0.22014158483672072,
+              "ci95": [
+                0.20261198222943666,
+                0.2375235659324126
+              ]
+            },
+            "full_s43": {
+              "correct": 823,
+              "predicted": 1689,
+              "gold": 1924,
+              "f1": 0.4555770827567119,
+              "ci95": [
+                0.4324455185928227,
+                0.47963471849523337
+              ]
+            },
+            "frozen_encoder_s43": {
+              "correct": 17,
+              "predicted": 156,
+              "gold": 1924,
+              "f1": 0.016346153846153847,
+              "ci95": [
+                0.00824468729833384,
+                0.02597583811537299
+              ]
+            },
+            "roleblind_s43": {
+              "correct": 492,
+              "predicted": 2387,
+              "gold": 1924,
+              "f1": 0.22825330549756437,
+              "ci95": [
+                0.21133559886298917,
+                0.24542828089436866
+              ]
+            }
+          },
+          "contrasts": {
+            "full_minus_roleblind_s17": {
+              "difference": 0.23400864857076537,
+              "ci95": [
+                0.21212203835715623,
+                0.25650194481723254
+              ]
+            },
+            "full_minus_roleblind_s29": {
+              "difference": 0.24271555802042213,
+              "ci95": [
+                0.22119026552338134,
+                0.2650484278580253
+              ]
+            },
+            "full_minus_roleblind_s43": {
+              "difference": 0.2273237772591475,
+              "ci95": [
+                0.20567791480987355,
+                0.24877355942564544
+              ]
+            }
+          },
+          "three_fixed_seed_means": {
+            "full": {
+              "mean_f1": 0.46032616382715524,
+              "seed_range": [
+                0.4555770827567119,
+                0.46285714285714286
+              ],
+              "example_bootstrap_ci95": [
+                0.43983297561906737,
+                0.4818562894646309
+              ]
+            },
+            "frozen_encoder": {
+              "mean_f1": 0.013843365266160507,
+              "seed_range": [
+                0.010816125860373648,
+                0.016346153846153847
+              ],
+              "example_bootstrap_ci95": [
+                0.00688403521368073,
+                0.022685580289723773
+              ]
+            },
+            "roleblind": {
+              "mean_f1": 0.22564350254371024,
+              "seed_range": [
+                0.22014158483672072,
+                0.22853561729684563
+              ],
+              "example_bootstrap_ci95": [
+                0.21070521243922283,
+                0.24113478572948166
+              ]
+            }
+          }
+        }
+      },
+      "task_gates": {
+        "17": {
+          "full_f1_at_least_40": true,
+          "full_roleblind_gap_at_least_10": true
+        },
+        "29": {
+          "full_f1_at_least_40": true,
+          "full_roleblind_gap_at_least_10": true
+        },
+        "43": {
+          "full_f1_at_least_40": true,
+          "full_roleblind_gap_at_least_10": true
+        }
+      },
+      "task_all_seeds_pass": true,
+      "overlap_flagged_events": 37
+    },
+    "input_sha256": {
+      "${WORKSPACE}\\research_rams_roles\\verify_test_task.py": "3bf18e1d5a05fa836dcf5442f51e990dedc25b48bd8d9b03775dd1b1ae31b7c0",
+      "${WORKSPACE}\\research_rams_roles\\verify_causal.py": "4a81d4b8060307fd5cd5ebff3f164af0ecdd8af0cdfc74f93ef4330ecfb77ad0",
+      "${WORKSPACE}\\research_rams_roles\\check_pilot_results.py": "b1c47aa790544df7205cde3cc6ce8f47b02b08eef36c488bdc4ab85dfea6e349",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_dev_selection_freeze.json": "1312c0c4cab98af967464ef06b01dd439b4f620e8571fe0940e01887bfa6f2d5",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\selected_checkpoint_manifest.json": "05c4eb251a89b0de33a1545d9d5355d466773eb7a136a25d96e757e4587b4168",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\execution_manifest.json": "3062cb060624a805e620c515336b0840c447c69c69654461f17cc605ec411a2d",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\summary.json": "9706c2b0fd9faccc377d1b8bba4f3324591205b783158113b8ae919bc91bcad7",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\prepared_manifest.json": "82f27ee519aebb5d69dc2fa83093018a026098dad04c5af6c00fc898e1fb7dcd",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_dev\\summary.json": "c3db8fc896977f4367b346e1166dea5907398c9644a69e13ca19382de3168c7e",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\summary.json": "9bb92e8f7e80dc1ba290f61afd0a51a6518af679cfac038a4b2d859b7fb31281",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_dev\\independent_verification.json": "60cc87cbeb43342c3be0e40edc59379c6296fad04dfc4935ddcb9478fdb23e6c",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\independent_verification.json": "ce70f0ca84e46df496b1e101e713e24ebe77752b4e01e34f734117950ae71cfb",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\independent_pair_review.json": "f934fe0c7b940c990f03803a4f912bed819dc8f61a5fab1a1c83a45da8c417e9",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_dev\\independent_replay\\summary.json": "198d1df8bf999fc0f960feed00dd461a05f1e5294102576a359904dea6961f72",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\independent_replay\\summary.json": "53bdf47c9f6a753b3b7571c6c96561a1338b6a5431bd1e697f912d58d8c360f2",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\independent_selection_review.json": "db0452ae75d8807fed19afc01ead1a11fa883c26e687b2efbdaadcc489052bd4",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\secondary_results_checks.json": "cac5a29719e6570e6d10e6ba33aca83f48fde6a7aa9d08ace5ca4e0718b82bf5",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\independent_preparation_verification.json": "f1cb481bbfd7da68cd3fb4ab62a19bb2e811aa600ee59e857ce13504b47d4883",
+      "${WORKSPACE}\\research_rams_roles\\results\\summary.json": "68986823451506a15b6d35ea8e7c75a2bcf98e51ff5f2c4273f5d8c754a2ad7b",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\seed_29\\summary.json": "3f7ef0d78dc20c0ed573fd1afe98ea123cefc566e7ed64117ba3a45e98ac9b7e",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\seed_43\\summary.json": "8b48c4c512ca5547a5ae111bb4d1cfd406b05775804fbc6cdfd6d3037f7e6c87",
+      "${WORKSPACE}\\research_rams_roles\\analyze_test_task.py": "d70054fdc55db7ed076164113ac64503c06c1f190f35857d052b539896935a28",
+      "${WORKSPACE}\\research_rams_roles\\confirmation_protocol.json": "d99f1d2b0f66ab930c0572e8e1826fefb0c4ff14ad58eac0fcc40c2bf4d947c5",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\preparation.json": "487ad125514af3f53bcaa18f36cddd0b8979b45c6112bfb712a9dbb4acf41a6e",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\events_test.jsonl": "2429a18dac72c02c9a2e3f50f388d161762a86cc21282c45a962dcb9c35af0cd",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\queries_test.jsonl": "18ce667546c0b8ed9976b1722f7104c836e7660c18dcc6bf8575a2c7a056ff9c",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\rows_test.jsonl": "2650bb0c024692d5e1303f220e9f8a34a4aad78fa0cd934cfcb18dab5977635b",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\encoded_test.npz": "89252407a3273c9426dc71477e686a980185fcb3c00747e246748ce8cedff7d5",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\data\\test.jsonlines": "8bec510b2321268d628cbef9586fa4851352a32019d463d7f41ed01c9ebd4243",
+      "${WORKSPACE}\\research_rams_roles\\prepare_data.py": "0c8d6723ef513d1aef1313fa244cf7309b3def9a4c0baf1ab22c2e21b1a71622",
+      "${WORKSPACE}\\research_rams_roles\\repeat_runner.py": "d1f0f3f486f603a62b36efb3ade319d05b966cbed026bfb0d7304e56aace9f07",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\preparation_manifest.json": "57ec3a3d367e8d38bdec9791a5ed0182fd3f59c661e7855c5f900cd88600b029",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\scorer.py": "fe074a31ab03c069a98ddc62a9842483bb6f30ff72cb734adadcf2b9583d41cb",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\constraints.py": "ccb0469b1e634bc56d5841c2df79fbddb0479515117dcb9e76cf56c968c72747",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\scoring_utils.py": "da32713b1fdb5b4c9df3431d925c86d74681aecaf77b9d1e14b8e3f120d59ac3",
+      "${WORKSPACE}\\research_scope_review\\sources\\rams\\RAMS_1.0c\\scorer\\event_role_multiplicities.txt": "c965172a996d764e6fa49740475c1936556783a842f5078a57dbcbc33f576ed7",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\full_s17_epoch3_test.json": "536406b0030b030a5ca5ec50757b8360efeb8aa3fa5fb9ca63875d7653aab387",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\full_s17_epoch3.safetensors": "477614461fd758163662d406c80a437460bad92425c14cf7d09e7d7be0b6452b",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s17_epoch3_test.npz": "e349b9eadd1476f94e796ec8ba0cd854a7519147755b15721a0ae0f788b14938",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s17_epoch3_test.json": "7e36300ca81836294185d17bf89bce5adb6d0a4c1748b5b4bcf94ea86f7d2428",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\full_s17_epoch3_test_windows.jsonl": "eecf3ac7fe8906f79219925b94888f715342d376363eb0aee96f1b98f45d7d57",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\full_s17_epoch3_test_aggregated.jsonl": "3473ce4e42f5b28e157ae91559dcc53931f136bf803789f52bfd0ca196754388",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\full_s17_epoch3_test_official.jsonl": "c00973de16b7ff043b3b042cb38cb01e3178730d9a049c7b72ac576fb7af822e",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\frozen_encoder_s17_epoch3_test.json": "1d4255f00fe739e5b84eb7c04b41f2e3d997de17b31b87ed6b863d3e0f55c11e",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\frozen_encoder_s17_epoch3.safetensors": "f48a95aa4ab79f6f64b9e5d775c0d5743c383621eb1387b43fa81e4f5bea3894",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s17_epoch3_test.npz": "d55d1aea252edbc4a6ec65238ee6e326f50ef00fc3af845954fa9e9cbab507fe",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s17_epoch3_test.json": "2876a73b84e472680dd8afe387fcee083a4e19466bda53c7f220b9dfe17ac9f6",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\frozen_encoder_s17_epoch3_test_windows.jsonl": "0bed9e3aac487926c0d64ac3938fddc5f080fc35f853bb57d660f904e23267be",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\frozen_encoder_s17_epoch3_test_aggregated.jsonl": "716288de95c847dd731a43331d6687a8be8dc3089bceae36b74371d8cf76c61c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\frozen_encoder_s17_epoch3_test_official.jsonl": "9808477ad283f8845cf206373cab69ced9612b2bf04b4921ef632c80edc8c32c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\roleblind_s17_epoch2_test.json": "87526a0faf911a577a0555dbfa1395e81110ec7db3ee9d762348c2d75d21bb50",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\roleblind_s17_epoch2.safetensors": "555ec70647784f1539ed2f484d96f41cc3e329caee2083fbf238033f2002f8ec",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s17_epoch2_test.npz": "37992f6293958d9b3fab74694cdd9376a5ffa571476e3ab80eab3030422333c0",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s17_epoch2_test.json": "2e027b04f0e86de7779c6ef41bee85e9ae1df0a8cd8f1c88a70da2d8d4127ebe",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\roleblind_s17_epoch2_test_windows.jsonl": "2dd97e28cdbd3b40dc1056b5aed3e9c3aa65b0f3e0b5af5fa7f183a10c81fe6a",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\roleblind_s17_epoch2_test_aggregated.jsonl": "1ad47b698805a1919b0af1f2ea2324d6c51dbca5d3a2c68915d5d7b0266b6efd",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\roleblind_s17_epoch2_test_official.jsonl": "3e0572a88857f62f2ff4f0ffd5380763f644b31847eaebd758666a87556626b9",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\full_s29_epoch3_test.json": "6aa8d9fd283260d50fa7dbadb256e227138d9f56a0ca7628c6ffddaba5832ae2",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_29\\full_s29_epoch3.safetensors": "0c31153e29cf446bb858803f3a93e962a20066b57724653709af904ad3c47824",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s29_epoch3_test.npz": "ef886a11629fbc426e9b1c251f68ecc2e51180ec8b60e01f521084e052dcafd3",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s29_epoch3_test.json": "bf4c87d7df167e36a95be7f12340f96fd7e0c3088f7e47a7850649414439b904",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\full_s29_epoch3_test_windows.jsonl": "55b7541712b44b3447418dbf47816b90d52730895cec50c1cd1772cf9d4d3e9e",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\full_s29_epoch3_test_aggregated.jsonl": "49d47ce7d32d3491e5f8c5f92d317b4ad2c019cb7a527f7671f51ba08e634190",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\full_s29_epoch3_test_official.jsonl": "3e1fb38528d8a99848673bfbb710a7aa8c9876e4109c039172ed3e8a68d75490",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\frozen_encoder_s29_epoch3_test.json": "9446f21316a8f6b4775b5e18fc50f3be5d542bf887618e94be5a153bca44df15",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_29\\frozen_encoder_s29_epoch3.safetensors": "8e10e67383b59bf4107e068834bb7d16c62dcce669eb940235fface7ce4c054f",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s29_epoch3_test.npz": "dd33a2b13eb0cfaf5539569baf3a9434aac0aaf813a02f6ce55b69f0cd5714af",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s29_epoch3_test.json": "07961f6782b0ab666f1f4a5ddf73cba08e84fdd322b7bd531614e82e3adf870c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\frozen_encoder_s29_epoch3_test_windows.jsonl": "5462017ffd8f4c090e63da1933a8cf54a574645401c532e4f7db5e17f4ba5e07",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\frozen_encoder_s29_epoch3_test_aggregated.jsonl": "3b84e62a736df615f84dca5d900fbc0e783058a491e103dd6a91a9f1daebed0e",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\frozen_encoder_s29_epoch3_test_official.jsonl": "6550f43d5dba9f1b74d0c4d1d46d212ad1113cbe467d5fe50c930576d9874727",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\roleblind_s29_epoch3_test.json": "cdaba034c69992e782d0759db35cd3b7f01321b294381797a256f217f3b24f51",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_29\\roleblind_s29_epoch3.safetensors": "cbbb69d9fbff2cadaa2808774e097c0b0d4effe3070b4919dec32574cb9da1b6",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s29_epoch3_test.npz": "41bae32e659056087ea9e6cde8c4d9581e52f5be8856fa820ef630cfb2ce16b3",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s29_epoch3_test.json": "3da35621e50832bfc8afcf674a7c1800619e4bb31ad733f3f6a768aab3558233",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\roleblind_s29_epoch3_test_windows.jsonl": "d7e489d4dfa941f44a81703260b39c4fdc32c30b9c855c3c6dbb942c12c4a1d3",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\roleblind_s29_epoch3_test_aggregated.jsonl": "af3810e8dd61c5dfaef78e8ad5dc73af823a4c43e80b03add8cb0e2f8ac4af21",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\roleblind_s29_epoch3_test_official.jsonl": "33ed0ee043e1c400b53cae3da686bb94103c33325800e22af07893d72b38b43c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\full_s43_epoch3_test.json": "ed6bcff2a700a9c087fd2b6d363102ec63ba0d8470f6b63854cdb0c5e09b41c1",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_43\\full_s43_epoch3.safetensors": "ec6cdb60449f1ae001cef683ffa47db8cbf1189594230ba9e03fd1241bbb806e",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s43_epoch3_test.npz": "0e0b24db73ac5a1df996b815a21c7f94ee9d9030d9b3c0b2a13a14126e89f952",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\full_s43_epoch3_test.json": "59210a723c3e2e6cda6fc97f2d5630cc0d32f159fe8937c48ac8b34d69aee9ee",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\full_s43_epoch3_test_windows.jsonl": "66ef313294db931fbf45cf2765dddde050aeb8c546fa77fd0ec1a51bba6f2173",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\full_s43_epoch3_test_aggregated.jsonl": "2b58901b9bff399e9cbfed90c7ae6516ad70ab25363e40a7ae556f2b47b635f4",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\full_s43_epoch3_test_official.jsonl": "ce8ef0c9d5418af42c242a013972306b936408a7d802248c3563212ead5ddc95",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\frozen_encoder_s43_epoch3_test.json": "2e243e39a0233f86247befc8762c9f806deecf208e53238613a3c4c4b50c83e2",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_43\\frozen_encoder_s43_epoch3.safetensors": "cf4eb5f23adc9fc398264a8619da65490da471e0e49a496783ec2bc4b42b57fe",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s43_epoch3_test.npz": "26ca48224c6aad42bab1ce527ccdcdcb637f1b56d3e5eb7f56e235642d398345",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\frozen_encoder_s43_epoch3_test.json": "02a309374400974fb66441b45b8f5752e6b841216f755c7bfe6d0976a236f24a",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\frozen_encoder_s43_epoch3_test_windows.jsonl": "7e43d378baad34e452ecc4ea09202aa02b972fe5a36711a58bd665d3c04c146e",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\frozen_encoder_s43_epoch3_test_aggregated.jsonl": "400c5bae412cae49972c16919aed226fab51838346dd0eb841b768222865814c",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\frozen_encoder_s43_epoch3_test_official.jsonl": "cbd6ee5bbeb9d2cf70ad38bfddcbba5cfd983ee1995d379dd26b96187d49c3bb",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\evaluation\\roleblind_s43_epoch3_test.json": "10f0a0a11941e8c8cd459e4398a74fc965ee222a2525366ceb180505c65b4c7a",
+      "${WORKSPACE}\\research_rams_roles\\checkpoints\\repeated\\seed_43\\roleblind_s43_epoch3.safetensors": "6a897e0fd18ed237c264bc6d93f0c4528d41d973d739b0a16a83a2fa8dd85470",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s43_epoch3_test.npz": "b4281525cc09dbee9ac94acd1dc1731a37e597066a2406e8069eaebadb868223",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\raw\\roleblind_s43_epoch3_test.json": "41c2dcae1bb9b51bf795f5607788d156e1ea9ce1a73bfe8b3d5fd4966224c05a",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\roleblind_s43_epoch3_test_windows.jsonl": "ba7221a4a17620ebc98a414d348484fed64b0c5104c7eb50b6ce5048883c46fd",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\candidates\\roleblind_s43_epoch3_test_aggregated.jsonl": "90d84c52309fd0cf24de1ee271924fe93bc2acc40ea7967660b24aedea9c1632",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\predictions\\roleblind_s43_epoch3_test_official.jsonl": "bd10e4ba377e1903e0d8f51651712644eca671f80181f2840503de686e94befa",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\overlap_sensitivity.json": "72c46167fca8e7cc3f879082594f9a2b66403b64e3b8ff7e2188d8b05c1e2782",
+      "${WORKSPACE}\\research_rams_roles\\data\\events_train.jsonl": "0d9bafb0d093d7926e6ee0665fbe7d9b1965b8d1424690f783b61833687d7de0",
+      "${WORKSPACE}\\research_rams_roles\\results\\confirmation_test\\task_analysis.json": "45c7596f0203553fcf1c6222007b9c0dbdfd64cc27add7318eeed8eba1f4cfea"
+    },
+    "authorship": "Inference runner author secondary raw audit; independently authored verification of root task analyzer. Separate brute-force/Counter/URL-multiplicity math, plus fresh official scorer. Not an independent-author review of the training/inference runner.",
+    "runtime": {
+      "device": "CPU",
+      "GPU_used": false,
+      "model_forward": false,
+      "production_runner_imported": false,
+      "official_scorer_executed": true,
+      "TEST_outputs_read": true
+    },
+    "limitations": [
+      "Endpoint checkpoint/raw identities checked, not an independent transformer forward replay.",
+      "Intervals are source-URL uncertainty conditional on the three fixed trained models, not training-seed-population intervals.",
+      "Full task TEST competence is separate from native/cross-story intervention success and does not establish a causal interpretation by itself."
+    ],
+    "timestamp_utc": "2026-10-31T09:18:25.188216+00:00"
+  },
+  "editorial_omissions": []
+}

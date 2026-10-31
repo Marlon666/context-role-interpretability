@@ -1,0 +1,125 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_reproduction/protocol.json",
+  "original_sha256": "3f1f3dc91baa1c60e183868f2ef17186c0fcf107281b6cdde9379fa35a637b31",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "mixing-reproduction-protocol-v1",
+    "status": "PRE_INFERENCE_FIXED_DESIGN",
+    "model": {
+      "path": "models/Qwen2.5-3B-Instruct",
+      "hf_id": "Qwen/Qwen2.5-3B-Instruct",
+      "revision": "aa8e72537993ba99e69dfaafa59ed015b17504d1",
+      "dtype": "bfloat16",
+      "quantization": false,
+      "note": "Pinned currently available revision; original paper did not disclose its exact snapshot."
+    },
+    "upstream": {
+      "path": "research_reproduction/upstream/mixing-mechs",
+      "commit": "c53372c606e7cadf2494d2ac7b08e466042052df",
+      "paper": "https://arxiv.org/pdf/2510.06182v2",
+      "license": "Preserve upstream LICENSE and attribution; this port does not edit upstream."
+    },
+    "sampling": {
+      "seed": 20261030,
+      "num_instances": 20,
+      "smoke_per_task": 32,
+      "confirmation_per_task": 1000,
+      "missing_payload_per_box_direction": 256,
+      "tasks": [
+        "boxes_answer_box",
+        "boxes_answer_object",
+        "music_answer_instrument"
+      ],
+      "smoke_is_confirmation_subset": false,
+      "model_answer_filter": false,
+      "rng": "Independent random.Random streams derived from SHA256(seed,split,task). Official sampling/counterfactual function AST executes unchanged; choice() sorts the set-derived candidate lists to make order portable. sample() follows original vocabulary order. All generated matrices and prompts saved before inference.",
+      "collisions": "Retain c=d raw cases. All-case membership can contain lexical and reflexive simultaneously. A four-distinct predicted-answer subset is selected by metadata only; no if/elif mechanism priority."
+    },
+    "formats": [
+      "repo_literal",
+      "qwen_canonical"
+    ],
+    "format_definitions": {
+      "repo_literal": "apply_chat_template(user raw_input, tokenize=False, add_generation_prompt=True)[5:], then tokenizer default add_special_tokens=True exactly like upstream",
+      "qwen_canonical": "Same chat template without slicing, then add_special_tokens=False",
+      "requirement": "Save both token sequences, special-token behavior, and every actual tail token. Do not select the better format after results."
+    },
+    "interventions": {
+      "site": "Input residual of zero-based model.model.layers[layer], not output of that layer",
+      "primary_layer": 31,
+      "late_layers": [
+        32,
+        33
+      ],
+      "position_sets": {
+        "last_only": [
+          -1
+        ],
+        "four_suffix": [
+          -1,
+          -4,
+          -6,
+          -8
+        ]
+      },
+      "strength": 1.0,
+      "main_branch": {
+        "format": "repo_literal",
+        "positions": "last_only"
+      },
+      "full_confirmation": "All3tasks,1000pairs each,layer31,both formats and both position sets",
+      "late_confirmation": "First256 confirmation IDs per boxes direction, layers32and33, both formats/position sets",
+      "missing_payload": "Separate256 pairs per boxes direction, layers31/32/33, both formats/position sets",
+      "controls": "Unpatched recipient and donor, self/no-op, remove-patch replay; same-size unrelated donor uses an independent deterministic derangement and is reported separately. Root runner freezes exact control row subset before GPU.",
+      "no_selection": "No layer, format, position set, subset, or scoring-variant selection using confirmation results."
+    },
+    "scoring": {
+      "primary": "Official in-context single-token candidate argmax among20 candidates in context row order. Not full-vocabulary accuracy.",
+      "baseline": "Report recipient and donor separately for every task/format. Preserve all pairs; both-baseline-correct is a secondary diagnostic with coverage.",
+      "ties": "Record all maxima; use first candidate argmax for literal official compatibility and a tie-excluding strict variant separately.",
+      "strict": "Full-vocabulary unique-top token matches the official gold context token; report invalid, ties and candidate mass. Also separately report natural bare/leading-space token-variant accuracy, never silently replacing official tokens.",
+      "answer_variants": "For each candidate save exact bare and leading-space token sequences, single-token status and contextual IDs. Multiple-token alternatives remain labelled non-single-token; no first-token shortcut.",
+      "missing_payload": "Official20-candidate output cannot select the absent donor answer. Report augmented21-candidate contextual-token score, full-vocabulary novel-answer copy, and separate bare/leading variants; preserve each metric's denominator.",
+      "mechanism_membership": "positional=recipient[b];lexical=recipient[d];reflexive=donor[b];no_effect=recipient[a]. Report each equality, plus mutually exclusive counts only on structural four-distinct subset.",
+      "plotting_denominator": "Primary proportions keep no_effect, invalid, unclassified and collisions. Paper-style plots excluding no_effect/invalid and renormalizing are secondary and must show coverage."
+    },
+    "statistics": {
+      "bootstrap_draws": 5000,
+      "seed": 20261103,
+      "unit": "Independently sampled recipient/donor pair. Reuse the same pair resampling for format/site contrasts; never count repeated branches as extra independent data.",
+      "edge_positions": [
+        0,
+        1,
+        18,
+        19
+      ],
+      "middle_positions": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "position_variable": "donor query row b, metadata dst_index",
+      "all_positions": "Report all20per-index curves; edge/middle contrast uses unconditional all-pair denominators as well as separately labelled four-distinct and paper-conditional diagnostics.",
+      "limits": "One source grammar per task; no broad human-language or template population inference.1000rather than original3000pairs is a declared lower-compute reproduction."
+    },
+    "decisions": {
+      "threshold_provenance": "Local usefulness thresholds, not values claimed by the paper. The paper's approximately95percent fitted-model agreement is NOT a Qwen3B raw-patch threshold.",
+      "engineering": "Exact self/no-op categorical agreement preferred; save drift/near-ties. Confirm model/tokenizer provenance, source hashes, valid candidate extraction, residual input hook and unchanged frozen parameters.",
+      "task_competence": "For each boxes direction in primary branch, both unpatched recipient and donor official candidate accuracy>=0.80.",
+      "core_direction": "For each boxes direction in repo_literal/last_only/layer31, positional edge-minus-middle>=0.15 and paired bootstrap CI lower>0. Report each direction separately.",
+      "format_robustness": "Canonical/last_only/layer31 edge-minus-middle CI lower>0 in both boxes directions. Separate from literal-paper reproduction; failure means formatting-sensitive or insufficient evidence, not automatic total reproduction failure.",
+      "late_copy": "Layer33 minus31 reflexive/donor copy>=0.15 with paired CI lower>0 on predeclared256-pair boxes subsets; missing-payload full-vocabulary copy must agree in direction. Layer32 remains a fixed diagnostic, not a fallback winner.",
+      "go_role_extension": "Engineering integrity plus task_competence and core_direction. Name partial replication honestly. To claim a robust canonical-prompt anchor additionally require format_robustness. A failed late_copy gate blocks claiming answer-carrier separation, not an otherwise supported core positional result.",
+      "reporting": "Pass/does-not-support/insufficient-information must be distinguished. A CI spanning the effect threshold is not proof of absence. No new task templates or renamed gate after outputs."
+    },
+    "scope": "Mature interpretability-method reproduction followed only later by a separately preregistered role extension. No LoRA training, role-dataset selection or empathy claim in this protocol."
+  },
+  "editorial_omissions": []
+}

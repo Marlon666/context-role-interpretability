@@ -1,0 +1,2768 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/wrong_answer_analysis/concise_summary.json",
+  "original_sha256": "a0a63bc27a276646e0534e9b12105acdbb5d39fba8acc16ebfcb060a54750dd5",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "POST_HOC_EXPLORATORY",
+    "reports": {
+      "cross_story_dev_seed_17": {
+        "opposite_order": {
+          "all_sentences": {
+            "eligible_directions": 1762,
+            "eligible_source_URLs": 240,
+            "natural_B_gold_span_recall": {
+              "mean": 0.4177071509648127,
+              "numerator_sum": 736.0,
+              "denominator_directed_cases": 1762,
+              "ci95": [
+                0.38313801193567487,
+                0.45223906586968177
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.41657207718501704,
+              "numerator_sum": 734.0,
+              "denominator_directed_cases": 1762,
+              "ci95": [
+                0.3827040347253055,
+                0.45105710518163433
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9426787741203179,
+              "numerator_sum": 1661.0,
+              "denominator_directed_cases": 1762,
+              "ci95": [
+                0.9278323421434087,
+                0.9565482142857143
+              ]
+            },
+            "nonempty_B_error_directions": 558,
+            "nonempty_B_error_source_URLs": 172,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.910394265232975,
+              "numerator_sum": 508.0,
+              "denominator_directed_cases": 558,
+              "ci95": [
+                0.8720891910830815,
+                0.944134565698519
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.017921146953405017,
+              "numerator_sum": 10.0,
+              "denominator_directed_cases": 558,
+              "ci95": [
+                0.006797942317422837,
+                0.03163472447776468
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.04704301075268817,
+              "numerator_sum": 26.25,
+              "denominator_directed_cases": 558,
+              "ci95": [
+                0.02646311009883367,
+                0.07256706205854303
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1366,
+            "eligible_source_URLs": 235,
+            "natural_B_gold_span_recall": {
+              "mean": 0.4956076134699854,
+              "numerator_sum": 677.0,
+              "denominator_directed_cases": 1366,
+              "ci95": [
+                0.45920243940878935,
+                0.5337927890070177
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4978038067349927,
+              "numerator_sum": 680.0,
+              "denominator_directed_cases": 1366,
+              "ci95": [
+                0.461651890469757,
+                0.5345583859911358
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.945095168374817,
+              "numerator_sum": 1291.0,
+              "denominator_directed_cases": 1366,
+              "ci95": [
+                0.9312302106190048,
+                0.9580245399519175
+              ]
+            },
+            "nonempty_B_error_directions": 421,
+            "nonempty_B_error_source_URLs": 153,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9097387173396675,
+              "numerator_sum": 383.0,
+              "denominator_directed_cases": 421,
+              "ci95": [
+                0.8741556710286477,
+                0.9435948477751755
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.023752969121140142,
+              "numerator_sum": 10.0,
+              "denominator_directed_cases": 421,
+              "ci95": [
+                0.008143508282779877,
+                0.04086745689655171
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.032066508313539195,
+              "numerator_sum": 13.5,
+              "denominator_directed_cases": 421,
+              "ci95": [
+                0.0150234375,
+                0.053616378264736794
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 396,
+            "eligible_source_URLs": 110,
+            "natural_B_gold_span_recall": {
+              "mean": 0.14898989898989898,
+              "numerator_sum": 59.0,
+              "denominator_directed_cases": 396,
+              "ci95": [
+                0.09972534842426643,
+                0.20055526493602732
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.13636363636363635,
+              "numerator_sum": 54.0,
+              "denominator_directed_cases": 396,
+              "ci95": [
+                0.09351865657732882,
+                0.1840022727272727
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9343434343434344,
+              "numerator_sum": 370.0,
+              "denominator_directed_cases": 396,
+              "ci95": [
+                0.9009418377524727,
+                0.9627406832298137
+              ]
+            },
+            "nonempty_B_error_directions": 137,
+            "nonempty_B_error_source_URLs": 54,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9124087591240876,
+              "numerator_sum": 125.0,
+              "denominator_directed_cases": 137,
+              "ci95": [
+                0.8428571428571429,
+                0.9737010796221321
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.0,
+              "numerator_sum": 0.0,
+              "denominator_directed_cases": 137,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.09306569343065693,
+              "numerator_sum": 12.75,
+              "denominator_directed_cases": 137,
+              "ci95": [
+                0.04577079263904596,
+                0.14535241136103697
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 736,
+              "source_URLs": 195,
+              "reproduction": {
+                "mean": 0.967391304347826,
+                "numerator_sum": 712.0,
+                "denominator_directed_cases": 736,
+                "ci95": [
+                  0.9506703644801334,
+                  0.9818432311565751
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 468,
+              "source_URLs": 147,
+              "reproduction": {
+                "mean": 0.9423076923076923,
+                "numerator_sum": 441.0,
+                "denominator_directed_cases": 468,
+                "ci95": [
+                  0.9202687979114009,
+                  0.9631939325028426
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 243,
+              "source_URLs": 101,
+              "reproduction": {
+                "mean": 0.9094650205761317,
+                "numerator_sum": 221.0,
+                "denominator_directed_cases": 243,
+                "ci95": [
+                  0.8577256425582785,
+                  0.9543430884184309
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 26,
+              "source_URLs": 21,
+              "reproduction": {
+                "mean": 0.9615384615384616,
+                "numerator_sum": 25.0,
+                "denominator_directed_cases": 26,
+                "ci95": [
+                  0.8695652173913043,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 289,
+              "source_URLs": 106,
+              "reproduction": {
+                "mean": 0.9065743944636678,
+                "numerator_sum": 262.0,
+                "denominator_directed_cases": 289,
+                "ci95": [
+                  0.853379930200929,
+                  0.9530255661242817
+                ]
+              }
+            }
+          }
+        },
+        "same_order": {
+          "all_sentences": {
+            "eligible_directions": 1762,
+            "eligible_source_URLs": 242,
+            "natural_B_gold_span_recall": {
+              "mean": 0.4194097616345062,
+              "numerator_sum": 739.0,
+              "denominator_directed_cases": 1762,
+              "ci95": [
+                0.384299756665942,
+                0.4559001793814088
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.41827468785471056,
+              "numerator_sum": 737.0,
+              "denominator_directed_cases": 1762,
+              "ci95": [
+                0.38440020595871593,
+                0.4545509376028073
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9438138479001135,
+              "numerator_sum": 1663.0,
+              "denominator_directed_cases": 1762,
+              "ci95": [
+                0.9302951065597067,
+                0.9562270439284768
+              ]
+            },
+            "nonempty_B_error_directions": 560,
+            "nonempty_B_error_source_URLs": 172,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9017857142857143,
+              "numerator_sum": 505.0,
+              "denominator_directed_cases": 560,
+              "ci95": [
+                0.8680667827777041,
+                0.9316566672860973
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02142857142857143,
+              "numerator_sum": 12.0,
+              "denominator_directed_cases": 560,
+              "ci95": [
+                0.010221030490560789,
+                0.0351858372456964
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.048660714285714286,
+              "numerator_sum": 27.25,
+              "denominator_directed_cases": 560,
+              "ci95": [
+                0.02676693404634581,
+                0.0750560779915451
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1370,
+            "eligible_source_URLs": 237,
+            "natural_B_gold_span_recall": {
+              "mean": 0.49635036496350365,
+              "numerator_sum": 680.0,
+              "denominator_directed_cases": 1370,
+              "ci95": [
+                0.4575314270538243,
+                0.5347514390903199
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4978102189781022,
+              "numerator_sum": 682.0,
+              "denominator_directed_cases": 1370,
+              "ci95": [
+                0.4591404375495577,
+                0.5363530967424659
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9481751824817518,
+              "numerator_sum": 1299.0,
+              "denominator_directed_cases": 1370,
+              "ci95": [
+                0.9345586812311132,
+                0.9611555450347998
+              ]
+            },
+            "nonempty_B_error_directions": 424,
+            "nonempty_B_error_source_URLs": 153,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9033018867924528,
+              "numerator_sum": 383.0,
+              "denominator_directed_cases": 424,
+              "ci95": [
+                0.8635213869546682,
+                0.9385799528656671
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02358490566037736,
+              "numerator_sum": 10.0,
+              "denominator_directed_cases": 424,
+              "ci95": [
+                0.009971386031236405,
+                0.039627039627039624
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.0330188679245283,
+              "numerator_sum": 14.0,
+              "denominator_directed_cases": 424,
+              "ci95": [
+                0.01495148361065486,
+                0.05398455925707546
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 392,
+            "eligible_source_URLs": 110,
+            "natural_B_gold_span_recall": {
+              "mean": 0.15051020408163265,
+              "numerator_sum": 59.0,
+              "denominator_directed_cases": 392,
+              "ci95": [
+                0.10217300939791388,
+                0.204190476950581
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.14030612244897958,
+              "numerator_sum": 55.0,
+              "denominator_directed_cases": 392,
+              "ci95": [
+                0.09595786633457866,
+                0.1882532489740081
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9285714285714286,
+              "numerator_sum": 364.0,
+              "denominator_directed_cases": 392,
+              "ci95": [
+                0.8987222181336474,
+                0.9547801839887267
+              ]
+            },
+            "nonempty_B_error_directions": 136,
+            "nonempty_B_error_source_URLs": 54,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8970588235294118,
+              "numerator_sum": 122.0,
+              "denominator_directed_cases": 136,
+              "ci95": [
+                0.8384615384615385,
+                0.9444444444444444
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.014705882352941176,
+              "numerator_sum": 2.0,
+              "denominator_directed_cases": 136,
+              "ci95": [
+                0.0,
+                0.03884832963840677
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.0974264705882353,
+              "numerator_sum": 13.25,
+              "denominator_directed_cases": 136,
+              "ci95": [
+                0.04855679972151312,
+                0.15000939849624054
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 739,
+              "source_URLs": 196,
+              "reproduction": {
+                "mean": 0.9702300405953992,
+                "numerator_sum": 717.0,
+                "denominator_directed_cases": 739,
+                "ci95": [
+                  0.9552835579055091,
+                  0.9829545454545454
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 463,
+              "source_URLs": 148,
+              "reproduction": {
+                "mean": 0.9524838012958964,
+                "numerator_sum": 441.0,
+                "denominator_directed_cases": 463,
+                "ci95": [
+                  0.9330445813138777,
+                  0.9711350492605207
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 245,
+              "source_URLs": 103,
+              "reproduction": {
+                "mean": 0.9020408163265307,
+                "numerator_sum": 221.0,
+                "denominator_directed_cases": 245,
+                "ci95": [
+                  0.8551850317591825,
+                  0.9413927077106993
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 26,
+              "source_URLs": 21,
+              "reproduction": {
+                "mean": 0.9230769230769231,
+                "numerator_sum": 24.0,
+                "denominator_directed_cases": 26,
+                "ci95": [
+                  0.8,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 289,
+              "source_URLs": 105,
+              "reproduction": {
+                "mean": 0.8996539792387543,
+                "numerator_sum": 260.0,
+                "denominator_directed_cases": 289,
+                "ci95": [
+                  0.8513108000885706,
+                  0.9420887752115189
+                ]
+              }
+            }
+          }
+        }
+      },
+      "cross_story_test_seed_17": {
+        "opposite_order": {
+          "all_sentences": {
+            "eligible_directions": 1456,
+            "eligible_source_URLs": 233,
+            "natural_B_gold_span_recall": {
+              "mean": 0.4100274725274725,
+              "numerator_sum": 597.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.37450435610416144,
+                0.4465838136407301
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.41277472527472525,
+              "numerator_sum": 601.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.3756172049804578,
+                0.4493836972810961
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9464285714285714,
+              "numerator_sum": 1378.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.9331811898105001,
+                0.9586528664865516
+              ]
+            },
+            "nonempty_B_error_directions": 482,
+            "nonempty_B_error_source_URLs": 157,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9273858921161826,
+              "numerator_sum": 447.0,
+              "denominator_directed_cases": 482,
+              "ci95": [
+                0.9023330782103338,
+                0.9514365354908768
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.022821576763485476,
+              "numerator_sum": 11.0,
+              "denominator_directed_cases": 482,
+              "ci95": [
+                0.00881057268722467,
+                0.038919051601876385
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.03423236514522822,
+              "numerator_sum": 16.5,
+              "denominator_directed_cases": 482,
+              "ci95": [
+                0.016657894736842104,
+                0.05743130905556306
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1124,
+            "eligible_source_URLs": 229,
+            "natural_B_gold_span_recall": {
+              "mean": 0.48665480427046265,
+              "numerator_sum": 547.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.44443449716502537,
+                0.5272923547924717
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4902135231316726,
+              "numerator_sum": 551.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.4486876535604852,
+                0.5311798141763248
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.947508896797153,
+              "numerator_sum": 1065.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.9340276959629281,
+                0.9606164030770578
+              ]
+            },
+            "nonempty_B_error_directions": 364,
+            "nonempty_B_error_source_URLs": 139,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9340659340659341,
+              "numerator_sum": 340.0,
+              "denominator_directed_cases": 364,
+              "ci95": [
+                0.9047589940621725,
+                0.9596774193548387
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02197802197802198,
+              "numerator_sum": 8.0,
+              "denominator_directed_cases": 364,
+              "ci95": [
+                0.008310249307479225,
+                0.03714513677811549
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.03777472527472527,
+              "numerator_sum": 13.75,
+              "denominator_directed_cases": 364,
+              "ci95": [
+                0.017070749193584023,
+                0.06650096058340733
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 332,
+            "eligible_source_URLs": 100,
+            "natural_B_gold_span_recall": {
+              "mean": 0.15060240963855423,
+              "numerator_sum": 50.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.08766056024267703,
+                0.21937852013517298
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.15060240963855423,
+              "numerator_sum": 50.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.08992594986510791,
+                0.21648739495798308
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9427710843373494,
+              "numerator_sum": 313.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.9055538617886179,
+                0.9744424784367675
+              ]
+            },
+            "nonempty_B_error_directions": 118,
+            "nonempty_B_error_source_URLs": 53,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9067796610169492,
+              "numerator_sum": 107.0,
+              "denominator_directed_cases": 118,
+              "ci95": [
+                0.8387096774193549,
+                0.9622729677305589
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.025423728813559324,
+              "numerator_sum": 3.0,
+              "denominator_directed_cases": 118,
+              "ci95": [
+                0.0,
+                0.08037524131274122
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.023305084745762712,
+              "numerator_sum": 2.75,
+              "denominator_directed_cases": 118,
+              "ci95": [
+                0.0,
+                0.051528232158003145
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 597,
+              "source_URLs": 176,
+              "reproduction": {
+                "mean": 0.966499162479062,
+                "numerator_sum": 577.0,
+                "denominator_directed_cases": 597,
+                "ci95": [
+                  0.9499190850471958,
+                  0.9805828865381829
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 377,
+              "source_URLs": 139,
+              "reproduction": {
+                "mean": 0.9389920424403183,
+                "numerator_sum": 354.0,
+                "denominator_directed_cases": 377,
+                "ci95": [
+                  0.902427068388331,
+                  0.9691630007579249
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 217,
+              "source_URLs": 98,
+              "reproduction": {
+                "mean": 0.9216589861751152,
+                "numerator_sum": 200.0,
+                "denominator_directed_cases": 217,
+                "ci95": [
+                  0.884933307682442,
+                  0.9569390852497813
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 27,
+              "source_URLs": 20,
+              "reproduction": {
+                "mean": 1.0,
+                "numerator_sum": 27.0,
+                "denominator_directed_cases": 27,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 238,
+              "source_URLs": 98,
+              "reproduction": {
+                "mean": 0.9243697478991597,
+                "numerator_sum": 220.0,
+                "denominator_directed_cases": 238,
+                "ci95": [
+                  0.8880301158301158,
+                  0.9608695652173913
+                ]
+              }
+            }
+          }
+        },
+        "same_order": {
+          "all_sentences": {
+            "eligible_directions": 1454,
+            "eligible_source_URLs": 233,
+            "natural_B_gold_span_recall": {
+              "mean": 0.4078404401650619,
+              "numerator_sum": 593.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.37325728674659886,
+                0.44330433018836357
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.41127922971114167,
+              "numerator_sum": 598.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.3753686774972102,
+                0.4490114837933987
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9401650618982118,
+              "numerator_sum": 1367.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.9259739095824491,
+                0.9529931247036509
+              ]
+            },
+            "nonempty_B_error_directions": 488,
+            "nonempty_B_error_source_URLs": 158,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9077868852459017,
+              "numerator_sum": 443.0,
+              "denominator_directed_cases": 488,
+              "ci95": [
+                0.8767074760135322,
+                0.9345302795031055
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.030737704918032786,
+              "numerator_sum": 15.0,
+              "denominator_directed_cases": 488,
+              "ci95": [
+                0.015217391304347827,
+                0.048002404809619224
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.038422131147540985,
+              "numerator_sum": 18.75,
+              "denominator_directed_cases": 488,
+              "ci95": [
+                0.01770921737972809,
+                0.06438820704496034
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1125,
+            "eligible_source_URLs": 229,
+            "natural_B_gold_span_recall": {
+              "mean": 0.48533333333333334,
+              "numerator_sum": 546.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.44530275118330465,
+                0.5276900676791753
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4888888888888889,
+              "numerator_sum": 550.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.44842209008962225,
+                0.5313662452775356
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9315555555555556,
+              "numerator_sum": 1048.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.9153385726974886,
+                0.9463286610755968
+              ]
+            },
+            "nonempty_B_error_directions": 366,
+            "nonempty_B_error_source_URLs": 140,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8961748633879781,
+              "numerator_sum": 328.0,
+              "denominator_directed_cases": 366,
+              "ci95": [
+                0.8619610717554147,
+                0.9272740486257928
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.03825136612021858,
+              "numerator_sum": 14.0,
+              "denominator_directed_cases": 366,
+              "ci95": [
+                0.01846723315258416,
+                0.06052830940988835
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.040300546448087435,
+              "numerator_sum": 14.75,
+              "denominator_directed_cases": 366,
+              "ci95": [
+                0.016215740388275602,
+                0.07198952879581152
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 329,
+            "eligible_source_URLs": 100,
+            "natural_B_gold_span_recall": {
+              "mean": 0.14285714285714285,
+              "numerator_sum": 47.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.0825025065797719,
+                0.21538793103448275
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.1458966565349544,
+              "numerator_sum": 48.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.08517419962335217,
+                0.2197827022375215
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9696048632218845,
+              "numerator_sum": 319.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.9436482668465885,
+                0.9895292518744185
+              ]
+            },
+            "nonempty_B_error_directions": 122,
+            "nonempty_B_error_source_URLs": 53,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9426229508196722,
+              "numerator_sum": 115.0,
+              "denominator_directed_cases": 122,
+              "ci95": [
+                0.8914632742344002,
+                0.9826086956521739
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.00819672131147541,
+              "numerator_sum": 1.0,
+              "denominator_directed_cases": 122,
+              "ci95": [
+                0.0,
+                0.026092677345537725
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.03278688524590164,
+              "numerator_sum": 4.0,
+              "denominator_directed_cases": 122,
+              "ci95": [
+                0.0078125,
+                0.0645219308424228
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 593,
+              "source_URLs": 177,
+              "reproduction": {
+                "mean": 0.9629005059021922,
+                "numerator_sum": 571.0,
+                "denominator_directed_cases": 593,
+                "ci95": [
+                  0.9448369516622257,
+                  0.9784172661870504
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 373,
+              "source_URLs": 140,
+              "reproduction": {
+                "mean": 0.9463806970509383,
+                "numerator_sum": 353.0,
+                "denominator_directed_cases": 373,
+                "ci95": [
+                  0.9124067593240676,
+                  0.974556321928159
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 215,
+              "source_URLs": 97,
+              "reproduction": {
+                "mean": 0.8651162790697674,
+                "numerator_sum": 186.0,
+                "denominator_directed_cases": 215,
+                "ci95": [
+                  0.813953488372093,
+                  0.9120879120879121
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 28,
+              "source_URLs": 21,
+              "reproduction": {
+                "mean": 1.0,
+                "numerator_sum": 28.0,
+                "denominator_directed_cases": 28,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 245,
+              "source_URLs": 100,
+              "reproduction": {
+                "mean": 0.9346938775510204,
+                "numerator_sum": 229.0,
+                "denominator_directed_cases": 245,
+                "ci95": [
+                  0.8991730592709153,
+                  0.9641434262948207
+                ]
+              }
+            }
+          }
+        }
+      },
+      "cross_story_test_seed_29": {
+        "opposite_order": {
+          "all_sentences": {
+            "eligible_directions": 1456,
+            "eligible_source_URLs": 233,
+            "natural_B_gold_span_recall": {
+              "mean": 0.43612637362637363,
+              "numerator_sum": 635.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.39962029400654747,
+                0.4750020764119601
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4320054945054945,
+              "numerator_sum": 629.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.3953231840528971,
+                0.4681004897711512
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9381868131868132,
+              "numerator_sum": 1366.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.9220099711460431,
+                0.9527710456170307
+              ]
+            },
+            "nonempty_B_error_directions": 550,
+            "nonempty_B_error_source_URLs": 165,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.92,
+              "numerator_sum": 506.0,
+              "denominator_directed_cases": 550,
+              "ci95": [
+                0.8908111608194019,
+                0.9441726175709678
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02909090909090909,
+              "numerator_sum": 16.0,
+              "denominator_directed_cases": 550,
+              "ci95": [
+                0.015253109492814334,
+                0.04681794241573033
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.04318181818181818,
+              "numerator_sum": 23.75,
+              "denominator_directed_cases": 550,
+              "ci95": [
+                0.022504196664213,
+                0.06746331803042577
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1124,
+            "eligible_source_URLs": 229,
+            "natural_B_gold_span_recall": {
+              "mean": 0.5169039145907474,
+              "numerator_sum": 581.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.4753755669400706,
+                0.5570625281151598
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.5133451957295374,
+              "numerator_sum": 577.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.47063373003433906,
+                0.5539216743643101
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9386120996441281,
+              "numerator_sum": 1055.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.921251238645419,
+                0.9539222293443375
+              ]
+            },
+            "nonempty_B_error_directions": 400,
+            "nonempty_B_error_source_URLs": 148,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9125,
+              "numerator_sum": 365.0,
+              "denominator_directed_cases": 400,
+              "ci95": [
+                0.8782936507936507,
+                0.9430994187091748
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.04,
+              "numerator_sum": 16.0,
+              "denominator_directed_cases": 400,
+              "ci95": [
+                0.019800757853563136,
+                0.06345278382080412
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.041875,
+              "numerator_sum": 16.75,
+              "denominator_directed_cases": 400,
+              "ci95": [
+                0.019127245885161452,
+                0.06852918465258173
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 332,
+            "eligible_source_URLs": 100,
+            "natural_B_gold_span_recall": {
+              "mean": 0.16265060240963855,
+              "numerator_sum": 54.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.10861990273690174,
+                0.21959194344142144
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.1566265060240964,
+              "numerator_sum": 52.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.10558636498077492,
+                0.2092299115303063
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9367469879518072,
+              "numerator_sum": 311.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.9025067896935933,
+                0.9686605428786663
+              ]
+            },
+            "nonempty_B_error_directions": 150,
+            "nonempty_B_error_source_URLs": 57,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.94,
+              "numerator_sum": 141.0,
+              "denominator_directed_cases": 150,
+              "ci95": [
+                0.8958333333333334,
+                0.9784965437788018
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.0,
+              "numerator_sum": 0.0,
+              "denominator_directed_cases": 150,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.04666666666666667,
+              "numerator_sum": 7.0,
+              "denominator_directed_cases": 150,
+              "ci95": [
+                0.015873015873015872,
+                0.08236178681999111
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 635,
+              "source_URLs": 182,
+              "reproduction": {
+                "mean": 0.9574803149606299,
+                "numerator_sum": 608.0,
+                "denominator_directed_cases": 635,
+                "ci95": [
+                  0.9328763492908659,
+                  0.9783365384615385
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 271,
+              "source_URLs": 127,
+              "reproduction": {
+                "mean": 0.9298892988929889,
+                "numerator_sum": 252.0,
+                "denominator_directed_cases": 271,
+                "ci95": [
+                  0.8999910394265234,
+                  0.9584775086505191
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 225,
+              "source_URLs": 99,
+              "reproduction": {
+                "mean": 0.9111111111111111,
+                "numerator_sum": 205.0,
+                "denominator_directed_cases": 225,
+                "ci95": [
+                  0.8685415122312824,
+                  0.9495903361344536
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 36,
+              "source_URLs": 24,
+              "reproduction": {
+                "mean": 0.8888888888888888,
+                "numerator_sum": 32.0,
+                "denominator_directed_cases": 36,
+                "ci95": [
+                  0.741905615292712,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 289,
+              "source_URLs": 114,
+              "reproduction": {
+                "mean": 0.9307958477508651,
+                "numerator_sum": 269.0,
+                "denominator_directed_cases": 289,
+                "ci95": [
+                  0.8966666666666666,
+                  0.958336661341853
+                ]
+              }
+            }
+          }
+        },
+        "same_order": {
+          "all_sentences": {
+            "eligible_directions": 1454,
+            "eligible_source_URLs": 233,
+            "natural_B_gold_span_recall": {
+              "mean": 0.43672627235213207,
+              "numerator_sum": 635.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.4024721058273241,
+                0.47285263561878577
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4325997248968363,
+              "numerator_sum": 629.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.39773372055423023,
+                0.4696537634576134
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9470426409903714,
+              "numerator_sum": 1377.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.9340558986758536,
+                0.9583346670934699
+              ]
+            },
+            "nonempty_B_error_directions": 546,
+            "nonempty_B_error_source_URLs": 165,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9285714285714286,
+              "numerator_sum": 507.0,
+              "denominator_directed_cases": 546,
+              "ci95": [
+                0.9035887629460408,
+                0.9515878453556329
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.014652014652014652,
+              "numerator_sum": 8.0,
+              "denominator_directed_cases": 546,
+              "ci95": [
+                0.0054446460980036296,
+                0.02616846895336889
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.04807692307692308,
+              "numerator_sum": 26.25,
+              "denominator_directed_cases": 546,
+              "ci95": [
+                0.02641745073542148,
+                0.07283929841495632
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1125,
+            "eligible_source_URLs": 229,
+            "natural_B_gold_span_recall": {
+              "mean": 0.5164444444444445,
+              "numerator_sum": 581.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.47336615255886544,
+                0.5580078456859346
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.5111111111111111,
+              "numerator_sum": 575.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.4680941237106222,
+                0.5522193572260888
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9466666666666667,
+              "numerator_sum": 1065.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.9322739112027391,
+                0.9594876221844454
+              ]
+            },
+            "nonempty_B_error_directions": 399,
+            "nonempty_B_error_source_URLs": 148,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9273182957393483,
+              "numerator_sum": 370.0,
+              "denominator_directed_cases": 399,
+              "ci95": [
+                0.8978581322025867,
+                0.9526209594217765
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.020050125313283207,
+              "numerator_sum": 8.0,
+              "denominator_directed_cases": 399,
+              "ci95": [
+                0.007893703499586664,
+                0.033766672516672515
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.045739348370927316,
+              "numerator_sum": 18.25,
+              "denominator_directed_cases": 399,
+              "ci95": [
+                0.024578906357203067,
+                0.07191775913468884
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 329,
+            "eligible_source_URLs": 100,
+            "natural_B_gold_span_recall": {
+              "mean": 0.1641337386018237,
+              "numerator_sum": 54.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.11040719521246983,
+                0.22161403242673644
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.1641337386018237,
+              "numerator_sum": 54.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.1102461920939546,
+                0.22289778950512792
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9483282674772037,
+              "numerator_sum": 312.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.9166606628242074,
+                0.9756116094595596
+              ]
+            },
+            "nonempty_B_error_directions": 147,
+            "nonempty_B_error_source_URLs": 58,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9319727891156463,
+              "numerator_sum": 137.0,
+              "denominator_directed_cases": 147,
+              "ci95": [
+                0.8799924812030075,
+                0.9767486583184257
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.0,
+              "numerator_sum": 0.0,
+              "denominator_directed_cases": 147,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.05442176870748299,
+              "numerator_sum": 8.0,
+              "denominator_directed_cases": 147,
+              "ci95": [
+                0.018180901759530792,
+                0.0982772988505747
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 635,
+              "source_URLs": 182,
+              "reproduction": {
+                "mean": 0.9669291338582677,
+                "numerator_sum": 614.0,
+                "denominator_directed_cases": 635,
+                "ci95": [
+                  0.9495928516201588,
+                  0.9811053367705134
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 273,
+              "source_URLs": 126,
+              "reproduction": {
+                "mean": 0.9377289377289377,
+                "numerator_sum": 256.0,
+                "denominator_directed_cases": 273,
+                "ci95": [
+                  0.9039145907473309,
+                  0.9666666666666667
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 219,
+              "source_URLs": 98,
+              "reproduction": {
+                "mean": 0.9178082191780822,
+                "numerator_sum": 201.0,
+                "denominator_directed_cases": 219,
+                "ci95": [
+                  0.875,
+                  0.9557539894089633
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 36,
+              "source_URLs": 24,
+              "reproduction": {
+                "mean": 0.9166666666666666,
+                "numerator_sum": 33.0,
+                "denominator_directed_cases": 36,
+                "ci95": [
+                  0.8332446808510638,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 291,
+              "source_URLs": 116,
+              "reproduction": {
+                "mean": 0.9381443298969072,
+                "numerator_sum": 273.0,
+                "denominator_directed_cases": 291,
+                "ci95": [
+                  0.9051670703904247,
+                  0.9663879645818059
+                ]
+              }
+            }
+          }
+        }
+      },
+      "cross_story_test_seed_43": {
+        "opposite_order": {
+          "all_sentences": {
+            "eligible_directions": 1456,
+            "eligible_source_URLs": 233,
+            "natural_B_gold_span_recall": {
+              "mean": 0.39629120879120877,
+              "numerator_sum": 577.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.36345639815197467,
+                0.43108825289291397
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.40041208791208793,
+              "numerator_sum": 583.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.3677741101873245,
+                0.43510044642857143
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9278846153846154,
+              "numerator_sum": 1351.0,
+              "denominator_directed_cases": 1456,
+              "ci95": [
+                0.9093696557486195,
+                0.944994311364067
+              ]
+            },
+            "nonempty_B_error_directions": 472,
+            "nonempty_B_error_source_URLs": 150,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8940677966101694,
+              "numerator_sum": 422.0,
+              "denominator_directed_cases": 472,
+              "ci95": [
+                0.8523045242565562,
+                0.930026373119121
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.036016949152542374,
+              "numerator_sum": 17.0,
+              "denominator_directed_cases": 472,
+              "ci95": [
+                0.01562326388888889,
+                0.059231074290633484
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.07309322033898305,
+              "numerator_sum": 34.5,
+              "denominator_directed_cases": 472,
+              "ci95": [
+                0.04621301990191668,
+                0.10468960710580912
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1124,
+            "eligible_source_URLs": 229,
+            "natural_B_gold_span_recall": {
+              "mean": 0.47153024911032027,
+              "numerator_sum": 530.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.43066759991797526,
+                0.5124594251033013
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4822064056939502,
+              "numerator_sum": 542.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.4414873699503234,
+                0.5216419520223492
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9306049822064056,
+              "numerator_sum": 1046.0,
+              "denominator_directed_cases": 1124,
+              "ci95": [
+                0.9115523678651811,
+                0.9483944098654917
+              ]
+            },
+            "nonempty_B_error_directions": 366,
+            "nonempty_B_error_source_URLs": 135,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8989071038251366,
+              "numerator_sum": 329.0,
+              "denominator_directed_cases": 366,
+              "ci95": [
+                0.8547184960590886,
+                0.9373408942558746
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.03825136612021858,
+              "numerator_sum": 14.0,
+              "denominator_directed_cases": 366,
+              "ci95": [
+                0.013413619079327808,
+                0.06601774233192324
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.07103825136612021,
+              "numerator_sum": 26.0,
+              "denominator_directed_cases": 366,
+              "ci95": [
+                0.04202574690308477,
+                0.10753491919525059
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 332,
+            "eligible_source_URLs": 100,
+            "natural_B_gold_span_recall": {
+              "mean": 0.14156626506024098,
+              "numerator_sum": 47.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.09264863051857242,
+                0.19559571777300666
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.12349397590361445,
+              "numerator_sum": 41.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.08013847248107032,
+                0.17274345623416823
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9186746987951807,
+              "numerator_sum": 305.0,
+              "denominator_directed_cases": 332,
+              "ci95": [
+                0.8742489510774369,
+                0.9575777317145395
+              ]
+            },
+            "nonempty_B_error_directions": 106,
+            "nonempty_B_error_source_URLs": 47,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8773584905660378,
+              "numerator_sum": 93.0,
+              "denominator_directed_cases": 106,
+              "ci95": [
+                0.8037341455273698,
+                0.9400042735042734
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02830188679245283,
+              "numerator_sum": 3.0,
+              "denominator_directed_cases": 106,
+              "ci95": [
+                0.0,
+                0.0707070707070707
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.08018867924528301,
+              "numerator_sum": 8.5,
+              "denominator_directed_cases": 106,
+              "ci95": [
+                0.036,
+                0.13777507991148255
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 577,
+              "source_URLs": 175,
+              "reproduction": {
+                "mean": 0.9549393414211439,
+                "numerator_sum": 551.0,
+                "denominator_directed_cases": 577,
+                "ci95": [
+                  0.9319709604271816,
+                  0.9754105550762151
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 407,
+              "source_URLs": 154,
+              "reproduction": {
+                "mean": 0.9287469287469288,
+                "numerator_sum": 378.0,
+                "denominator_directed_cases": 407,
+                "ci95": [
+                  0.8952150231464472,
+                  0.9577132477454416
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 195,
+              "source_URLs": 87,
+              "reproduction": {
+                "mean": 0.882051282051282,
+                "numerator_sum": 172.0,
+                "denominator_directed_cases": 195,
+                "ci95": [
+                  0.8141982036972445,
+                  0.9438202247191011
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 42,
+              "source_URLs": 28,
+              "reproduction": {
+                "mean": 0.9285714285714286,
+                "numerator_sum": 39.0,
+                "denominator_directed_cases": 42,
+                "ci95": [
+                  0.8378378378378378,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 235,
+              "source_URLs": 101,
+              "reproduction": {
+                "mean": 0.8978723404255319,
+                "numerator_sum": 211.0,
+                "denominator_directed_cases": 235,
+                "ci95": [
+                  0.8431372549019608,
+                  0.9437242476399103
+                ]
+              }
+            }
+          }
+        },
+        "same_order": {
+          "all_sentences": {
+            "eligible_directions": 1454,
+            "eligible_source_URLs": 233,
+            "natural_B_gold_span_recall": {
+              "mean": 0.39683631361760663,
+              "numerator_sum": 577.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.36363478972550994,
+                0.43338861970875414
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.3954607977991747,
+              "numerator_sum": 575.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.3623963625338656,
+                0.4303680482939817
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9319119669876204,
+              "numerator_sum": 1355.0,
+              "denominator_directed_cases": 1454,
+              "ci95": [
+                0.912771496909912,
+                0.9489616964805119
+              ]
+            },
+            "nonempty_B_error_directions": 471,
+            "nonempty_B_error_source_URLs": 149,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8874734607218684,
+              "numerator_sum": 418.0,
+              "denominator_directed_cases": 471,
+              "ci95": [
+                0.8476389740445535,
+                0.9247181565539601
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.03821656050955414,
+              "numerator_sum": 18.0,
+              "denominator_directed_cases": 471,
+              "ci95": [
+                0.016201836917562724,
+                0.06170703667630006
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.06953290870488323,
+              "numerator_sum": 32.75,
+              "denominator_directed_cases": 471,
+              "ci95": [
+                0.04106507906124201,
+                0.0996004368871008
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1125,
+            "eligible_source_URLs": 229,
+            "natural_B_gold_span_recall": {
+              "mean": 0.4702222222222222,
+              "numerator_sum": 529.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.4277458220650441,
+                0.5133137764670407
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4737777777777778,
+              "numerator_sum": 533.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.4309241760136927,
+                0.5173807599029911
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9377777777777778,
+              "numerator_sum": 1055.0,
+              "denominator_directed_cases": 1125,
+              "ci95": [
+                0.9201324493076162,
+                0.9551997406836116
+              ]
+            },
+            "nonempty_B_error_directions": 364,
+            "nonempty_B_error_source_URLs": 134,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8956043956043956,
+              "numerator_sum": 326.0,
+              "denominator_directed_cases": 364,
+              "ci95": [
+                0.849392158799131,
+                0.9356764236795195
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.038461538461538464,
+              "numerator_sum": 14.0,
+              "denominator_directed_cases": 364,
+              "ci95": [
+                0.014284696784696784,
+                0.06649807881638675
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.06456043956043957,
+              "numerator_sum": 23.5,
+              "denominator_directed_cases": 364,
+              "ci95": [
+                0.03283922986084514,
+                0.09957411495764633
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 329,
+            "eligible_source_URLs": 100,
+            "natural_B_gold_span_recall": {
+              "mean": 0.1458966565349544,
+              "numerator_sum": 48.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.0930972906403941,
+                0.201837067748765
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.1276595744680851,
+              "numerator_sum": 42.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.08115355616989192,
+                0.1776519401387786
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9118541033434651,
+              "numerator_sum": 300.0,
+              "denominator_directed_cases": 329,
+              "ci95": [
+                0.865751380085872,
+                0.9506180856180856
+              ]
+            },
+            "nonempty_B_error_directions": 107,
+            "nonempty_B_error_source_URLs": 49,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.8598130841121495,
+              "numerator_sum": 92.0,
+              "denominator_directed_cases": 107,
+              "ci95": [
+                0.7884615384615384,
+                0.9300058139534884
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.037383177570093455,
+              "numerator_sum": 4.0,
+              "denominator_directed_cases": 107,
+              "ci95": [
+                0.0,
+                0.08695652173913043
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.08644859813084112,
+              "numerator_sum": 9.25,
+              "denominator_directed_cases": 107,
+              "ci95": [
+                0.04230263157894737,
+                0.1373902027027027
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 577,
+              "source_URLs": 175,
+              "reproduction": {
+                "mean": 0.9532062391681109,
+                "numerator_sum": 550.0,
+                "denominator_directed_cases": 577,
+                "ci95": [
+                  0.9305258389919039,
+                  0.9740745538284399
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 406,
+              "source_URLs": 153,
+              "reproduction": {
+                "mean": 0.9532019704433498,
+                "numerator_sum": 387.0,
+                "denominator_directed_cases": 406,
+                "ci95": [
+                  0.9296423292935265,
+                  0.9725056818181819
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 190,
+              "source_URLs": 87,
+              "reproduction": {
+                "mean": 0.868421052631579,
+                "numerator_sum": 165.0,
+                "denominator_directed_cases": 190,
+                "ci95": [
+                  0.7918728849407783,
+                  0.9312259816207183
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 43,
+              "source_URLs": 29,
+              "reproduction": {
+                "mean": 0.9767441860465116,
+                "numerator_sum": 42.0,
+                "denominator_directed_cases": 43,
+                "ci95": [
+                  0.918918918918919,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 238,
+              "source_URLs": 101,
+              "reproduction": {
+                "mean": 0.8865546218487395,
+                "numerator_sum": 211.0,
+                "denominator_directed_cases": 238,
+                "ci95": [
+                  0.8237357173085061,
+                  0.9377666801307237
+                ]
+              }
+            }
+          }
+        }
+      },
+      "native_test_seed_17": {
+        "same_story": {
+          "all_sentences": {
+            "eligible_directions": 1496,
+            "eligible_source_URLs": 236,
+            "natural_B_gold_span_recall": {
+              "mean": 0.4057486631016043,
+              "numerator_sum": 607.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.371427539223782,
+                0.43895959134428736
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4137700534759358,
+              "numerator_sum": 619.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.37777239939255886,
+                0.4488480255057459
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9685828877005348,
+              "numerator_sum": 1449.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.9576717645695748,
+                0.9786068716191393
+              ]
+            },
+            "nonempty_B_error_directions": 498,
+            "nonempty_B_error_source_URLs": 161,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9497991967871486,
+              "numerator_sum": 473.0,
+              "denominator_directed_cases": 498,
+              "ci95": [
+                0.9260664360858913,
+                0.9700621145768165
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02208835341365462,
+              "numerator_sum": 11.0,
+              "denominator_directed_cases": 498,
+              "ci95": [
+                0.008385744234800839,
+                0.03877595003518649
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.033634538152610444,
+              "numerator_sum": 16.75,
+              "denominator_directed_cases": 498,
+              "ci95": [
+                0.016805761938921908,
+                0.05391341829793666
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1151,
+            "eligible_source_URLs": 232,
+            "natural_B_gold_span_recall": {
+              "mean": 0.48392701998262383,
+              "numerator_sum": 557.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.4441548193300435,
+                0.523453697491722
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4908774978279757,
+              "numerator_sum": 565.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.45087575496117344,
+                0.5304116932119145
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9695916594265855,
+              "numerator_sum": 1116.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.9579668068975082,
+                0.9798881074738758
+              ]
+            },
+            "nonempty_B_error_directions": 373,
+            "nonempty_B_error_source_URLs": 143,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9517426273458445,
+              "numerator_sum": 355.0,
+              "denominator_directed_cases": 373,
+              "ci95": [
+                0.9256700305704162,
+                0.9743697478991595
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02680965147453083,
+              "numerator_sum": 10.0,
+              "denominator_directed_cases": 373,
+              "ci95": [
+                0.008262769272456307,
+                0.04986167760885845
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.03485254691689008,
+              "numerator_sum": 13.0,
+              "denominator_directed_cases": 373,
+              "ci95": [
+                0.014073526671395425,
+                0.06216980573323856
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 345,
+            "eligible_source_URLs": 101,
+            "natural_B_gold_span_recall": {
+              "mean": 0.14492753623188406,
+              "numerator_sum": 50.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.08333333333333333,
+                0.21639761929623053
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.1565217391304348,
+              "numerator_sum": 54.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.08630695812807881,
+                0.23729796118889704
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9652173913043478,
+              "numerator_sum": 333.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.9384604105571848,
+                0.9865238167695562
+              ]
+            },
+            "nonempty_B_error_directions": 125,
+            "nonempty_B_error_source_URLs": 53,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.944,
+              "numerator_sum": 118.0,
+              "denominator_directed_cases": 125,
+              "ci95": [
+                0.8955027494108405,
+                0.9833401639344261
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.008,
+              "numerator_sum": 1.0,
+              "denominator_directed_cases": 125,
+              "ci95": [
+                0.0,
+                0.025210084033613446
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.03,
+              "numerator_sum": 3.75,
+              "denominator_directed_cases": 125,
+              "ci95": [
+                0.0065775171624713955,
+                0.056074766355140186
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 607,
+              "source_URLs": 177,
+              "reproduction": {
+                "mean": 0.985172981878089,
+                "numerator_sum": 598.0,
+                "denominator_directed_cases": 607,
+                "ci95": [
+                  0.9729697349106295,
+                  0.9947094596479482
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 391,
+              "source_URLs": 143,
+              "reproduction": {
+                "mean": 0.9667519181585678,
+                "numerator_sum": 378.0,
+                "denominator_directed_cases": 391,
+                "ci95": [
+                  0.9399463539214428,
+                  0.9888985701519214
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 220,
+              "source_URLs": 100,
+              "reproduction": {
+                "mean": 0.9318181818181818,
+                "numerator_sum": 205.0,
+                "denominator_directed_cases": 220,
+                "ci95": [
+                  0.8965459577903356,
+                  0.9644450084602368
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 28,
+              "source_URLs": 21,
+              "reproduction": {
+                "mean": 0.9642857142857143,
+                "numerator_sum": 27.0,
+                "denominator_directed_cases": 28,
+                "ci95": [
+                  0.88,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 250,
+              "source_URLs": 100,
+              "reproduction": {
+                "mean": 0.964,
+                "numerator_sum": 241.0,
+                "denominator_directed_cases": 250,
+                "ci95": [
+                  0.9353734166080225,
+                  0.9869037983737389
+                ]
+              }
+            }
+          }
+        }
+      },
+      "native_test_seed_29": {
+        "same_story": {
+          "all_sentences": {
+            "eligible_directions": 1496,
+            "eligible_source_URLs": 236,
+            "natural_B_gold_span_recall": {
+              "mean": 0.43516042780748665,
+              "numerator_sum": 651.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.40060135499983124,
+                0.4689873883764208
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.4318181818181818,
+              "numerator_sum": 646.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.39730653390698484,
+                0.465686974789916
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.982620320855615,
+              "numerator_sum": 1470.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.9735315621557977,
+                0.9896644530972193
+              ]
+            },
+            "nonempty_B_error_directions": 564,
+            "nonempty_B_error_source_URLs": 169,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9804964539007093,
+              "numerator_sum": 553.0,
+              "denominator_directed_cases": 564,
+              "ci95": [
+                0.9657784499393427,
+                0.9923336121955754
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.0035460992907801418,
+              "numerator_sum": 2.0,
+              "denominator_directed_cases": 564,
+              "ci95": [
+                0.0,
+                0.009398938731008308
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.043882978723404256,
+              "numerator_sum": 24.75,
+              "denominator_directed_cases": 564,
+              "ci95": [
+                0.024561207706766917,
+                0.06690296576561468
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1151,
+            "eligible_source_URLs": 232,
+            "natural_B_gold_span_recall": {
+              "mean": 0.5160729800173762,
+              "numerator_sum": 594.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.4756378566840994,
+                0.5551790713389323
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.5117289313640313,
+              "numerator_sum": 589.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.472824353770019,
+                0.5512945847530747
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9826238053866203,
+              "numerator_sum": 1131.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.9729239861118546,
+                0.9911280071383707
+              ]
+            },
+            "nonempty_B_error_directions": 409,
+            "nonempty_B_error_source_URLs": 152,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9877750611246944,
+              "numerator_sum": 404.0,
+              "denominator_directed_cases": 409,
+              "ci95": [
+                0.9720808637949125,
+                0.9977426636568849
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.004889975550122249,
+              "numerator_sum": 2.0,
+              "denominator_directed_cases": 409,
+              "ci95": [
+                0.0,
+                0.012988424618859394
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.04462102689486552,
+              "numerator_sum": 18.25,
+              "denominator_directed_cases": 409,
+              "ci95": [
+                0.023676377213881147,
+                0.07260476791726789
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 345,
+            "eligible_source_URLs": 101,
+            "natural_B_gold_span_recall": {
+              "mean": 0.16521739130434782,
+              "numerator_sum": 57.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.11226136212771608,
+                0.21884737854427985
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.16521739130434782,
+              "numerator_sum": 57.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.11226136212771608,
+                0.21884737854427985
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9826086956521739,
+              "numerator_sum": 339.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.9655172413793104,
+                0.9967956349206349
+              ]
+            },
+            "nonempty_B_error_directions": 155,
+            "nonempty_B_error_source_URLs": 58,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9612903225806452,
+              "numerator_sum": 149.0,
+              "denominator_directed_cases": 155,
+              "ci95": [
+                0.9272504182933631,
+                0.9916683884297521
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.0,
+              "numerator_sum": 0.0,
+              "denominator_directed_cases": 155,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.041935483870967745,
+              "numerator_sum": 6.5,
+              "denominator_directed_cases": 155,
+              "ci95": [
+                0.016757448789571694,
+                0.07432957025348327
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 651,
+              "source_URLs": 183,
+              "reproduction": {
+                "mean": 0.9861751152073732,
+                "numerator_sum": 642.0,
+                "denominator_directed_cases": 651,
+                "ci95": [
+                  0.9738963647891036,
+                  0.9967743234117709
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 281,
+              "source_URLs": 128,
+              "reproduction": {
+                "mean": 0.9786476868327402,
+                "numerator_sum": 275.0,
+                "denominator_directed_cases": 281,
+                "ci95": [
+                  0.9542202930225028,
+                  0.9961977186311787
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 227,
+              "source_URLs": 101,
+              "reproduction": {
+                "mean": 0.9691629955947136,
+                "numerator_sum": 220.0,
+                "denominator_directed_cases": 227,
+                "ci95": [
+                  0.9347826086956522,
+                  0.9921882599708172
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 36,
+              "source_URLs": 24,
+              "reproduction": {
+                "mean": 1.0,
+                "numerator_sum": 36.0,
+                "denominator_directed_cases": 36,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 301,
+              "source_URLs": 117,
+              "reproduction": {
+                "mean": 0.9867109634551495,
+                "numerator_sum": 297.0,
+                "denominator_directed_cases": 301,
+                "ci95": [
+                  0.972691554367076,
+                  0.9969512195121951
+                ]
+              }
+            }
+          }
+        }
+      },
+      "native_test_seed_43": {
+        "same_story": {
+          "all_sentences": {
+            "eligible_directions": 1496,
+            "eligible_source_URLs": 236,
+            "natural_B_gold_span_recall": {
+              "mean": 0.393048128342246,
+              "numerator_sum": 588.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.3582919097511609,
+                0.4269779135338346
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.3897058823529412,
+              "numerator_sum": 583.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.3551690248241972,
+                0.4232864357864357
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9572192513368984,
+              "numerator_sum": 1432.0,
+              "denominator_directed_cases": 1496,
+              "ci95": [
+                0.9440186673872414,
+                0.9695209374325384
+              ]
+            },
+            "nonempty_B_error_directions": 486,
+            "nonempty_B_error_source_URLs": 154,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9279835390946503,
+              "numerator_sum": 451.0,
+              "denominator_directed_cases": 486,
+              "ci95": [
+                0.8995052803000395,
+                0.9547434813778942
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.024691358024691357,
+              "numerator_sum": 12.0,
+              "denominator_directed_cases": 486,
+              "ci95": [
+                0.01026694045174538,
+                0.04187512315270934
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.06944444444444445,
+              "numerator_sum": 33.75,
+              "denominator_directed_cases": 486,
+              "ci95": [
+                0.043518106922712185,
+                0.09857022576027402
+              ]
+            }
+          },
+          "same_sentence": {
+            "eligible_directions": 1151,
+            "eligible_source_URLs": 232,
+            "natural_B_gold_span_recall": {
+              "mean": 0.46915725456125107,
+              "numerator_sum": 540.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.4292225824067296,
+                0.509562270541325
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.47002606429192006,
+              "numerator_sum": 541.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.43138398288458724,
+                0.5095248447204969
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.9635099913119027,
+              "numerator_sum": 1109.0,
+              "denominator_directed_cases": 1151,
+              "ci95": [
+                0.9503727971356641,
+                0.9755676589087042
+              ]
+            },
+            "nonempty_B_error_directions": 373,
+            "nonempty_B_error_source_URLs": 139,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.9329758713136729,
+              "numerator_sum": 348.0,
+              "denominator_directed_cases": 373,
+              "ci95": [
+                0.8997486753094436,
+                0.9606502690517743
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.02680965147453083,
+              "numerator_sum": 10.0,
+              "denominator_directed_cases": 373,
+              "ci95": [
+                0.010897705707302304,
+                0.045688185376060744
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.06702412868632708,
+              "numerator_sum": 25.0,
+              "denominator_directed_cases": 373,
+              "ci95": [
+                0.03877830101569713,
+                0.10040459266338637
+              ]
+            }
+          },
+          "cross_sentence": {
+            "eligible_directions": 345,
+            "eligible_source_URLs": 101,
+            "natural_B_gold_span_recall": {
+              "mean": 0.1391304347826087,
+              "numerator_sum": 48.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.0902743544600939,
+                0.19420451398504568
+              ]
+            },
+            "intervention_accuracy": {
+              "mean": 0.12173913043478261,
+              "numerator_sum": 42.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.07885903661432672,
+                0.1721760797342192
+              ]
+            },
+            "entire_output_matches_natural_B": {
+              "mean": 0.936231884057971,
+              "numerator_sum": 323.0,
+              "denominator_directed_cases": 345,
+              "ci95": [
+                0.8964575641294359,
+                0.9705882352941176
+              ]
+            },
+            "nonempty_B_error_directions": 113,
+            "nonempty_B_error_source_URLs": 49,
+            "nonempty_B_error_reproduction": {
+              "mean": 0.911504424778761,
+              "numerator_sum": 103.0,
+              "denominator_directed_cases": 113,
+              "ci95": [
+                0.8347463768115941,
+                0.9714353099730457
+              ]
+            },
+            "nonempty_B_error_repair": {
+              "mean": 0.017699115044247787,
+              "numerator_sum": 2.0,
+              "denominator_directed_cases": 113,
+              "ci95": [
+                0.0,
+                0.05825242718446602
+              ]
+            },
+            "random_error_reproduction": {
+              "mean": 0.07743362831858407,
+              "numerator_sum": 8.75,
+              "denominator_directed_cases": 113,
+              "ci95": [
+                0.034997093023255814,
+                0.12815693845105605
+              ]
+            }
+          },
+          "error_types": {
+            "correct": {
+              "directions": 588,
+              "source_URLs": 176,
+              "reproduction": {
+                "mean": 0.967687074829932,
+                "numerator_sum": 569.0,
+                "denominator_directed_cases": 588,
+                "ci95": [
+                  0.9486679782963798,
+                  0.983362444571375
+                ]
+              }
+            },
+            "null_error": {
+              "directions": 422,
+              "source_URLs": 156,
+              "reproduction": {
+                "mean": 0.976303317535545,
+                "numerator_sum": 412.0,
+                "denominator_directed_cases": 422,
+                "ci95": [
+                  0.9585365853658536,
+                  0.9899000060971892
+                ]
+              }
+            },
+            "overlap_boundary_error": {
+              "directions": 198,
+              "source_URLs": 90,
+              "reproduction": {
+                "mean": 0.898989898989899,
+                "numerator_sum": 178.0,
+                "denominator_directed_cases": 198,
+                "ci95": [
+                  0.84658950270027,
+                  0.9479215801886792
+                ]
+              }
+            },
+            "gold_A_error": {
+              "directions": 43,
+              "source_URLs": 29,
+              "reproduction": {
+                "mean": 0.9767441860465116,
+                "numerator_sum": 42.0,
+                "denominator_directed_cases": 43,
+                "ci95": [
+                  0.918918918918919,
+                  1.0
+                ]
+              }
+            },
+            "other_disjoint_error": {
+              "directions": 245,
+              "source_URLs": 103,
+              "reproduction": {
+                "mean": 0.9428571428571428,
+                "numerator_sum": 231.0,
+                "denominator_directed_cases": 245,
+                "ci95": [
+                  0.9057761408551923,
+                  0.9757102531415043
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "recall_definition": "Because every eligible directed case has one nonempty human goldB span, exact natural-B accuracy equals goldB span recall in this restricted paired population. This is NOT complete-task RAMS recall.",
+    "sentence_definition": "Sentence of human goldB relative to supplied trigger; no claim about why cross-sentence cases differ."
+  },
+  "editorial_omissions": []
+}

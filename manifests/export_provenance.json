@@ -1,0 +1,1555 @@
+{
+  "snapshot_date": "2026-10-31",
+  "original_evidence_unchanged": true,
+  "records": [
+    {
+      "path": "archive/workspace/attribution_dataset.py",
+      "original_source": "workspace/attribution_dataset.py",
+      "original_sha256": "7623be703419df3f380ab5ca5e878a4db9e0ed4a40ddde29c72b38be2800d8b8",
+      "export_sha256": "7623be703419df3f380ab5ca5e878a4db9e0ed4a40ddde29c72b38be2800d8b8",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/dataset.py",
+      "original_source": "workspace/dataset.py",
+      "original_sha256": "0211bc2077d8c295c513f8abd9527357873ddd5b105eea2ae13ac95163cd4f3d",
+      "export_sha256": "0211bc2077d8c295c513f8abd9527357873ddd5b105eea2ae13ac95163cd4f3d",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/download_model.py",
+      "original_source": "workspace/download_model.py",
+      "original_sha256": "d6893739f4bfcc740e90a3dcb5c12ead300435c3cab936055c04b33e7a0f2dd6",
+      "export_sha256": "d6893739f4bfcc740e90a3dcb5c12ead300435c3cab936055c04b33e7a0f2dd6",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/engine.py",
+      "original_source": "workspace/engine.py",
+      "original_sha256": "e343d0721cd83aecd47800544507ea60b065918e81fed6e87950c63d86f47e6f",
+      "export_sha256": "e343d0721cd83aecd47800544507ea60b065918e81fed6e87950c63d86f47e6f",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/run_attribution.py",
+      "original_source": "workspace/run_attribution.py",
+      "original_sha256": "43c86d8442a48d52ef737a25ac08d2032c61f3b5e2273e5f73c3b8e0673ab96d",
+      "export_sha256": "43c86d8442a48d52ef737a25ac08d2032c61f3b5e2273e5f73c3b8e0673ab96d",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/run_validation.py",
+      "original_source": "workspace/run_validation.py",
+      "original_sha256": "c069511ed0412d39880b92da7dbb5dec18e2361a24ebd37a93fde31c356abc6e",
+      "export_sha256": "c069511ed0412d39880b92da7dbb5dec18e2361a24ebd37a93fde31c356abc6e",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/verify_attribution.py",
+      "original_source": "workspace/verify_attribution.py",
+      "original_sha256": "76a6d4017c31a29fe0d1c2a300b861be0c0a2431f2ab6e3a28b7edb150ea2a6d",
+      "export_sha256": "76a6d4017c31a29fe0d1c2a300b861be0c0a2431f2ab6e3a28b7edb150ea2a6d",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/verify_results.py",
+      "original_source": "workspace/verify_results.py",
+      "original_sha256": "843fffd9f454d5155e9119a2b22e7df4b47cf6e3586a78a7fb3048b695a73ac0",
+      "export_sha256": "843fffd9f454d5155e9119a2b22e7df4b47cf6e3586a78a7fb3048b695a73ac0",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/attribution_protocol.json",
+      "original_source": "workspace/attribution_protocol.json",
+      "original_sha256": "a51e28acb5a33c7be9e5abf0809b5f5bd32cc44868b057dc254bb6196cc76f33",
+      "export_sha256": "973928867a9066aac0be0693cebd6c111e3f0b2071eb12322e0f81a174104c2a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/protocol.json",
+      "original_source": "workspace/protocol.json",
+      "original_sha256": "c2d7945b7bec3ced10eea8746b926cef4ad061bf63056eaf9f766cff6da6da8d",
+      "export_sha256": "e72458ed20ea2a38173cd50ff72186b14a4e2838661be08e702b7faf614aec75",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/repair/audit_generation_format.py",
+      "original_source": "workspace/repair/audit_generation_format.py",
+      "original_sha256": "9b231959eacd744a4a218b8dca2c43088f548b9761ee21c550696d6cd543406f",
+      "export_sha256": "9b231959eacd744a4a218b8dca2c43088f548b9761ee21c550696d6cd543406f",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/dataset_repair.py",
+      "original_source": "workspace/repair/dataset_repair.py",
+      "original_sha256": "0c26a31035b22953adba439995eeb91f8601224015a765b17b344fda4b45f28e",
+      "export_sha256": "0c26a31035b22953adba439995eeb91f8601224015a765b17b344fda4b45f28e",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/metrics_repair.py",
+      "original_source": "workspace/repair/metrics_repair.py",
+      "original_sha256": "0f41d135b2c1e138c53505c0d6a229cf4a9e314b64b306773a4a40eddab26ea6",
+      "export_sha256": "0f41d135b2c1e138c53505c0d6a229cf4a9e314b64b306773a4a40eddab26ea6",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/repair_engine.py",
+      "original_source": "workspace/repair/repair_engine.py",
+      "original_sha256": "ecc4eccf2ace11caeb86adf9767bedc7fe78125f5cb6d6505b4dba731e642405",
+      "export_sha256": "ecc4eccf2ace11caeb86adf9767bedc7fe78125f5cb6d6505b4dba731e642405",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/run_repair.py",
+      "original_source": "workspace/repair/run_repair.py",
+      "original_sha256": "d770cdb640dddd9b685ac627f4010603128ab7307e9865baa4cb1c7d8a73abdb",
+      "export_sha256": "d770cdb640dddd9b685ac627f4010603128ab7307e9865baa4cb1c7d8a73abdb",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/text_methods.py",
+      "original_source": "workspace/repair/text_methods.py",
+      "original_sha256": "e13ad812bec080bde8d1c193c83984e2c212379aa7400c906f5b3918f82362ca",
+      "export_sha256": "e13ad812bec080bde8d1c193c83984e2c212379aa7400c906f5b3918f82362ca",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/verify_error_case_audit.py",
+      "original_source": "workspace/repair/verify_error_case_audit.py",
+      "original_sha256": "612badde747d455aaa5c8e69f750d15a115d8d33474789cec209a5d8b87ea425",
+      "export_sha256": "612badde747d455aaa5c8e69f750d15a115d8d33474789cec209a5d8b87ea425",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/verify_generation_format.py",
+      "original_source": "workspace/repair/verify_generation_format.py",
+      "original_sha256": "4e5b316915071aac9b0c6c8f6dad9684217aa2f7acff609a2e0f039d0ec3aff9",
+      "export_sha256": "4e5b316915071aac9b0c6c8f6dad9684217aa2f7acff609a2e0f039d0ec3aff9",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/repair/verify_repair.py",
+      "original_source": "workspace/repair/verify_repair.py",
+      "original_sha256": "9de78993275b9bed9d1f32dbe60eb2e21abcf103057cbde406eb638b837269fa",
+      "export_sha256": "9de78993275b9bed9d1f32dbe60eb2e21abcf103057cbde406eb638b837269fa",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/repair/protocol_repair.json",
+      "original_source": "workspace/repair/protocol_repair.json",
+      "original_sha256": "aeb4917445078d7efcec020bedf805a53a43674433a66aabe3d6249e13fb2f48",
+      "export_sha256": "1e0fb3efd85db2ffbb3a1f6c9df844a5f921ef15d85aa20cf2163a2e0664b52c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_context_fusion/analyze_results.py",
+      "original_source": "workspace/research_context_fusion/analyze_results.py",
+      "original_sha256": "7387377f7a7cd0636c3e62375ecc9fc8684a6d5dab3581e6848dc7dc70e1dbf0",
+      "export_sha256": "7387377f7a7cd0636c3e62375ecc9fc8684a6d5dab3581e6848dc7dc70e1dbf0",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_fusion/engine.py",
+      "original_source": "workspace/research_context_fusion/engine.py",
+      "original_sha256": "82266aa6187deb566d14a35c6c6bf4672bfc90e1a3771e3082cf4a73ff9c0d9c",
+      "export_sha256": "82266aa6187deb566d14a35c6c6bf4672bfc90e1a3771e3082cf4a73ff9c0d9c",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_fusion/training_runner.py",
+      "original_source": "workspace/research_context_fusion/training_runner.py",
+      "original_sha256": "9ce0346913dfdf25103824176f1b23db43dcb35a63afe2526e7fe93caec9f787",
+      "export_sha256": "9ce0346913dfdf25103824176f1b23db43dcb35a63afe2526e7fe93caec9f787",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_fusion/verify_fusion.py",
+      "original_source": "workspace/research_context_fusion/verify_fusion.py",
+      "original_sha256": "08fe4c810288fa58b8d6a0b796092b8d405e310c86bd9f5d023583393169e004",
+      "export_sha256": "08fe4c810288fa58b8d6a0b796092b8d405e310c86bd9f5d023583393169e004",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_fusion/verify_fusion_analysis.py",
+      "original_source": "workspace/research_context_fusion/verify_fusion_analysis.py",
+      "original_sha256": "9928aa13ff20df7051ea35378e75fff9f37b4cc62d4ff30d515e0fd4c2c8276d",
+      "export_sha256": "9928aa13ff20df7051ea35378e75fff9f37b4cc62d4ff30d515e0fd4c2c8276d",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_fusion/verify_fusion_training.py",
+      "original_source": "workspace/research_context_fusion/verify_fusion_training.py",
+      "original_sha256": "680ebde576159116d4f991c66539284d3796e4fbc8056480c53f1ce875a7ff1c",
+      "export_sha256": "680ebde576159116d4f991c66539284d3796e4fbc8056480c53f1ce875a7ff1c",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_context_fusion/causal_protocol.json",
+      "original_source": "workspace/research_context_fusion/causal_protocol.json",
+      "original_sha256": "0a5783e189075ff1e99b313807bb9155fc952d88108aa6f1e0f42f3b77b6fdd8",
+      "export_sha256": "63a86536b96499391544cf33d27077be9ec646efafa1ba5df2b7be7e153bf832",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_fusion/protocol.json",
+      "original_source": "workspace/research_context_fusion/protocol.json",
+      "original_sha256": "bfa8003c335680dc89277dac8a6063a12ce4be10f0ea8e5dd88732f148507e87",
+      "export_sha256": "a152289c19b799df44986abdbd7e633b916a7d953d5a187854e08e014ef80da3",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_context_learning/diagnostic_runner.py",
+      "original_source": "workspace/research_context_learning/diagnostic_runner.py",
+      "original_sha256": "e7695f773ea27fe5776eeed0c66aff7d4fd904d60c4feebe0df19361ecdadd48",
+      "export_sha256": "e7695f773ea27fe5776eeed0c66aff7d4fd904d60c4feebe0df19361ecdadd48",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_learning/verify_learning.py",
+      "original_source": "workspace/research_context_learning/verify_learning.py",
+      "original_sha256": "fd3991d4df43fac57c1efd2748fe9e3ccbb204bc16ec2dea5af42e7257d3632a",
+      "export_sha256": "fd3991d4df43fac57c1efd2748fe9e3ccbb204bc16ec2dea5af42e7257d3632a",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_learning/verify_learning_training.py",
+      "original_source": "workspace/research_context_learning/verify_learning_training.py",
+      "original_sha256": "4287da3d6e85e9ab700196896360ae6ad3ffaadd95ed28c5c23e0685ab952082",
+      "export_sha256": "4287da3d6e85e9ab700196896360ae6ad3ffaadd95ed28c5c23e0685ab952082",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_context_learning/protocol.json",
+      "original_source": "workspace/research_context_learning/protocol.json",
+      "original_sha256": "3668fe7b3e01659e938223830e46c6e529b9ab681a9b8882c740d5d634871635",
+      "export_sha256": "13b96c49a1e1f8b11d339c9557b02c51f343fbba000ce43d6c5a70dac0837d33",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_context_training/analyze_results.py",
+      "original_source": "workspace/research_context_training/analyze_results.py",
+      "original_sha256": "23039e2a48ea8e55e1751c1b5af3faa3d79ab9f8d80c8f955a2104c4e0f72653",
+      "export_sha256": "23039e2a48ea8e55e1751c1b5af3faa3d79ab9f8d80c8f955a2104c4e0f72653",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_training/engine.py",
+      "original_source": "workspace/research_context_training/engine.py",
+      "original_sha256": "589e1fead73963cfb5a437303efa09f69ab53004fa751de9264de73335ce718f",
+      "export_sha256": "589e1fead73963cfb5a437303efa09f69ab53004fa751de9264de73335ce718f",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_training/prepare_data.py",
+      "original_source": "workspace/research_context_training/prepare_data.py",
+      "original_sha256": "e1af3ef8157ad2d42fa549184b4f2bff854c24b694b7fe96b585d35c5279602e",
+      "export_sha256": "e1af3ef8157ad2d42fa549184b4f2bff854c24b694b7fe96b585d35c5279602e",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_training/run_training.py",
+      "original_source": "workspace/research_context_training/run_training.py",
+      "original_sha256": "ccf95329894074045e501d7c88c3e51ce4cee2119b3c88494e84ca5495954643",
+      "export_sha256": "ccf95329894074045e501d7c88c3e51ce4cee2119b3c88494e84ca5495954643",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_training/smoke_check.py",
+      "original_source": "workspace/research_context_training/smoke_check.py",
+      "original_sha256": "c064bc30724975301fd1739559302307e1529169cab82573ee8ff584762b3f4d",
+      "export_sha256": "c064bc30724975301fd1739559302307e1529169cab82573ee8ff584762b3f4d",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_training/source_channel.py",
+      "original_source": "workspace/research_context_training/source_channel.py",
+      "original_sha256": "55eddab7da75ad99ec0b08cbdff2078bf322cd38c27e12a8f8f356df7a436070",
+      "export_sha256": "55eddab7da75ad99ec0b08cbdff2078bf322cd38c27e12a8f8f356df7a436070",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_training/verify_context_analysis.py",
+      "original_source": "workspace/research_context_training/verify_context_analysis.py",
+      "original_sha256": "c136ef945781c0bee57ccd5675c9b04adc47e4e96bb4076cfbdd9b72c583bd6f",
+      "export_sha256": "c136ef945781c0bee57ccd5675c9b04adc47e4e96bb4076cfbdd9b72c583bd6f",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_training/verify_context_training.py",
+      "original_source": "workspace/research_context_training/verify_context_training.py",
+      "original_sha256": "958b0084d469d988c02a5d265fbaa959c0d26057225f69f7bf86fb4c74cf7d95",
+      "export_sha256": "958b0084d469d988c02a5d265fbaa959c0d26057225f69f7bf86fb4c74cf7d95",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_context_training/causal_protocol.json",
+      "original_source": "workspace/research_context_training/causal_protocol.json",
+      "original_sha256": "db59c84ea285c0afe7aab077e9c896a05bc51c7760bba9442d8895d84ffb3fca",
+      "export_sha256": "95f1da00cf919e7828f073841c237fdb96d3b93aa48240c1524e033f06b52f96",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_training/protocol.json",
+      "original_source": "workspace/research_context_training/protocol.json",
+      "original_sha256": "cf01c398ae5e4f69a12fd07237ae4ec83980c33670bdda32e58f91f1ac6691d4",
+      "export_sha256": "945cd10659fc066ee990c8b339723b294e928535da549d2da6b232b87a6d9f78",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_context_transfer/analyze_results.py",
+      "original_source": "workspace/research_context_transfer/analyze_results.py",
+      "original_sha256": "8bf83e9bcd060681aa91439a73df7d9589927c76339dcfd5788fda74fe91e7cc",
+      "export_sha256": "8bf83e9bcd060681aa91439a73df7d9589927c76339dcfd5788fda74fe91e7cc",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_transfer/engine.py",
+      "original_source": "workspace/research_context_transfer/engine.py",
+      "original_sha256": "9504d675d2dc8fff5a7c32eb9877cf4d58899b407e15bc6f00de5452d1b51f8e",
+      "export_sha256": "9504d675d2dc8fff5a7c32eb9877cf4d58899b407e15bc6f00de5452d1b51f8e",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_transfer/training_runner.py",
+      "original_source": "workspace/research_context_transfer/training_runner.py",
+      "original_sha256": "04d5ee6e44826d9324f27a49168300ef192483234ba7a461d83797d93fb080ba",
+      "export_sha256": "04d5ee6e44826d9324f27a49168300ef192483234ba7a461d83797d93fb080ba",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_transfer/verify_transfer.py",
+      "original_source": "workspace/research_context_transfer/verify_transfer.py",
+      "original_sha256": "170f5b820f2b0715546dd6565db71f1d4720639d9e93c05e36f51ecde918a3c1",
+      "export_sha256": "170f5b820f2b0715546dd6565db71f1d4720639d9e93c05e36f51ecde918a3c1",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_context_transfer/verify_transfer_analysis.py",
+      "original_source": "workspace/research_context_transfer/verify_transfer_analysis.py",
+      "original_sha256": "0dcdd0424c14497697cb0692fe56278949a90f54dfc99404377e1983ba479964",
+      "export_sha256": "0dcdd0424c14497697cb0692fe56278949a90f54dfc99404377e1983ba479964",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_context_transfer/causal_protocol.json",
+      "original_source": "workspace/research_context_transfer/causal_protocol.json",
+      "original_sha256": "ed422a0ac0b1cf626e68e2431d54293ea48acc64df603bb6f692c23463d22c4a",
+      "export_sha256": "c237d78ebaef631286147f0d67dc9b461972de32e49bfb4cdbf4c916551afc2a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_transfer/protocol.json",
+      "original_source": "workspace/research_context_transfer/protocol.json",
+      "original_sha256": "5107ff12f1b6bdf88154ddff8b158c5e0a9c8b2e2c58a1fc712f7872c8f26076",
+      "export_sha256": "fd0dd87406c2f5114166e3aea1513738f35710740f0d9f717d77950a8374f013",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_design2/analyze_role_margins.py",
+      "original_source": "workspace/research_design2/analyze_role_margins.py",
+      "original_sha256": "9afa20ea5e0d4bd29ccaa85320a97050b42d1d25e934597353e3d7c4c519da9f",
+      "export_sha256": "9afa20ea5e0d4bd29ccaa85320a97050b42d1d25e934597353e3d7c4c519da9f",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/analyze_study.py",
+      "original_source": "workspace/research_design2/analyze_study.py",
+      "original_sha256": "3749adb6e452275bf272c439f0a4261403ed2e9cd6cdc5a7185b7817a9e63ae1",
+      "export_sha256": "3749adb6e452275bf272c439f0a4261403ed2e9cd6cdc5a7185b7817a9e63ae1",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/dataset.py",
+      "original_source": "workspace/research_design2/dataset.py",
+      "original_sha256": "7035c74ffc9f5906c41d59122e1fb43b9e818a5362c0bb327231550da15eafb3",
+      "export_sha256": "7035c74ffc9f5906c41d59122e1fb43b9e818a5362c0bb327231550da15eafb3",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/diagnose_cache.py",
+      "original_source": "workspace/research_design2/diagnose_cache.py",
+      "original_sha256": "1abb281bc0ca5c2af099440afc96035f4f274be959d031acafef99898f50ecb3",
+      "export_sha256": "1abb281bc0ca5c2af099440afc96035f4f274be959d031acafef99898f50ecb3",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/diagnose_dream_mass.py",
+      "original_source": "workspace/research_design2/diagnose_dream_mass.py",
+      "original_sha256": "a96de37734ad638f5381c0c18a8faefbbe3641222ff1d71bc9a4002d95ad6f9a",
+      "export_sha256": "a96de37734ad638f5381c0c18a8faefbbe3641222ff1d71bc9a4002d95ad6f9a",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/engine.py",
+      "original_source": "workspace/research_design2/engine.py",
+      "original_sha256": "e8378bfbe39e3bb9a6fb48144fae2d9dec12c17fc488d03dbbe5e4f436be5e70",
+      "export_sha256": "e8378bfbe39e3bb9a6fb48144fae2d9dec12c17fc488d03dbbe5e4f436be5e70",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/evaluate_dream.py",
+      "original_source": "workspace/research_design2/evaluate_dream.py",
+      "original_sha256": "81613cf977ad30568105a51965270f56fbfddf9e283e26ec4c2ee8869f170987",
+      "export_sha256": "81613cf977ad30568105a51965270f56fbfddf9e283e26ec4c2ee8869f170987",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/make_figures.py",
+      "original_source": "workspace/research_design2/make_figures.py",
+      "original_sha256": "cf76e4624c0c58e9d45ebdaf5367e396a3816e6ee4679ef41257ad6064bcd981",
+      "export_sha256": "cf76e4624c0c58e9d45ebdaf5367e396a3816e6ee4679ef41257ad6064bcd981",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/metrics.py",
+      "original_source": "workspace/research_design2/metrics.py",
+      "original_sha256": "9ef8e3d92193ea105ba280a99388ccb4721a0acb7edaeffba58f20f827311e71",
+      "export_sha256": "9ef8e3d92193ea105ba280a99388ccb4721a0acb7edaeffba58f20f827311e71",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/pilot.py",
+      "original_source": "workspace/research_design2/pilot.py",
+      "original_sha256": "5c2c3c67905f6b6141ed70966d3765e34d2a3c2bee2f80310ea2584727d741ae",
+      "export_sha256": "5c2c3c67905f6b6141ed70966d3765e34d2a3c2bee2f80310ea2584727d741ae",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/pilot_clarified.py",
+      "original_source": "workspace/research_design2/pilot_clarified.py",
+      "original_sha256": "eeea47556ae8810db39bec1b70da15d5abbd2bc9721391c72f78032971342436",
+      "export_sha256": "eeea47556ae8810db39bec1b70da15d5abbd2bc9721391c72f78032971342436",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/run_study.py",
+      "original_source": "workspace/research_design2/run_study.py",
+      "original_sha256": "9fd1f8893402599f81893ccd05f6d436201bb810acff7052ed1309e31a0d1364",
+      "export_sha256": "9fd1f8893402599f81893ccd05f6d436201bb810acff7052ed1309e31a0d1364",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/verify_design2.py",
+      "original_source": "workspace/research_design2/verify_design2.py",
+      "original_sha256": "5cc7fafd083abea33393e6f8e4200cb4fd837846f7ef1bfae42bb006100d9b14",
+      "export_sha256": "5cc7fafd083abea33393e6f8e4200cb4fd837846f7ef1bfae42bb006100d9b14",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/verify_external_dream.py",
+      "original_source": "workspace/research_design2/verify_external_dream.py",
+      "original_sha256": "40517fdf66a9a41bc261bf7e1f0cdeca6be2a20852df6c398a1304386aa2aecf",
+      "export_sha256": "40517fdf66a9a41bc261bf7e1f0cdeca6be2a20852df6c398a1304386aa2aecf",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_design2/verify_role_margins.py",
+      "original_source": "workspace/research_design2/verify_role_margins.py",
+      "original_sha256": "dbc6a9a7a8ab8ec149a5bd54c8262f93a0084669c1e49e83b2f701f87de7c857",
+      "export_sha256": "dbc6a9a7a8ab8ec149a5bd54c8262f93a0084669c1e49e83b2f701f87de7c857",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_design2/protocol.json",
+      "original_source": "workspace/research_design2/protocol.json",
+      "original_sha256": "b70cf9faeba6b1b1beff719e3839d0142f78bb7ea429ef56afa80bd5e0d8e2d1",
+      "export_sha256": "50e7042af456b2266878795ba037548089c2b7a77e2dcee76599b488cb486159",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/analyze_dev_errors.py",
+      "original_source": "workspace/research_rams_roles/analyze_dev_errors.py",
+      "original_sha256": "5f95ad1427d87a818a56106b4d2a615454dfb390a000786621602d354df10c6f",
+      "export_sha256": "5f95ad1427d87a818a56106b4d2a615454dfb390a000786621602d354df10c6f",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/analyze_test_task.py",
+      "original_source": "workspace/research_rams_roles/analyze_test_task.py",
+      "original_sha256": "d70054fdc55db7ed076164113ac64503c06c1f190f35857d052b539896935a28",
+      "export_sha256": "d70054fdc55db7ed076164113ac64503c06c1f190f35857d052b539896935a28",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/causal_runner.py",
+      "original_source": "workspace/research_rams_roles/causal_runner.py",
+      "original_sha256": "da596223e3cd56901d8f8e9e25f04dfb31b350bfea1008219c03a90f3552d23a",
+      "export_sha256": "da596223e3cd56901d8f8e9e25f04dfb31b350bfea1008219c03a90f3552d23a",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/check_pilot_results.py",
+      "original_source": "workspace/research_rams_roles/check_pilot_results.py",
+      "original_sha256": "b1c47aa790544df7205cde3cc6ce8f47b02b08eef36c488bdc4ab85dfea6e349",
+      "export_sha256": "b1c47aa790544df7205cde3cc6ce8f47b02b08eef36c488bdc4ab85dfea6e349",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/check_repeated_results.py",
+      "original_source": "workspace/research_rams_roles/check_repeated_results.py",
+      "original_sha256": "a1c919bff48afc9773c6995ea6a4687e68758b5d70c2ab2674d5fb56867e08bd",
+      "export_sha256": "a1c919bff48afc9773c6995ea6a4687e68758b5d70c2ab2674d5fb56867e08bd",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/check_repetition_preparation.py",
+      "original_source": "workspace/research_rams_roles/check_repetition_preparation.py",
+      "original_sha256": "009303c106d004b659f57529e6dc62906d1c1cc9ebbc2e8f3d3691db21a945f4",
+      "export_sha256": "009303c106d004b659f57529e6dc62906d1c1cc9ebbc2e8f3d3691db21a945f4",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/collect_lexical_audits.py",
+      "original_source": "workspace/research_rams_roles/collect_lexical_audits.py",
+      "original_sha256": "0977829e0e04726e497ed45f86e0b5c7531d2b4357454d15ab06bf38bbc50c9e",
+      "export_sha256": "0977829e0e04726e497ed45f86e0b5c7531d2b4357454d15ab06bf38bbc50c9e",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/confirmation_runner.py",
+      "original_source": "workspace/research_rams_roles/confirmation_runner.py",
+      "original_sha256": "0a293f641d1e28589f5c8d3a86a26d7f3c172dd4825319ef4eae578d3dfdaf40",
+      "export_sha256": "0a293f641d1e28589f5c8d3a86a26d7f3c172dd4825319ef4eae578d3dfdaf40",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/cross_story_confirmation_runner.py",
+      "original_source": "workspace/research_rams_roles/cross_story_confirmation_runner.py",
+      "original_sha256": "45b0383b04fed912e89816e14b67601ceb610ad93914a096812912e065442b9b",
+      "export_sha256": "45b0383b04fed912e89816e14b67601ceb610ad93914a096812912e065442b9b",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/cross_story_coverage.py",
+      "original_source": "workspace/research_rams_roles/cross_story_coverage.py",
+      "original_sha256": "4fad20725e059e3c70411f2d3ebe069a6a642b0b8d41ab194554ac3be5a70dd9",
+      "export_sha256": "4fad20725e059e3c70411f2d3ebe069a6a642b0b8d41ab194554ac3be5a70dd9",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/cross_story_engine.py",
+      "original_source": "workspace/research_rams_roles/cross_story_engine.py",
+      "original_sha256": "766032f233edc529ba7b0032573083f3f134dee680563adbf0a33da0a4c562c0",
+      "export_sha256": "766032f233edc529ba7b0032573083f3f134dee680563adbf0a33da0a4c562c0",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/cross_story_runner.py",
+      "original_source": "workspace/research_rams_roles/cross_story_runner.py",
+      "original_sha256": "ad5b2a92fe59c1479f2c82ed066b8b0bd1c5b65ec957e033bae8c3959440e871",
+      "export_sha256": "ad5b2a92fe59c1479f2c82ed066b8b0bd1c5b65ec957e033bae8c3959440e871",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/lexical_control_runner.py",
+      "original_source": "workspace/research_rams_roles/lexical_control_runner.py",
+      "original_sha256": "a165d9dcd556bc894dbc3220b9fbb3b32764231b8d9f28809a0cd8fd1410e882",
+      "export_sha256": "a165d9dcd556bc894dbc3220b9fbb3b32764231b8d9f28809a0cd8fd1410e882",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/prepare_data.py",
+      "original_source": "workspace/research_rams_roles/prepare_data.py",
+      "original_sha256": "0c8d6723ef513d1aef1313fa244cf7309b3def9a4c0baf1ab22c2e21b1a71622",
+      "export_sha256": "0c8d6723ef513d1aef1313fa244cf7309b3def9a4c0baf1ab22c2e21b1a71622",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/repeat_runner.py",
+      "original_source": "workspace/research_rams_roles/repeat_runner.py",
+      "original_sha256": "d1f0f3f486f603a62b36efb3ade319d05b966cbed026bfb0d7304e56aace9f07",
+      "export_sha256": "d1f0f3f486f603a62b36efb3ade319d05b966cbed026bfb0d7304e56aace9f07",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/replay_cross_story_independent.py",
+      "original_source": "workspace/research_rams_roles/replay_cross_story_independent.py",
+      "original_sha256": "a1354c191389a57fe2d436ff3b325cc7b9b9dd8e10a600cc18ac7c9839d2ab2c",
+      "export_sha256": "a1354c191389a57fe2d436ff3b325cc7b9b9dd8e10a600cc18ac7c9839d2ab2c",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/replay_native_independent.py",
+      "original_source": "workspace/research_rams_roles/replay_native_independent.py",
+      "original_sha256": "2782d7a5f734991e647e4bf8dc2c1988f9a77d8e15a986580417d20ce3f30ba6",
+      "export_sha256": "2782d7a5f734991e647e4bf8dc2c1988f9a77d8e15a986580417d20ce3f30ba6",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/review_cross_confirmation.py",
+      "original_source": "workspace/research_rams_roles/review_cross_confirmation.py",
+      "original_sha256": "2d11e29e869a8eef0a158b8e2c4539cf53bc7e03f0a5c1b4f9b1413227817712",
+      "export_sha256": "2d11e29e869a8eef0a158b8e2c4539cf53bc7e03f0a5c1b4f9b1413227817712",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/review_lexical_control.py",
+      "original_source": "workspace/research_rams_roles/review_lexical_control.py",
+      "original_sha256": "2e6c0d69c6970b157fb6c66ff8501a2fdd5bfbd561efa979fa38d4fb8bba4da8",
+      "export_sha256": "2e6c0d69c6970b157fb6c66ff8501a2fdd5bfbd561efa979fa38d4fb8bba4da8",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/review_test_task_analyzer.py",
+      "original_source": "workspace/research_rams_roles/review_test_task_analyzer.py",
+      "original_sha256": "80fddafe343f8511cd8aac5fd4434f866d8b88d8ba3d277f08c16c69ab684fda",
+      "export_sha256": "80fddafe343f8511cd8aac5fd4434f866d8b88d8ba3d277f08c16c69ab684fda",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/training_runner.py",
+      "original_source": "workspace/research_rams_roles/training_runner.py",
+      "original_sha256": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+      "export_sha256": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_causal.py",
+      "original_source": "workspace/research_rams_roles/verify_causal.py",
+      "original_sha256": "4a81d4b8060307fd5cd5ebff3f164af0ecdd8af0cdfc74f93ef4330ecfb77ad0",
+      "export_sha256": "4a81d4b8060307fd5cd5ebff3f164af0ecdd8af0cdfc74f93ef4330ecfb77ad0",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_confirmation_preparation.py",
+      "original_source": "workspace/research_rams_roles/verify_confirmation_preparation.py",
+      "original_sha256": "bf0603f161253878ecb4df56207b40df75e69fe68b993af79d86563d11bb8cee",
+      "export_sha256": "bf0603f161253878ecb4df56207b40df75e69fe68b993af79d86563d11bb8cee",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_cross_story.py",
+      "original_source": "workspace/research_rams_roles/verify_cross_story.py",
+      "original_sha256": "2bbcff90c8863503fd995ea7ec6737c9b6c1ea9414421de59909a5f50938d6c9",
+      "export_sha256": "2bbcff90c8863503fd995ea7ec6737c9b6c1ea9414421de59909a5f50938d6c9",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_cross_story_confirmation.py",
+      "original_source": "workspace/research_rams_roles/verify_cross_story_confirmation.py",
+      "original_sha256": "f573672903c1f4769c2c0498f9861e4629213d0b1e2e5fa2d8a4122b9512d2ce",
+      "export_sha256": "f573672903c1f4769c2c0498f9861e4629213d0b1e2e5fa2d8a4122b9512d2ce",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_cross_story_confirmation_cached.py",
+      "original_source": "workspace/research_rams_roles/verify_cross_story_confirmation_cached.py",
+      "original_sha256": "c7d07b6f706455885829f96f398be6cefebb6962ddcf6f8a4cb8cefd52231a94",
+      "export_sha256": "c7d07b6f706455885829f96f398be6cefebb6962ddcf6f8a4cb8cefd52231a94",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_cross_story_pairs.py",
+      "original_source": "workspace/research_rams_roles/verify_cross_story_pairs.py",
+      "original_sha256": "bc4cb9218fe3cb6118033a485803870ac4770d186a952e50e946e08a7b4e1625",
+      "export_sha256": "bc4cb9218fe3cb6118033a485803870ac4770d186a952e50e946e08a7b4e1625",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_lexical_raw.py",
+      "original_source": "workspace/research_rams_roles/verify_lexical_raw.py",
+      "original_sha256": "ef7d05d3a96f6f4a285b2174074d4cb55fdbf2759ef70640278c433079e50430",
+      "export_sha256": "ef7d05d3a96f6f4a285b2174074d4cb55fdbf2759ef70640278c433079e50430",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_lexical_statistics.py",
+      "original_source": "workspace/research_rams_roles/verify_lexical_statistics.py",
+      "original_sha256": "cf3ad5c7288b3b632ff0cbd15d64254c379ae43ad793136314805dd34ee9b865",
+      "export_sha256": "cf3ad5c7288b3b632ff0cbd15d64254c379ae43ad793136314805dd34ee9b865",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_loss_decoder_independent.py",
+      "original_source": "workspace/research_rams_roles/verify_loss_decoder_independent.py",
+      "original_sha256": "8d03fc80fad679b45b5f87a8caa10a64d9c2f56e5f6d5fc796282d025792d168",
+      "export_sha256": "8d03fc80fad679b45b5f87a8caa10a64d9c2f56e5f6d5fc796282d025792d168",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_native_confirmation.py",
+      "original_source": "workspace/research_rams_roles/verify_native_confirmation.py",
+      "original_sha256": "5b5d27a7b5b558fc2d4861313f67ea6166a9ba20ffa7b795cf3b02690cd7b078",
+      "export_sha256": "5b5d27a7b5b558fc2d4861313f67ea6166a9ba20ffa7b795cf3b02690cd7b078",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_preparation_independent.py",
+      "original_source": "workspace/research_rams_roles/verify_preparation_independent.py",
+      "original_sha256": "708035a6f3f3a03d571c4ea191a0d76fb7c9591893f0b0398e7b82d73cdbb131",
+      "export_sha256": "708035a6f3f3a03d571c4ea191a0d76fb7c9591893f0b0398e7b82d73cdbb131",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_repeated_selection.py",
+      "original_source": "workspace/research_rams_roles/verify_repeated_selection.py",
+      "original_sha256": "4ac293735771b7a02c65aa1bc7be640d32eb7c8b14c0f402f6182b7eec8439e6",
+      "export_sha256": "4ac293735771b7a02c65aa1bc7be640d32eb7c8b14c0f402f6182b7eec8439e6",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_test_selection_scorer.py",
+      "original_source": "workspace/research_rams_roles/verify_test_selection_scorer.py",
+      "original_sha256": "b14e83ffac0e9a4d24566591331e61b59a5b1b3fec8582c6b01ddd0e8866cc00",
+      "export_sha256": "b14e83ffac0e9a4d24566591331e61b59a5b1b3fec8582c6b01ddd0e8866cc00",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/verify_test_task.py",
+      "original_source": "workspace/research_rams_roles/verify_test_task.py",
+      "original_sha256": "3bf18e1d5a05fa836dcf5442f51e990dedc25b48bd8d9b03775dd1b1ae31b7c0",
+      "export_sha256": "3bf18e1d5a05fa836dcf5442f51e990dedc25b48bd8d9b03775dd1b1ae31b7c0",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_rams_roles/wrong_answer_analysis.py",
+      "original_source": "workspace/research_rams_roles/wrong_answer_analysis.py",
+      "original_sha256": "c295ccfe85217abb79cf342ceafd3a19a0150d5119f2a295894999543374e81c",
+      "export_sha256": "c295ccfe85217abb79cf342ceafd3a19a0150d5119f2a295894999543374e81c",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/causal_protocol.json",
+      "original_source": "workspace/research_rams_roles/causal_protocol.json",
+      "original_sha256": "95b17d638826237e77687afdb01458f48b83a338f494e89a2c9013dd7fe7d7f3",
+      "export_sha256": "06383c5e9ef7ba55ec43722c195512559eed378bb7884e1085394ab56029b30f",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/confirmation_protocol.json",
+      "original_source": "workspace/research_rams_roles/confirmation_protocol.json",
+      "original_sha256": "d99f1d2b0f66ab930c0572e8e1826fefb0c4ff14ad58eac0fcc40c2bf4d947c5",
+      "export_sha256": "1b539f426368622e70bf83cebf4cbf75b634ecfbb3477c091a9b0ad3e21abbad",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/cross_story_confirmation_protocol.json",
+      "original_source": "workspace/research_rams_roles/cross_story_confirmation_protocol.json",
+      "original_sha256": "a2029d595826dce667ad986e6f23f4ef8c07c96fe17f80ac2779b1ad1ac0042f",
+      "export_sha256": "239ee904e8ccc9ca530656d2c0ddf3818c0897cd09153a6cab2648b316b4a31c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/cross_story_protocol.json",
+      "original_source": "workspace/research_rams_roles/cross_story_protocol.json",
+      "original_sha256": "5ddd2f838833b0a9bc1b784b7722e4892f2381c6d7c957e46294e9b6209dfb85",
+      "export_sha256": "e9dd495e0c5835c12c23676e03984811d3e79f6eefeb9961dccb62f9835d169a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/cross_story_protocol_initial_before_native_result.json",
+      "original_source": "workspace/research_rams_roles/cross_story_protocol_initial_before_native_result.json",
+      "original_sha256": "b95497c273761043cd2b274a3525e2b82cb224fd531c4c89445e5fc879d4e26d",
+      "export_sha256": "f2799b15405e6dd911687761212c9a7fcc227a15e7105105b6522645b956a21a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/lexical_control_protocol_draft.json",
+      "original_source": "workspace/research_rams_roles/lexical_control_protocol_draft.json",
+      "original_sha256": "78ff6cdfd2d3dc1f19d775a03abc353512faf6b93b18ed543d113c5c09f090e6",
+      "export_sha256": "8010e54924785e11f0b914bc43da9865d401d84f6141d485ad2e11af7b442b50",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/protocol.json",
+      "original_source": "workspace/research_rams_roles/protocol.json",
+      "original_sha256": "5ca5cc9a145af0143acaff578a06ff9f692e9728d702bf7f19c1f81506a91a8d",
+      "export_sha256": "6a87660d0c0680d41da0b600e39d8e9a103b871dfc4bb17df05ef0880d1f48ac",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/repetition_protocol.json",
+      "original_source": "workspace/research_rams_roles/repetition_protocol.json",
+      "original_sha256": "61271057b624494599926f5ec5b0021a4e5c9b189bb93a96d6461b29da2f600c",
+      "export_sha256": "4a297adbbb2a079c442a02d081c43220f107e4cf27de934ff7e5301502ad74c1",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_reproduction/analyze_reproduction.py",
+      "original_source": "workspace/research_reproduction/analyze_reproduction.py",
+      "original_sha256": "ba9fda6126293f438aad5bcc6585ff22190138fca0f9257f92721e9641c6426a",
+      "export_sha256": "ba9fda6126293f438aad5bcc6585ff22190138fca0f9257f92721e9641c6426a",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_reproduction/prepare_data.py",
+      "original_source": "workspace/research_reproduction/prepare_data.py",
+      "original_sha256": "5fc0037a618db5f772f6d0bc29193103c274deae096f1cf1d196f0914b84e725",
+      "export_sha256": "5fc0037a618db5f772f6d0bc29193103c274deae096f1cf1d196f0914b84e725",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_reproduction/run_reproduction.py",
+      "original_source": "workspace/research_reproduction/run_reproduction.py",
+      "original_sha256": "ec2b5716b419cfd04541acc4e2c67dc9de8cccce43bc409e77b008bceec6c9be",
+      "export_sha256": "ec2b5716b419cfd04541acc4e2c67dc9de8cccce43bc409e77b008bceec6c9be",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_reproduction/verify_reproduction.py",
+      "original_source": "workspace/research_reproduction/verify_reproduction.py",
+      "original_sha256": "7c371fd1d8d4b705626b5066cfc5f537c4e8cadc6f7ae125fae10f3bfcf147cd",
+      "export_sha256": "7c371fd1d8d4b705626b5066cfc5f537c4e8cadc6f7ae125fae10f3bfcf147cd",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_reproduction/verify_reproduction_analysis.py",
+      "original_source": "workspace/research_reproduction/verify_reproduction_analysis.py",
+      "original_sha256": "7c9a528f56499796d668799c98c75f9dea6b145dd7386b72449dabb82292a704",
+      "export_sha256": "7c9a528f56499796d668799c98c75f9dea6b145dd7386b72449dabb82292a704",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_reproduction/protocol.json",
+      "original_source": "workspace/research_reproduction/protocol.json",
+      "original_sha256": "3f1f3dc91baa1c60e183868f2ef17186c0fcf107281b6cdde9379fa35a637b31",
+      "export_sha256": "941c1e41281939519a1ff3f57d0e759acfe5d4b092ab0cb86271ff770274b7cc",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_reverse_screen/prepare_screen.py",
+      "original_source": "workspace/research_reverse_screen/prepare_screen.py",
+      "original_sha256": "41e19a7a799060dba7405c80bb5129dc93e2f9fe7c501a70001ac635294b3dff",
+      "export_sha256": "41e19a7a799060dba7405c80bb5129dc93e2f9fe7c501a70001ac635294b3dff",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_reverse_screen/run_screen.py",
+      "original_source": "workspace/research_reverse_screen/run_screen.py",
+      "original_sha256": "9b02af2bc5ffe05bc67f084ce7dec0b7ca4846beffa74c4b837cc7d4961f6ab8",
+      "export_sha256": "9b02af2bc5ffe05bc67f084ce7dec0b7ca4846beffa74c4b837cc7d4961f6ab8",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_reverse_screen/verify_gate.py",
+      "original_source": "workspace/research_reverse_screen/verify_gate.py",
+      "original_sha256": "52af81cae24e0aed81e20ff5e481c6c6f6d0d0bb9dac87eaef26e6e0d54bd7b6",
+      "export_sha256": "52af81cae24e0aed81e20ff5e481c6c6f6d0d0bb9dac87eaef26e6e0d54bd7b6",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/research_reverse_screen/protocol.json",
+      "original_source": "workspace/research_reverse_screen/protocol.json",
+      "original_sha256": "71a11c385a88eafcd1edd021f6dfe920db7c9aed0943885f4b2ebd60795efe28",
+      "export_sha256": "0045f8ebedb9bbc71457e51569011ea25a0fed3bfbcd58dc50fc7a2c17793ba6",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/workspace/research_scope_review/audit_rams_independent.py",
+      "original_source": "workspace/research_scope_review/audit_rams_independent.py",
+      "original_sha256": "3d5243d2683e0a96fba8e42041982cfdf1447146034a4cbb8c03668291e2a725",
+      "export_sha256": "3d5243d2683e0a96fba8e42041982cfdf1447146034a4cbb8c03668291e2a725",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/research_scope_review/fetch_rams.py",
+      "original_source": "workspace/research_scope_review/fetch_rams.py",
+      "original_sha256": "0dd7251c1ae5f5460a90fc3f02993c1e4346e05233effeed33cfb39fb875c6c9",
+      "export_sha256": "0dd7251c1ae5f5460a90fc3f02993c1e4346e05233effeed33cfb39fb875c6c9",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/role_mechanism/dataset_roles.py",
+      "original_source": "workspace/role_mechanism/dataset_roles.py",
+      "original_sha256": "4b5ac4051e9dce4456055a06cdde0022d5deae5076e324c36b489a1207ef07ed",
+      "export_sha256": "4b5ac4051e9dce4456055a06cdde0022d5deae5076e324c36b489a1207ef07ed",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/role_mechanism/engine.py",
+      "original_source": "workspace/role_mechanism/engine.py",
+      "original_sha256": "3953f152e4ac146d33e882056ab1d964ba3ce2997e0786c06b8d03a4f259d58f",
+      "export_sha256": "3953f152e4ac146d33e882056ab1d964ba3ce2997e0786c06b8d03a4f259d58f",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/role_mechanism/run_roles.py",
+      "original_source": "workspace/role_mechanism/run_roles.py",
+      "original_sha256": "a4c4806f0efb1f80bdbca726e027782a1801581f0d4f3e3733bd56180882522a",
+      "export_sha256": "a4c4806f0efb1f80bdbca726e027782a1801581f0d4f3e3733bd56180882522a",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/role_mechanism/site_diagnostic.py",
+      "original_source": "workspace/role_mechanism/site_diagnostic.py",
+      "original_sha256": "3c29dda01561919396e218218e5eb9ddd1445840bb463fa001988ac074fc4cec",
+      "export_sha256": "3c29dda01561919396e218218e5eb9ddd1445840bb463fa001988ac074fc4cec",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/role_mechanism/verify_roles.py",
+      "original_source": "workspace/role_mechanism/verify_roles.py",
+      "original_sha256": "e2c84747a22b7b13727e229ab38e39db151f39ddbefd4c845c060bfb9600761e",
+      "export_sha256": "e2c84747a22b7b13727e229ab38e39db151f39ddbefd4c845c060bfb9600761e",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/workspace/role_mechanism/verify_site_diagnostic.py",
+      "original_source": "workspace/role_mechanism/verify_site_diagnostic.py",
+      "original_sha256": "66630fd5ee1971ca56f89296296aea8f5de893c3845d5c223f66a45018b0cd31",
+      "export_sha256": "66630fd5ee1971ca56f89296296aea8f5de893c3845d5c223f66a45018b0cd31",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/workspace/role_mechanism/protocol.json",
+      "original_source": "workspace/role_mechanism/protocol.json",
+      "original_sha256": "854c292676cabe8d2d06294684264f6668e4969e79a805d1ac5cd819173bbab2",
+      "export_sha256": "63f716eb9ba7c4265c8209549d6e32b0370a9121aea7ce2f701a97764703bfb3",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/role_mechanism/site_protocol.json",
+      "original_source": "workspace/role_mechanism/site_protocol.json",
+      "original_sha256": "5266abda878f2dc43470fc451abc58ccdf5f21f5362c3f0bddfb62e47ebce0d5",
+      "export_sha256": "6b508b70b7c12be0834575ab7c10bac153ad8beca0298ad239782ac6ea252ddc",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/empathy-context-pilot/bootstrap.py",
+      "original_source": "empathy-context-pilot/bootstrap.py",
+      "original_sha256": "19218a0ab4dbf2b43684b2db8d428098e6ab2b029b2d052660f7e3e82ff4540d",
+      "export_sha256": "19218a0ab4dbf2b43684b2db8d428098e6ab2b029b2d052660f7e3e82ff4540d",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/common.py",
+      "original_source": "empathy-context-pilot/common.py",
+      "original_sha256": "071ff1be56683172e8f95f68f0f77211898e19ea4dc2cd3020ece49d76d42da0",
+      "export_sha256": "071ff1be56683172e8f95f68f0f77211898e19ea4dc2cd3020ece49d76d42da0",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/diagnostics.py",
+      "original_source": "empathy-context-pilot/diagnostics.py",
+      "original_sha256": "37f1789b9b5ab672c3e80a3e90dd1d8597e8ed6fc832dac94415162c1d22dd44",
+      "export_sha256": "37f1789b9b5ab672c3e80a3e90dd1d8597e8ed6fc832dac94415162c1d22dd44",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/run_pilot.py",
+      "original_source": "empathy-context-pilot/run_pilot.py",
+      "original_sha256": "df2bf388f5a65f053854bee10507b4273090bd7458eb25b3e90bc2ec82c13bd6",
+      "export_sha256": "df2bf388f5a65f053854bee10507b4273090bd7458eb25b3e90bc2ec82c13bd6",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/synthetic_cases.py",
+      "original_source": "empathy-context-pilot/synthetic_cases.py",
+      "original_sha256": "23b7520a750557393811effa6ebdd35ba8d82d90b5cdb72a60e61ef3db084810",
+      "export_sha256": "23b7520a750557393811effa6ebdd35ba8d82d90b5cdb72a60e61ef3db084810",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/train_models.py",
+      "original_source": "empathy-context-pilot/train_models.py",
+      "original_sha256": "f274fc0a8cdb0de7460b654ce2c5fbf70c518e07c029e4d0996da8157fa284fe",
+      "export_sha256": "f274fc0a8cdb0de7460b654ce2c5fbf70c518e07c029e4d0996da8157fa284fe",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/validate_results.py",
+      "original_source": "empathy-context-pilot/validate_results.py",
+      "original_sha256": "0be5a43b7b260552107132a2e9661ae81122f26412d38b766fa367372a99d1ca",
+      "export_sha256": "0be5a43b7b260552107132a2e9661ae81122f26412d38b766fa367372a99d1ca",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/protocol.json",
+      "original_source": "empathy-context-pilot/protocol.json",
+      "original_sha256": "1e6215e271269077651d064e7afbab3530cd8169041e51d9a84d70b9dd3e4d86",
+      "export_sha256": "e16cfbc0eaa8a0ead8c74567f7c5a7376470d47c0ee3e4f5d8d24709733e0f3d",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/empathy-context-pilot/d1_followup/replay_quartets.py",
+      "original_source": "empathy-context-pilot/d1_followup/replay_quartets.py",
+      "original_sha256": "155ed6a991e4f1ce2bac4ecf88200546da2596c048005abcbeddc6e92055a4e1",
+      "export_sha256": "155ed6a991e4f1ce2bac4ecf88200546da2596c048005abcbeddc6e92055a4e1",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/d1_followup/run_followup.py",
+      "original_source": "empathy-context-pilot/d1_followup/run_followup.py",
+      "original_sha256": "d1f53da225c2e04c517ab4cb547496599fce1e01019725014d6a9051156277cd",
+      "export_sha256": "d1f53da225c2e04c517ab4cb547496599fce1e01019725014d6a9051156277cd",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/d1_followup/verify_followup.py",
+      "original_source": "empathy-context-pilot/d1_followup/verify_followup.py",
+      "original_sha256": "6e92c5882bd062e83df6406ed79752ad3da8fc6c374c57b5e99ed4458b464448",
+      "export_sha256": "6e92c5882bd062e83df6406ed79752ad3da8fc6c374c57b5e99ed4458b464448",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/d1_followup/protocol.json",
+      "original_source": "empathy-context-pilot/d1_followup/protocol.json",
+      "original_sha256": "8914e48fb2636a5895676be4477d306298f8117c86f1738e4a134a63de3b0b16",
+      "export_sha256": "75130d7fe4f56ca381bdeed4650b8e91ee322f1434b614aa6ad642d0d75239ac",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "archive/empathy-context-pilot/mechanistic_v2/core.py",
+      "original_source": "empathy-context-pilot/mechanistic_v2/core.py",
+      "original_sha256": "281d1bf77451db4ba6d5e9ba3f95c579d13332e2de5ae1212afd21aeaacbc310",
+      "export_sha256": "281d1bf77451db4ba6d5e9ba3f95c579d13332e2de5ae1212afd21aeaacbc310",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/mechanistic_v2/run.py",
+      "original_source": "empathy-context-pilot/mechanistic_v2/run.py",
+      "original_sha256": "c7f34ef4f93178ab8f17651d89a32d4e55af76adf16a7598d5a256e147208dac",
+      "export_sha256": "c7f34ef4f93178ab8f17651d89a32d4e55af76adf16a7598d5a256e147208dac",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "archive/empathy-context-pilot/mechanistic_v2/verify.py",
+      "original_source": "empathy-context-pilot/mechanistic_v2/verify.py",
+      "original_sha256": "08fe7a1a720bdd77adc15f4728f39511c1a61736643d8bc09c341f882af69b22",
+      "export_sha256": "08fe7a1a720bdd77adc15f4728f39511c1a61736643d8bc09c341f882af69b22",
+      "kind": "byte_identical_scientific_source"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/mechanistic_v2/protocol.json",
+      "original_source": "empathy-context-pilot/mechanistic_v2/protocol.json",
+      "original_sha256": "cde971222082d1991ae37ecbbd70bee278a1cc3ef4baee1ff03fd04b4a9ecca2",
+      "export_sha256": "6369bc853c0e3ce06291ed2fae91fe649adf06cec91a2e32b9a8ca3b8884a78c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/confirmation_test/task_analysis.json",
+      "original_source": "workspace/research_rams_roles/results/confirmation_test/task_analysis.json",
+      "original_sha256": "45c7596f0203553fcf1c6222007b9c0dbdfd64cc27add7318eeed8eba1f4cfea",
+      "export_sha256": "ca492b2fa94c1f47de2e68dfaf3f181965db201501fd52c34fe17af8435b1c77",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/confirmation_test/verification_test_task.json",
+      "original_source": "workspace/research_rams_roles/results/confirmation_test/verification_test_task.json",
+      "original_sha256": "e8e94d7b47d51ea3b1c240a5235a15541e96a3d97ddb74f7e9e773efb20b6dcc",
+      "export_sha256": "32051e8f11437b96da39e8a069ce9f157a23eb75a975729191effed786a4668d",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/confirmation_test/independent_selection_scorer_review.json",
+      "original_source": "workspace/research_rams_roles/results/confirmation_test/independent_selection_scorer_review.json",
+      "original_sha256": "6b91e533cf03ef6136662355291b4dcada84b66d62d556f7c5d185688035dc00",
+      "export_sha256": "711ef42902d9ea0a4ebdee7585698ff12b6a22874a24aab260c08e42d4a5253a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/causal_dev/summary.json",
+      "original_source": "workspace/research_rams_roles/results/causal_dev/summary.json",
+      "original_sha256": "c3db8fc896977f4367b346e1166dea5907398c9644a69e13ca19382de3168c7e",
+      "export_sha256": "8b6f7a50ae6c08003d8adb2e1c3c424b306d322a291656f98249e887d0df3c00",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/causal_confirmation/independent_verification.json",
+      "original_source": "workspace/research_rams_roles/results/causal_confirmation/independent_verification.json",
+      "original_sha256": "1cd10f29fd3b8012751328ca308034ce980354ca2aa49d9394c6398043f3d40c",
+      "export_sha256": "6a95d104de5926915ee9bb7b8289236d6072fd2431086a50947190f399014246",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/cross_story_dev/summary.json",
+      "original_source": "workspace/research_rams_roles/results/cross_story_dev/summary.json",
+      "original_sha256": "9bb92e8f7e80dc1ba290f61afd0a51a6518af679cfac038a4b2d859b7fb31281",
+      "export_sha256": "1fdcb5ba3f2f44a2383a5299ce5a9aac1ef09db0d25e90d37a4bccdb25af258c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/cross_story_confirmation/summary.json",
+      "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/summary.json",
+      "original_sha256": "5bb1c44cd0c0988ca3c89de81b56499b5ffbbf3c80e644a03a7b99a8cad71399",
+      "export_sha256": "ec05ab0e47a7cdaa7c83feee1effd53d227d102c35c632f40c05298f03d2a206",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/cross_story_confirmation/preparation_verification.json",
+      "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/preparation_verification.json",
+      "original_sha256": "77c35ea2c09cedd848230645cca1c044b6008ded29f5fd92a67792b9a93c887a",
+      "export_sha256": "ce915bf3834f7780455e6b39e3ca4ffce2bb3f9d8984776dc7eed8dfe05f38ef",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/lexical_control_dev/summary.json",
+      "original_source": "workspace/research_rams_roles/results/lexical_control_dev/summary.json",
+      "original_sha256": "6d56e6286c30d92d64b4749033e83a5166b66aa78772726e80d696527f055dab",
+      "export_sha256": "62f6da498892b9ff4091f470035a938d7695b68b49428caa5758ba544e72058b",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/lexical_control_dev/independent_verification.json",
+      "original_source": "workspace/research_rams_roles/results/lexical_control_dev/independent_verification.json",
+      "original_sha256": "3dfe8a51a63e8fc1d12a3ec3a98938c465a7a8669bcdf07c1840aa990155dd44",
+      "export_sha256": "588b4e15d3dd26ac0fb23a742ff0379be79f944545e4ce4aebabcd2ede1c43ab",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/wrong_answer_analysis/concise_summary.json",
+      "original_source": "workspace/research_rams_roles/results/wrong_answer_analysis/concise_summary.json",
+      "original_sha256": "a0a63bc27a276646e0534e9b12105acdbb5d39fba8acc16ebfcb060a54750dd5",
+      "export_sha256": "7f22947a54a4e1ec25d999b080a3f2a4d8618e1fce902829b6dd363aa41d3127",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/wrong_answer_analysis/raw_sample_verification.json",
+      "original_source": "workspace/research_rams_roles/results/wrong_answer_analysis/raw_sample_verification.json",
+      "original_sha256": "0ab6b992e27083de3900de7caf3ccaf46ac210abb28c0cf97d6bd13f6f272f42",
+      "export_sha256": "9390c3d87ec0a827508c55cbc33c67f57619719c1be07c7a1e8868fc8bb66db9",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/causal_dev_selection_freeze.json",
+      "original_source": "workspace/research_rams_roles/results/causal_dev_selection_freeze.json",
+      "original_sha256": "1312c0c4cab98af967464ef06b01dd439b4f620e8571fe0940e01887bfa6f2d5",
+      "export_sha256": "6d3709dd08240d1ee36f4218ebb87faef7741c8438a4ffe911c08e69492de8c8",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/verification_loss_decoder_independent.json",
+      "original_source": "workspace/research_rams_roles/results/verification_loss_decoder_independent.json",
+      "original_sha256": "8658ae7fa55088959566328234a96d02e92a5926e7fa530c2cf7436c7c0c4860",
+      "export_sha256": "6804c510683398e4f3d46a277a3db7b80a6e326b593368a9f482f5e72981855d",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/verification_preparation_independent.json",
+      "original_source": "workspace/research_rams_roles/results/verification_preparation_independent.json",
+      "original_sha256": "be5da4c8c21a98e2cc43fa5ed987fcf439c9044711eb2b85f628989b2f806bf7",
+      "export_sha256": "31412ca54200f391257319f24612f7c726e3ade15b8ecb7a0e2a5256a5ecf9c7",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/independent_course_topic_review.json",
+      "original_source": "workspace/research_rams_roles/results/independent_course_topic_review.json",
+      "original_sha256": "93ab12f7a73d2913248453b14d57ef3bd4487d1c1460862cd6f3d2b7aa83c93f",
+      "export_sha256": "4be77df14c7e6b08c8d1d9391a17233fd8fc41b44ddfe4f0940f7c5e233b9ac9",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/causal_confirmation/seed_17/summary.json",
+      "original_source": "workspace/research_rams_roles/results/causal_confirmation/seed_17/summary.json",
+      "original_sha256": "5be6fa54dc02a8a8152c1041bcfaea0c0818aef214284009133151b8a97a701e",
+      "export_sha256": "5a4a1a1c1663a681259cb336b0cb26b8378fa3011dc34f099779de9bea66fb59",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/causal_confirmation/seed_29/summary.json",
+      "original_source": "workspace/research_rams_roles/results/causal_confirmation/seed_29/summary.json",
+      "original_sha256": "e27ce670df6608c8f72d8359ef7d5d4727d4e5938b4e260f674232682b6ee509",
+      "export_sha256": "f0bbd34472faec26f11522f0bdc966271af66fde92f9e0a3daeed70028e675c0",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/causal_confirmation/seed_43/summary.json",
+      "original_source": "workspace/research_rams_roles/results/causal_confirmation/seed_43/summary.json",
+      "original_sha256": "376ba4e51f9f26d7333680d8e138dd91b1ab1eac86ca8965b617a61945789d7e",
+      "export_sha256": "26bf0ab0918e430be6693ce7c4f5a6002be9fcb53433aa7f9f4dea4ad9733a0c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/cross_story_confirmation/seed_17/summary.json",
+      "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/seed_17/summary.json",
+      "original_sha256": "983630a30dc51b4741395f7e2344cb49afd5515c3c10c93a5842e38560c417bb",
+      "export_sha256": "2919b992058c70781dafde968bf4acb2beecd87b692a4b8684c98a4f42d6a7cc",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/cross_story_confirmation/seed_29/summary.json",
+      "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/seed_29/summary.json",
+      "original_sha256": "0cd3bd603a6b75b6ced15907aa6adcf4befd9e134603311675c6d56a2bceddba",
+      "export_sha256": "8ed8b7ef20d9d136858fb5f2be3712242557d538d6034139308fa84d06db459c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/cross_story_confirmation/seed_43/summary.json",
+      "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/seed_43/summary.json",
+      "original_sha256": "0bd9cff42cd2d6976e126591e7e65f3284bc09364c393da16969719521c9db83",
+      "export_sha256": "874d1ecb0d51a7ecf1d03a8377e7ca3abfcf724ed9437af3dc8cd82c9d136716",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/cross_story_confirmation/independent_verification.json",
+      "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/independent_verification.json",
+      "original_sha256": "f254a75d6dbdf8333876f0bf3ce4ce6f9da523b972c657de0f728fcb89eab34a",
+      "export_sha256": "9d484423a71db765e72c98082abeba0170cda0d25a4bfe095ca2475a2af1f40c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/results/confirmation_test/summary.json",
+      "original_source": "workspace/research_rams_roles/results/confirmation_test/summary.json",
+      "original_sha256": "9706c2b0fd9faccc377d1b8bba4f3324591205b783158113b8ae919bc91bcad7",
+      "export_sha256": "d1e68aded964b36013150841f56c4465e6977d6c2967061ca6685313745acd50",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/results/decisions.json",
+      "original_source": "workspace/results/decisions.json",
+      "original_sha256": "5f88d1eecb62a14029f0577bd8a93bcf392005b6d475d7f4a8d839cc2ea93a74",
+      "export_sha256": "d67801f4bd4392af4658106140df88023883ddac6933add909c90ec290165dbd",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/results/generation_summary.json",
+      "original_source": "workspace/results/generation_summary.json",
+      "original_sha256": "c6518b7c9f2d1414330ec7bf80f260f1fc04664f02b043ab1ec9ce771614406f",
+      "export_sha256": "2ec3249096cbb521ee91e90c6fbe6d65744371f910c54492c0fe018fa9984eab",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/attribution_results/decisions.json",
+      "original_source": "workspace/attribution_results/decisions.json",
+      "original_sha256": "43f51238b7db32157cd4134f027afac0f11362e03ef00f22704a7a676c6071ab",
+      "export_sha256": "e7f2efee919d00f827e968e478d482ada4f5f7b401adebcbb385effd1e0faf64",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/repair/results/decisions.json",
+      "original_source": "workspace/repair/results/decisions.json",
+      "original_sha256": "797667a0223f8d83ce0cc80105e84160a4f79ded240bbcf90a1db6694047d776",
+      "export_sha256": "927cb63bbdad72dd00402bfba5b5d329159928d680444371a8177308b9d3938b",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/repair/results/generation_format_audit.json",
+      "original_source": "workspace/repair/results/generation_format_audit.json",
+      "original_sha256": "051858c0274840c34744670743bfdde60abb9ce91bc536bf3aa9a7394c2e03a4",
+      "export_sha256": "f9bbf84462d2af4b307731ca8234c0183457803befcc4bffb4da7801e0ef2fbd",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/role_mechanism/results/report_brief.json",
+      "original_source": "workspace/role_mechanism/results/report_brief.json",
+      "original_sha256": "a64d87941c2b7ef4116596881371f0fe88769dd68c5815efeeb6d6ac76539539",
+      "export_sha256": "6a1c538bc329227f958674f132d78853480a9d4f7c84ad361b56669a4fc1eab4",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/results/analysis_preregistration.json",
+      "original_source": "workspace/research_design2/results/analysis_preregistration.json",
+      "original_sha256": "81cd66bd984bb01a147e456db0a9951d6b64dce4ca2717ca8b1515f23963a471",
+      "export_sha256": "a8db33cd94454b5f45fd1dd48dab74c4eb59c297100279c876e27847ac0fc8de",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/results/final_checkpoint_manifest.json",
+      "original_source": "workspace/research_design2/results/final_checkpoint_manifest.json",
+      "original_sha256": "6e5045f5295bf9b0472982847e7e78b0c1273c3debf65ff0cd11dce7742aba44",
+      "export_sha256": "13fc7d0b2522ca13c683b7969c9f7c0b571f2914002bc1b46c201dcfe3ae4361",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/results/verification_design2.json",
+      "original_source": "workspace/research_design2/results/verification_design2.json",
+      "original_sha256": "0776f55238db585b77e14bf84a65cbcb398c9fa0a0854c447d9e621b21b97603",
+      "export_sha256": "6f51e964bafec2cc62e6066999ebd0cdbab6fb8e89ec956c5eddd866ab005ed2",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/results/verification_role_margins.json",
+      "original_source": "workspace/research_design2/results/verification_role_margins.json",
+      "original_sha256": "939680fbd62ae16edfe653099c4c9258d1d13f86a9415e745cb00d88afe6339e",
+      "export_sha256": "526d452b8b9d6ad925e2ef055bcb43b997c7be44f33624caf966681c34aeeb56",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_training/results/descriptive_summary.json",
+      "original_source": "workspace/research_context_training/results/descriptive_summary.json",
+      "original_sha256": "728de50ffe92480f6faeb8721d744abd072519c9258776047bab0f058158687d",
+      "export_sha256": "bf39d817fdfaca9f65b5d5354ce8aa5439f500235f6cb8f63d0ed63923dc606d",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_fusion/results/descriptive_summary.json",
+      "original_source": "workspace/research_context_fusion/results/descriptive_summary.json",
+      "original_sha256": "cac3f2b5e6fdbffb9ea844e1a861e0224850bd72e5b6a82a250db03c7810ba28",
+      "export_sha256": "f884a6e96a677b7bbb8b23581233d04dc84adcb2aff89dd948aa52717fa11cb2",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_learning/results/existing_summary.json",
+      "original_source": "workspace/research_context_learning/results/existing_summary.json",
+      "original_sha256": "88aae3b7606b7cbde21caebfa2b88ec437a44a324db84ce5bef5838333ace570",
+      "export_sha256": "baf1aae8cd66a9cf1da13e509f7e5f71998956a72c92ff439557ebc7e87e0e90",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_learning/results/verification_learning.json",
+      "original_source": "workspace/research_context_learning/results/verification_learning.json",
+      "original_sha256": "4ee3f7047792e3f37b7dbbfbd1bd18161b08d935e9bf121d17019536f53cb9e5",
+      "export_sha256": "0c174f3a25d7fee3f372ca1a941ce138559a9be44e21b434126e054836d01031",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_transfer/results/descriptive_summary.json",
+      "original_source": "workspace/research_context_transfer/results/descriptive_summary.json",
+      "original_sha256": "dc439a91a90753afa98a4d436d25d5af57ea9773f39c5cc388abc45115a218ef",
+      "export_sha256": "4906eaa9cc78b3192af947092d83cb375ab54ec6f8aadce58adbfbaa947444e6",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_reverse_screen/results/summary.json",
+      "original_source": "workspace/research_reverse_screen/results/summary.json",
+      "original_sha256": "f6968b6fc4f23e58c8fe2e38fe1a54d0cf0d05ef7fb5dc57059b864c37f275f3",
+      "export_sha256": "7ecf28ae2666f56bad9d375c4ffdf7a93c8438865d58941898ef97f80c8b5816",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_reverse_screen/results/verification_gate.json",
+      "original_source": "workspace/research_reverse_screen/results/verification_gate.json",
+      "original_sha256": "2fab400600fa76bea7a6cef151168d77e1318dd9b4d2e59fd6a310f81058a3db",
+      "export_sha256": "9b0f1fa8479f08b2c7b3aedccd13ca15bf196aa07111e1b57a1878f798e6ed3a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_reproduction/results/verification_data.json",
+      "original_source": "workspace/research_reproduction/results/verification_data.json",
+      "original_sha256": "042bb6ccf4e2056cd150cd715efaa798206f5c0c7dccc1eea6ebec28a715d4c9",
+      "export_sha256": "af2eb3e295fb34e3578e8c824f89e0007611f9125148c573f8eeb18d65c99bc8",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_scope_review/final_decision.json",
+      "original_source": "workspace/research_scope_review/final_decision.json",
+      "original_sha256": "cdb7f241919f5651b3ed0752a53bff46978e816ca3d01724925ebc13febacb6a",
+      "export_sha256": "6f08cbd57a8d10d6f9ebb13f2abb0455842a4d4cd743e295c0503fdd973cd74a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/attribution_results/verification.json",
+      "original_source": "workspace/attribution_results/verification.json",
+      "original_sha256": "eb6966dd6cdcac3c246032bbb9664fcdc7aaa65963eaa3128d764fba4c10e6c2",
+      "export_sha256": "1d37c809d3ab4ab6d58c2005627cee51aee2af2175c1a471dddd1d14845c0827",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_training/results/analysis_summary.json",
+      "original_source": "workspace/research_context_training/results/analysis_summary.json",
+      "original_sha256": "b8240711ac32676be658397742f38b68e1b59fd1f407daefb29b454ff1a4262d",
+      "export_sha256": "2ac8be3b076f9d617b8dc9ff421ca91715612f4ff7c5fdc506e1a59924c3c263",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_fusion/results/analysis_summary.json",
+      "original_source": "workspace/research_context_fusion/results/analysis_summary.json",
+      "original_sha256": "15644e83e002c9f153207ea0cd4dfa75042c960a33f4661ee49b8948c87e88f8",
+      "export_sha256": "18a48901d410e26b3d49d245abb5803903282c12b66441fa7003504955b5b521",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_context_transfer/results/analysis_summary.json",
+      "original_source": "workspace/research_context_transfer/results/analysis_summary.json",
+      "original_sha256": "89d2a30a69bfa4a78f35881770b7d0b3b730cc6d1b74f69d492a9e4627c435a0",
+      "export_sha256": "4f009e4840b514890c675e737655be938db652742c3eb857400a467711a4745d",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/results/summary.json",
+      "original_source": "workspace/research_design2/results/summary.json",
+      "original_sha256": "975ec86e35a4a5d300d218a0608988f98dafeab1c79d9bc1b7247fb404f97d29",
+      "export_sha256": "ab5745bd685aa548938e62dc3cb06780c4ede77a1a466e8380b27e1642aa5697",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/external/dream/results/summary.json",
+      "original_source": "workspace/research_design2/external/dream/results/summary.json",
+      "original_sha256": "318171832fb6ab642b8ede759c70f954a1b5a9f370269d7ca454ec060a0e1145",
+      "export_sha256": "29eb527d81680f006227c3a54ad1f321d96f59156997943acd065bedfabd8c6d",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/external/dream/results/verification_external_dream.json",
+      "original_source": "workspace/research_design2/external/dream/results/verification_external_dream.json",
+      "original_sha256": "d2d89649d8afb0888d509a5b051d0bf07f3d10ac8d26686d832d471643f1a5f9",
+      "export_sha256": "cab0567b6e17a0026f60b24f17309e602f8bce4b1f698a35e8c62970e0b5745b",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/decision.json",
+      "original_source": "empathy-context-pilot/results/decision.json",
+      "original_sha256": "b4d39680a5b654d9f2e66feb8217cb0bf513c80cf155b6c600ca84809a924b69",
+      "export_sha256": "37fcf819374462fe7bfd2eee99dce49d3968d336e88e642867c2c1213c960a59",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/data_audit.json",
+      "original_source": "empathy-context-pilot/results/data_audit.json",
+      "original_sha256": "54845129e784e9bae65bc6d91ad81311b672df34222c83cdc7d58eadac177ece",
+      "export_sha256": "4f80fe61596f5fa70074f914efaa010028ba91f8b68923a01255468f77a1e52f",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/validation.json",
+      "original_source": "empathy-context-pilot/results/validation.json",
+      "original_sha256": "2c1a45dd35b94636dc02ab368630ef25770524b65088058333ad7844e8fb3dac",
+      "export_sha256": "694cbe53bc77a0392386481da7044758361c2904b9a9c89a95ea75d3d0719bdc",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/train_response_context_17.json",
+      "original_source": "empathy-context-pilot/results/train_response_context_17.json",
+      "original_sha256": "083915a6d0235f5a7d73787d19f9af957f40961163b64e3b192b78fdc139c566",
+      "export_sha256": "74d5bfc9a610b0ab6c97fe2973bf82ff9bf2604a2870013e922eea687ab2584e",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/train_response_context_29.json",
+      "original_source": "empathy-context-pilot/results/train_response_context_29.json",
+      "original_sha256": "f28cf45da09c0a2e7aa83d6eb788f5b2c97fafa7d66c8d06d6683a672226ea5a",
+      "export_sha256": "36768edc7ee622982fec04134aa1c74dd32466c1de25518aac7a959726fdce4d",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/train_response_context_43.json",
+      "original_source": "empathy-context-pilot/results/train_response_context_43.json",
+      "original_sha256": "264f345b13ca17a8dc0ab5a4d662cf49dd5f6235c614df813b44337571498944",
+      "export_sha256": "6c153b9b58325807e5473e4c8aa3d8a037a80aca82259e87a1b9ff073688ea04",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/train_response_only_17.json",
+      "original_source": "empathy-context-pilot/results/train_response_only_17.json",
+      "original_sha256": "b862fb6faa6b926468818bed8f58751241b3396e9215de4bbcb7fb9d03f5798f",
+      "export_sha256": "7f059fec9273c93aa5198efadfda4c8fdd6087e822ae829c00fcdbfe8307b1b0",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/train_response_only_29.json",
+      "original_source": "empathy-context-pilot/results/train_response_only_29.json",
+      "original_sha256": "2d5a7c18e74b90c4256c85296e0a16df69287e592d41988ebcc69e419c35ca2e",
+      "export_sha256": "a1961d1a9aeecd37cc23fc1d6705f46604641a68e83c01b3cba10787924038f9",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/results/train_response_only_43.json",
+      "original_source": "empathy-context-pilot/results/train_response_only_43.json",
+      "original_sha256": "a682c0f1926ae7ab33845c158297da80eab699f6e0d5834b38dfa354ed534f4b",
+      "export_sha256": "f976f1c1c20c28b65e86b3331c2bfebbcaf36edab85f3fa8927626301a25845a",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/d1_followup/results/decisions.json",
+      "original_source": "empathy-context-pilot/d1_followup/results/decisions.json",
+      "original_sha256": "95c50fd3caa9e9bf95b2cf0dffec2c79adbc6e0d101de3b6cb217a5e7e216eb6",
+      "export_sha256": "c868fa6e7442ae33f352b06671ea5c0be7af396cb2e864bfce44e0c215d7261c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/d1_followup/results/data_audit.json",
+      "original_source": "empathy-context-pilot/d1_followup/results/data_audit.json",
+      "original_sha256": "deafc74207a41d51d6d60b8e32f9d02b595ac4450d074488c5d71d4de9560da1",
+      "export_sha256": "ad7ce582f2467679bc3591f58c84c276a59eded6dbe4e3125ca77cf788427ba0",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/mechanistic_v2/results/decisions.json",
+      "original_source": "empathy-context-pilot/mechanistic_v2/results/decisions.json",
+      "original_sha256": "4b3c03ce6863ecf12a0bc9571262b1a51241b539fb483d667b7576507a9cbe73",
+      "export_sha256": "1684c30a24d6da76339ab5bd16a0d6b4bbae48e74dc16b99468d502c03fd038c",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/mechanistic_v2/results/data_audit.json",
+      "original_source": "empathy-context-pilot/mechanistic_v2/results/data_audit.json",
+      "original_sha256": "3ffc0971b4a759638c467b4807c15d3767397a7f9b918e293f5d2ebbad7e9a0f",
+      "export_sha256": "d2fa8d1ce0d0292b71c14f24d720f4cad2f8faac72a71926178183298195ff8b",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/mechanistic_v2/results/verification.json",
+      "original_source": "empathy-context-pilot/mechanistic_v2/results/verification.json",
+      "original_sha256": "4d495e91a7642f4e94d9807d0f6848e50a60640f047e221d8693a94e66b80f05",
+      "export_sha256": "19aeeb60838f2c9b30b5afe59e25f43e48aa7d3089c4df8b483cd63b10f7b5a8",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/mechanistic_v2/results/confirmation_17.json",
+      "original_source": "empathy-context-pilot/mechanistic_v2/results/confirmation_17.json",
+      "original_sha256": "1296087bc835b7f9b7db69555300cc80e10e85b7ccba631be9e74b948ecab38c",
+      "export_sha256": "fbb3dee7651d74111da39777482af049c04f13d596ddec16a7fe2ccce1cc8663",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/mechanistic_v2/results/confirmation_29.json",
+      "original_source": "empathy-context-pilot/mechanistic_v2/results/confirmation_29.json",
+      "original_sha256": "4a98e312adb1800a985d3c9b0bef09f81fbf7febc9df0b14a54f72a783d986c7",
+      "export_sha256": "6a537743b15e74bf90de9ceebc48ae8054a8c691f5330b07202e9343abaf4779",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/empathy-context-pilot/mechanistic_v2/results/confirmation_43.json",
+      "original_source": "empathy-context-pilot/mechanistic_v2/results/confirmation_43.json",
+      "original_sha256": "24d101b12cbd071cc8919bf5c0531e36d1ad6c4b1e757801204b0a97d4304fcd",
+      "export_sha256": "e2bcb027ee299487d5481b8f44c98d2e5058aa89d8bf41ca069d1f86da9db381",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_rams_roles/environment.json",
+      "original_source": "workspace/research_rams_roles/environment.json",
+      "original_sha256": "41721552bfbb0d069883b864f263f1c87a2e9f68918df47c4410b80e0f76e9df",
+      "export_sha256": "46f0827ebb15efd1b1ca4d297681139262d7c7020c3c7dcdabe17b75161ad5a4",
+      "kind": "derived_evidence"
+    },
+    {
+      "path": "evidence/workspace/research_design2/external/dream/protocol.json",
+      "original_source": "workspace/research_design2/external/dream/protocol.json",
+      "original_sha256": "6dec339f54202689e9d7411b95f69376ed3955b0e8846fe5899a8fab27e53443",
+      "export_sha256": "7cf5cc35fa119e162e770c74b14faa6854fcf5d019df247756f3fa40b17cdb8b",
+      "kind": "derived_evidence"
+    }
+  ],
+  "omitted_report_sources": [
+    {
+      "source": "workspace/make_plain_brief.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/make_report.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/repair/make_repair_report.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/research_context_transfer/update_course_assessment.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/research_design2/make_project_report.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/research_rams_roles/build_course_brief.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/research_rams_roles/make_figures.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/research_scope_review/construct_audit.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "workspace/role_mechanism/make_role_report.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "empathy-context-pilot/make_report.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "empathy-context-pilot/d1_followup/make_report.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    },
+    {
+      "source": "empathy-context-pilot/mechanistic_v2/make_report.py",
+      "reason": "Local Chinese report/editorial generator; replaced by English documentation"
+    }
+  ],
+  "scope": "Scientific Python sources, selected aggregate results and protocols. Raw corpora, weights, predictions and report binaries remain local."
+}

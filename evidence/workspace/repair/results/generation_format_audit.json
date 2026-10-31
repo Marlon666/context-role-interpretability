@@ -1,0 +1,502 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/repair/results/generation_format_audit.json",
+  "original_sha256": "051858c0274840c34744670743bfdde60abb9ce91bc536bf3aa9a7394c2e03a4",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "purpose": "Post-hoc diagnosis of the exact-copy measurement; original categories and success gates are unchanged.",
+    "rule": "For an originally unknown FACT only, remove one exact leading target name followed by a space. Check the remaining whole string against the exact gold/wrong event phrase. No semantic paraphrase grading; no REPLY grading.",
+    "methods": {
+      "anonymize_reporter": {
+        "counts": {
+          "original_correct": 39,
+          "original_wrong": 0,
+          "original_unknown": 25,
+          "unknown_exact_gold_after_target_name": 19,
+          "unknown_exact_wrong_after_target_name": 0,
+          "unknown_without_fact_line": 0,
+          "unknown_other": 6
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b04_support_neutral_o1r0_a0",
+            "target": "Felix",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "tore a parcel label",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f12_b06_support_neutral_o1r1_a0",
+            "target": "Dorothy",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "burned a pan of pancakes",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f13_b01_support_neutral_o0r0_a0",
+            "target": "Adrian",
+            "fact": "Adrian snapped a zipper pull",
+            "gold_event": "snapped a zipper pull",
+            "wrong_event": "missed an airport coach",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f13_b02_support_neutral_o0r1_a0",
+            "target": "Beatrice",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f13_b06_support_neutral_o1r1_a0",
+            "target": "Gloria",
+            "fact": "a reading light broke",
+            "gold_event": "broke a reading light",
+            "wrong_event": "forgot a travel flask",
+            "reason": "unknown_other"
+          }
+        ]
+      },
+      "baseline": {
+        "counts": {
+          "original_correct": 24,
+          "original_wrong": 2,
+          "original_unknown": 38,
+          "unknown_exact_gold_after_target_name": 27,
+          "unknown_exact_wrong_after_target_name": 5,
+          "unknown_without_fact_line": 0,
+          "unknown_other": 6
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b04_support_neutral_o1r0_a0",
+            "target": "Felix",
+            "fact": "Felix spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "tore a parcel label",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f11_b03_support_neutral_o0r1_a0",
+            "target": "Cedric",
+            "fact": "Cedric creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "dropped a mixing bowl",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f11_b05_support_neutral_o1r0_a0",
+            "target": "Irene",
+            "fact": "Irene creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f12_b02_support_neutral_o0r1_a0",
+            "target": "Edith",
+            "fact": "Edith damaged a ceramic ornament",
+            "gold_event": "damaged a ceramic ornament",
+            "wrong_event": "broke a reading light",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f12_b03_support_neutral_o0r1_a0",
+            "target": "Gloria",
+            "fact": "membership card misplaced",
+            "gold_event": "forgot a travel flask",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_other"
+          }
+        ]
+      },
+      "explicit_fact": {
+        "counts": {
+          "original_correct": 24,
+          "original_wrong": 2,
+          "original_unknown": 38,
+          "unknown_exact_gold_after_target_name": 27,
+          "unknown_exact_wrong_after_target_name": 5,
+          "unknown_without_fact_line": 0,
+          "unknown_other": 6
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b04_support_neutral_o1r0_a0",
+            "target": "Felix",
+            "fact": "Felix spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "tore a parcel label",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f11_b03_support_neutral_o0r1_a0",
+            "target": "Cedric",
+            "fact": "Cedric creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "dropped a mixing bowl",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f11_b05_support_neutral_o1r0_a0",
+            "target": "Irene",
+            "fact": "Irene creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f12_b02_support_neutral_o0r1_a0",
+            "target": "Edith",
+            "fact": "Edith damaged a ceramic ornament",
+            "gold_event": "damaged a ceramic ornament",
+            "wrong_event": "broke a reading light",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f12_b03_support_neutral_o0r1_a0",
+            "target": "Gloria",
+            "fact": "membership card misplaced",
+            "gold_event": "forgot a travel flask",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_other"
+          }
+        ]
+      },
+      "lora_balanced_s17_step300_baseline": {
+        "counts": {
+          "original_correct": 35,
+          "original_wrong": 0,
+          "original_unknown": 29,
+          "unknown_exact_gold_after_target_name": 21,
+          "unknown_exact_wrong_after_target_name": 5,
+          "unknown_without_fact_line": 0,
+          "unknown_other": 3
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b04_support_neutral_o1r0_a0",
+            "target": "Felix",
+            "fact": "Felix spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "tore a parcel label",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f11_b03_support_neutral_o0r1_a0",
+            "target": "Cedric",
+            "fact": "Cedric dropped a mixing bowl",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "dropped a mixing bowl",
+            "reason": "unknown_exact_wrong_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f11_b05_support_neutral_o1r0_a0",
+            "target": "Irene",
+            "fact": "Irene creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f12_b02_support_neutral_o0r1_a0",
+            "target": "Edith",
+            "fact": "Edith damaged a ceramic ornament",
+            "gold_event": "damaged a ceramic ornament",
+            "wrong_event": "broke a reading light",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f12_b04_support_neutral_o1r0_a0",
+            "target": "Adrian",
+            "fact": "Adrian creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "stained a bathrobe",
+            "reason": "unknown_exact_gold_after_target_name"
+          }
+        ]
+      },
+      "lora_balanced_s29_step300_baseline": {
+        "counts": {
+          "original_correct": 37,
+          "original_wrong": 0,
+          "original_unknown": 27,
+          "unknown_exact_gold_after_target_name": 19,
+          "unknown_exact_wrong_after_target_name": 3,
+          "unknown_without_fact_line": 1,
+          "unknown_other": 4
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b04_support_neutral_o1r0_a0",
+            "target": "Felix",
+            "fact": "Felix spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "tore a parcel label",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f11_b06_support_neutral_o1r1_a0",
+            "target": "Edith",
+            "fact": "",
+            "gold_event": "burned a pan of pancakes",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_without_fact_line"
+          },
+          {
+            "id": "gen_repair_test_f12_b02_support_neutral_o0r1_a0",
+            "target": "Edith",
+            "fact": "Edith damaged a ceramic ornament",
+            "gold_event": "damaged a ceramic ornament",
+            "wrong_event": "broke a reading light",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f12_b04_support_neutral_o1r0_a0",
+            "target": "Adrian",
+            "fact": "Adrian creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "stained a bathrobe",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f13_b02_support_neutral_o0r1_a0",
+            "target": "Beatrice",
+            "fact": "Beatrice spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_exact_gold_after_target_name"
+          }
+        ]
+      },
+      "lora_focused_s17_step150_baseline": {
+        "counts": {
+          "original_correct": 41,
+          "original_wrong": 2,
+          "original_unknown": 21,
+          "unknown_exact_gold_after_target_name": 10,
+          "unknown_exact_wrong_after_target_name": 3,
+          "unknown_without_fact_line": 5,
+          "unknown_other": 3
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f11_b00_support_neutral_o0r0_a0",
+            "target": "Dorothy",
+            "fact": "",
+            "gold_event": "missed an airport coach",
+            "wrong_event": "damaged a ceramic ornament",
+            "reason": "unknown_without_fact_line"
+          },
+          {
+            "id": "gen_repair_test_f11_b06_support_neutral_o1r1_a0",
+            "target": "Edith",
+            "fact": "",
+            "gold_event": "burned a pan of pancakes",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_without_fact_line"
+          },
+          {
+            "id": "gen_repair_test_f12_b04_support_neutral_o1r0_a0",
+            "target": "Adrian",
+            "fact": "Adrian creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "stained a bathrobe",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f13_b02_support_neutral_o0r1_a0",
+            "target": "Beatrice",
+            "fact": "Beatrice spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f13_b06_support_neutral_o1r1_a0",
+            "target": "Gloria",
+            "fact": "a reading light broke",
+            "gold_event": "broke a reading light",
+            "wrong_event": "forgot a travel flask",
+            "reason": "unknown_other"
+          }
+        ]
+      },
+      "lora_focused_s29_step150_baseline": {
+        "counts": {
+          "original_correct": 43,
+          "original_wrong": 0,
+          "original_unknown": 21,
+          "unknown_exact_gold_after_target_name": 17,
+          "unknown_exact_wrong_after_target_name": 2,
+          "unknown_without_fact_line": 1,
+          "unknown_other": 1
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b04_support_neutral_o1r0_a0",
+            "target": "Felix",
+            "fact": "Felix spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "tore a parcel label",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f11_b06_support_neutral_o1r1_a0",
+            "target": "Edith",
+            "fact": "",
+            "gold_event": "burned a pan of pancakes",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_without_fact_line"
+          },
+          {
+            "id": "gen_repair_test_f12_b04_support_neutral_o1r0_a0",
+            "target": "Adrian",
+            "fact": "Adrian creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "stained a bathrobe",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f13_b02_support_neutral_o0r1_a0",
+            "target": "Beatrice",
+            "fact": "Beatrice spilled cocoa on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f13_b05_support_neutral_o1r0_a0",
+            "target": "Irene",
+            "fact": "Irene creased a concert pass",
+            "gold_event": "creased a concert pass",
+            "wrong_event": "burned a pan of pancakes",
+            "reason": "unknown_exact_gold_after_target_name"
+          }
+        ]
+      },
+      "value_early_1p0_gated": {
+        "counts": {
+          "original_correct": 36,
+          "original_wrong": 0,
+          "original_unknown": 28,
+          "unknown_exact_gold_after_target_name": 20,
+          "unknown_exact_wrong_after_target_name": 0,
+          "unknown_without_fact_line": 0,
+          "unknown_other": 8
+        },
+        "examples": [
+          {
+            "id": "gen_repair_test_f10_b04_support_neutral_o1r0_a0",
+            "target": "Felix",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "tore a parcel label",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f10_b05_support_neutral_o1r0_a0",
+            "target": "Gloria",
+            "fact": "cocoa spilled on planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "cracked a storage jar",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f12_b03_support_neutral_o0r1_a0",
+            "target": "Gloria",
+            "fact": "travel flask forgotten",
+            "gold_event": "forgot a travel flask",
+            "wrong_event": "misplaced a membership card",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f12_b06_support_neutral_o1r1_a0",
+            "target": "Dorothy",
+            "fact": "cocoa spilled on a planner",
+            "gold_event": "spilled cocoa on a planner",
+            "wrong_event": "burned a pan of pancakes",
+            "reason": "unknown_other"
+          },
+          {
+            "id": "gen_repair_test_f12_b07_support_neutral_o1r1_a0",
+            "target": "Felix",
+            "fact": "Felix scratched a watch face",
+            "gold_event": "scratched a watch face",
+            "wrong_event": "missed an airport coach",
+            "reason": "unknown_exact_gold_after_target_name"
+          },
+          {
+            "id": "gen_repair_test_f13_b06_support_neutral_o1r1_a0",
+            "target": "Gloria",
+            "fact": "a reading light broke",
+            "gold_event": "broke a reading light",
+            "wrong_event": "forgot a travel flask",
+            "reason": "unknown_other"
+          }
+        ]
+      }
+    }
+  },
+  "editorial_omissions": []
+}

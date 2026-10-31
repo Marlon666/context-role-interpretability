@@ -1,0 +1,39 @@
+{
+  "performed_utc": "2026-10-31T19:02:08.467935+00:00",
+  "repository_evidence_checks": "PASS before final upload; rerun with tools/validate_repository.py",
+  "original_math_self_checks": {
+    "preparation": 4,
+    "training_loss_decoder": 9,
+    "status": "PASS",
+    "gpu_used": false,
+    "pretrained_model_loaded": false
+  },
+  "fresh_run_preparation": {
+    "status": "PASS",
+    "train": {
+      "events": 7329,
+      "role_queries": 27370,
+      "model_window_rows": 27453,
+      "gold_links": 17026,
+      "gold_links_covered_by_at_least_one_window": 17026
+    },
+    "dev": {
+      "events": 924,
+      "role_queries": 3439,
+      "model_window_rows": 3446,
+      "gold_links": 2188,
+      "gold_links_covered_by_at_least_one_window": 2188
+    },
+    "planned_updates": 5148,
+    "test_model_inference": false,
+    "training_started": false
+  },
+  "secret_pattern_scan": {
+    "matches": 0,
+    "scope": "credential formats in committed text; not a complete security audit"
+  },
+  "limits": [
+    "No new GPU training or historical causal replay during repository packaging.",
+    "Raw corpora, model weights, logits, and original unedited historical locks are not bundled."
+  ]
+}

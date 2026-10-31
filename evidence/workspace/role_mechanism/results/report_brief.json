@@ -1,0 +1,362 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/role_mechanism/results/report_brief.json",
+  "original_sha256": "a64d87941c2b7ef4116596881371f0fe88769dd68c5815efeeb6d6ac76539539",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "baseline_counts": {
+      "owner": {
+        "questions": 1080,
+        "correct": 1039,
+        "wrong": 41,
+        "invalid": 0,
+        "ties": 0
+      },
+      "reporter": {
+        "questions": 1080,
+        "correct": 1079,
+        "wrong": 1,
+        "invalid": 0,
+        "ties": 0
+      }
+    },
+    "error_contexts": {
+      "owner": {
+        "contexts_with_any_error": 23,
+        "probe_correct_on_these_contexts": 9,
+        "contexts_wrong_all_orders": 6,
+        "distinct_bases_with_any_error": 11
+      },
+      "reporter": {
+        "contexts_with_any_error": 1,
+        "probe_correct_on_these_contexts": 1,
+        "contexts_wrong_all_orders": 0,
+        "distinct_bases_with_any_error": 1
+      }
+    },
+    "readout_pass": {
+      "owner": true,
+      "reporter": true
+    },
+    "causal_pass": {
+      "owner": false,
+      "reporter": false
+    },
+    "effect_over_no_intervention": {
+      "owner": {
+        "probe_subspace": -0.0009259259259259273,
+        "full_vector": -0.00046296296296296363
+      },
+      "reporter": {
+        "probe_subspace": 0.0,
+        "full_vector": 0.0
+      }
+    },
+    "consumed_sha256": {
+      "${WORKSPACE}\\role_mechanism\\results\\summary.json": "a1b348c79e8feb217d18e36011a0e5e0f56693a5f3679e69daf016320713edd1",
+      "${WORKSPACE}\\role_mechanism\\protocol.json": "854c292676cabe8d2d06294684264f6668e4969e79a805d1ac5cd819173bbab2",
+      "${WORKSPACE}\\role_mechanism\\results\\integrity.json": "d492380e04e03ed8ca5f145a421d8f1160b8fbc1ce8b243c2a6be3dde63f7fe7",
+      "${WORKSPACE}\\role_mechanism\\results\\test_baseline.jsonl": "67f60d7af5d944b5e54b2a58d82a73b20c7db8bd445a9e62ae8d018a1d293510",
+      "${WORKSPACE}\\role_mechanism\\results\\test_readout.jsonl": "b3761ced838f6817e06654412db64c47cad58d4a560392456a6a0adb0a0ec965",
+      "${WORKSPACE}\\role_mechanism\\results\\probe_selection.json": "a7106a5aa7311c6ff5e820974954ac36f080d9c6fae20308ad08c5f4eefac3a2",
+      "${WORKSPACE}\\role_mechanism\\results\\causal_selection.json": "f388d69609544c48b91342151dc9e131bb919bb4a104c5888441a22137791097"
+    },
+    "verification_sha256": "04bca9faabb7b7614a2712e04c31082f355ca9ad18886529971bba614e0c264a",
+    "site_consumed_sha256": {
+      "${WORKSPACE}\\role_mechanism\\site_diagnostic_run\\results\\summary.json": "b1eed3052e900a336dc5df6f8c50f1fce50cd7b2f257f5ea7766bfe12b184fc5",
+      "${WORKSPACE}\\role_mechanism\\site_diagnostic_run\\results\\integrity.json": "fd1534f35c17f115628f2b391ead9fddeda64b36e2b1b93a9cf5b81e2c3473a5",
+      "${WORKSPACE}\\role_mechanism\\site_protocol.json": "5266abda878f2dc43470fc451abc58ccdf5f21f5362c3f0bddfb62e47ebce0d5"
+    },
+    "site_verification_sha256": "691b104ed37f3d50b9d9e9fb70ff38519444f27595a1acd0b04a133758bcaa59",
+    "verdict": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "explanation": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "failure_interpretation": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "site_diagnostic": {
+      "fixed_comparisons": [
+        {
+          "role": "owner",
+          "layer": 9,
+          "context_end": 0.004629629629629629,
+          "question_end": 0.004629629629629629,
+          "contrast": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": 0.0,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0.0,
+              "denominator": 324.0,
+              "bases": 24,
+              "families": 2
+            }
+          },
+          "question_end_random": 0.006944444444444444,
+          "full_minus_random": {
+            "estimate": -0.0023148148148148147,
+            "ci95": [
+              -0.009259259259259259,
+              0.0
+            ],
+            "numerator": -1.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": -0.004629629629629629,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": -0.0030864197530864196,
+              "ci95": [
+                -0.009615384615384616,
+                0.0
+              ],
+              "numerator": -1.0,
+              "denominator": 324.0,
+              "bases": 24,
+              "families": 2
+            }
+          }
+        },
+        {
+          "role": "owner",
+          "layer": 20,
+          "context_end": 0.004629629629629629,
+          "question_end": 0.009259259259259259,
+          "contrast": {
+            "estimate": 0.004629629629629629,
+            "ci95": [
+              0.0,
+              0.018518518518518517
+            ],
+            "numerator": 2.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": 0.009259259259259259,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": 0.006172839506172839,
+              "ci95": [
+                0.0,
+                0.019230769230769232
+              ],
+              "numerator": 2.0,
+              "denominator": 324.0,
+              "bases": 24,
+              "families": 2
+            }
+          },
+          "question_end_random": 0.004629629629629629,
+          "full_minus_random": {
+            "estimate": 0.004629629629629629,
+            "ci95": [
+              0.0,
+              0.018518518518518517
+            ],
+            "numerator": 2.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": 0.009259259259259259,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": 0.006172839506172839,
+              "ci95": [
+                0.0,
+                0.019230769230769232
+              ],
+              "numerator": 2.0,
+              "denominator": 324.0,
+              "bases": 24,
+              "families": 2
+            }
+          }
+        },
+        {
+          "role": "reporter",
+          "layer": 11,
+          "context_end": 0.0,
+          "question_end": 0.0,
+          "contrast": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": 0.0,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0.0,
+              "denominator": 384.0,
+              "bases": 24,
+              "families": 2
+            }
+          },
+          "question_end_random": 0.0,
+          "full_minus_random": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": 0.0,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0.0,
+              "denominator": 384.0,
+              "bases": 24,
+              "families": 2
+            }
+          }
+        },
+        {
+          "role": "reporter",
+          "layer": 22,
+          "context_end": 0.0,
+          "question_end": 0.0,
+          "contrast": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": 0.0,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0.0,
+              "denominator": 384.0,
+              "bases": 24,
+              "families": 2
+            }
+          },
+          "question_end_random": 0.0,
+          "full_minus_random": {
+            "estimate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "numerator": 0.0,
+            "denominator": 432.0,
+            "bases": 24,
+            "families": 2,
+            "by_family": {
+              "4": 0.0,
+              "5": 0.0
+            },
+            "matched_length": {
+              "estimate": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "numerator": 0.0,
+              "denominator": 384.0,
+              "bases": 24,
+              "families": 2
+            }
+          }
+        }
+      ],
+      "numbers": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+      "interpretation": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]"
+    },
+    "probe_layers": {
+      "owner": 20,
+      "reporter": 22
+    },
+    "causal_layers": {
+      "owner": 9,
+      "reporter": 11
+    },
+    "created_utc": "2026-10-31T03:37:51.429960+00:00",
+    "pdf": "${WORKSPACE}\\output\\pdf\\role-mechanism-results.pdf",
+    "pdf_sha256": "fccdd0fdd673df964e7e1b61a38dd9af559d00ab28eb0a452d01729f3e1d1991",
+    "pages": 2,
+    "bytes": 221541,
+    "visual_review": {
+      "status": "PASS",
+      "pages": 2,
+      "reviewed_by": [
+        "report_author",
+        "root"
+      ],
+      "findings": "Both final rendered pages readable; no clipping or overlap."
+    }
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.verdict",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.explanation",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.failure_interpretation",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.site_diagnostic.numbers",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.site_diagnostic.interpretation",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

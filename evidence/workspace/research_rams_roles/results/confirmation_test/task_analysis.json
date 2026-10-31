@@ -1,0 +1,458 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/confirmation_test/task_analysis.json",
+  "original_sha256": "45c7596f0203553fcf1c6222007b9c0dbdfd64cc27add7318eeed8eba1f4cfea",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "COMPLETE_PENDING_INDEPENDENT_AUDIT",
+    "populations": {
+      "all_official": {
+        "events": 871,
+        "source_urls": 400,
+        "models": {
+          "full_s17": {
+            "correct": 879,
+            "predicted": 1825,
+            "gold": 2023,
+            "f1": 0.45686070686070684,
+            "ci95": [
+              0.4345251009481706,
+              0.4789999001619594
+            ]
+          },
+          "frozen_encoder_s17": {
+            "correct": 11,
+            "predicted": 113,
+            "gold": 2023,
+            "f1": 0.010299625468164793,
+            "ci95": [
+              0.0037931322470796157,
+              0.018627678115407064
+            ]
+          },
+          "roleblind_s17": {
+            "correct": 573,
+            "predicted": 2996,
+            "gold": 2023,
+            "f1": 0.228332337118948,
+            "ci95": [
+              0.2132283486853422,
+              0.24440281297741703
+            ]
+          },
+          "full_s29": {
+            "correct": 924,
+            "predicted": 2013,
+            "gold": 2023,
+            "f1": 0.4578790882061447,
+            "ci95": [
+              0.4347397710056202,
+              0.4806980944102436
+            ]
+          },
+          "frozen_encoder_s29": {
+            "correct": 15,
+            "predicted": 167,
+            "gold": 2023,
+            "f1": 0.0136986301369863,
+            "ci95": [
+              0.005633079185058976,
+              0.022959581834545547
+            ]
+          },
+          "roleblind_s29": {
+            "correct": 497,
+            "predicted": 2544,
+            "gold": 2023,
+            "f1": 0.21764834683599737,
+            "ci95": [
+              0.20089092935561972,
+              0.2354222622545319
+            ]
+          },
+          "full_s43": {
+            "correct": 856,
+            "predicted": 1764,
+            "gold": 2023,
+            "f1": 0.4520728809083707,
+            "ci95": [
+              0.42929375703843353,
+              0.47516464002327335
+            ]
+          },
+          "frozen_encoder_s43": {
+            "correct": 17,
+            "predicted": 159,
+            "gold": 2023,
+            "f1": 0.015582034830430797,
+            "ci95": [
+              0.007597135731907952,
+              0.024843745247726486
+            ]
+          },
+          "roleblind_s43": {
+            "correct": 509,
+            "predicted": 2478,
+            "gold": 2023,
+            "f1": 0.22617196178626972,
+            "ci95": [
+              0.21031743667154926,
+              0.2425150243855886
+            ]
+          }
+        },
+        "contrasts": {
+          "full_minus_roleblind_s17": {
+            "difference": 0.22852836974175886,
+            "ci95": [
+              0.20808766039824608,
+              0.2499490727989272
+            ]
+          },
+          "full_minus_roleblind_s29": {
+            "difference": 0.24023074137014733,
+            "ci95": [
+              0.21878929049306178,
+              0.2615698095113681
+            ]
+          },
+          "full_minus_roleblind_s43": {
+            "difference": 0.225900919122101,
+            "ci95": [
+              0.20520844786938708,
+              0.24569103836759504
+            ]
+          }
+        },
+        "three_fixed_seed_means": {
+          "full": {
+            "mean_f1": 0.4556042253250741,
+            "seed_range": [
+              0.4520728809083707,
+              0.4578790882061447
+            ],
+            "example_bootstrap_ci95": [
+              0.4340974452875905,
+              0.47696478796855907
+            ]
+          },
+          "roleblind": {
+            "mean_f1": 0.22405088191373837,
+            "seed_range": [
+              0.21764834683599737,
+              0.228332337118948
+            ],
+            "example_bootstrap_ci95": [
+              0.20913516143082547,
+              0.2396495843684031
+            ]
+          },
+          "frozen_encoder": {
+            "mean_f1": 0.013193430145193962,
+            "seed_range": [
+              0.010299625468164793,
+              0.015582034830430797
+            ],
+            "example_bootstrap_ci95": [
+              0.006286644322671923,
+              0.02175838768629803
+            ]
+          }
+        }
+      },
+      "overlap_excluded": {
+        "events": 834,
+        "source_urls": 381,
+        "models": {
+          "full_s17": {
+            "correct": 849,
+            "predicted": 1747,
+            "gold": 1924,
+            "f1": 0.462544265867611,
+            "ci95": [
+              0.44006405612306504,
+              0.4858060909834639
+            ]
+          },
+          "frozen_encoder_s17": {
+            "correct": 11,
+            "predicted": 110,
+            "gold": 1924,
+            "f1": 0.010816125860373648,
+            "ci95": [
+              0.004035769998222842,
+              0.019156139583197
+            ]
+          },
+          "roleblind_s17": {
+            "correct": 547,
+            "predicted": 2863,
+            "gold": 1924,
+            "f1": 0.22853561729684563,
+            "ci95": [
+              0.21327073273326133,
+              0.24479232865662884
+            ]
+          },
+          "full_s29": {
+            "correct": 891,
+            "predicted": 1926,
+            "gold": 1924,
+            "f1": 0.46285714285714286,
+            "ci95": [
+              0.4404078135063976,
+              0.4865467753274662
+            ]
+          },
+          "frozen_encoder_s29": {
+            "correct": 15,
+            "predicted": 164,
+            "gold": 1924,
+            "f1": 0.014367816091954023,
+            "ci95": [
+              0.006541219689168699,
+              0.023520625981137157
+            ]
+          },
+          "roleblind_s29": {
+            "correct": 482,
+            "predicted": 2455,
+            "gold": 1924,
+            "f1": 0.22014158483672072,
+            "ci95": [
+              0.20261198222943666,
+              0.2375235659324126
+            ]
+          },
+          "full_s43": {
+            "correct": 823,
+            "predicted": 1689,
+            "gold": 1924,
+            "f1": 0.4555770827567119,
+            "ci95": [
+              0.4324455185928227,
+              0.47963471849523337
+            ]
+          },
+          "frozen_encoder_s43": {
+            "correct": 17,
+            "predicted": 156,
+            "gold": 1924,
+            "f1": 0.016346153846153847,
+            "ci95": [
+              0.00824468729833384,
+              0.02597583811537299
+            ]
+          },
+          "roleblind_s43": {
+            "correct": 492,
+            "predicted": 2387,
+            "gold": 1924,
+            "f1": 0.22825330549756437,
+            "ci95": [
+              0.21133559886298917,
+              0.24542828089436866
+            ]
+          }
+        },
+        "contrasts": {
+          "full_minus_roleblind_s17": {
+            "difference": 0.23400864857076537,
+            "ci95": [
+              0.21212203835715623,
+              0.25650194481723254
+            ]
+          },
+          "full_minus_roleblind_s29": {
+            "difference": 0.24271555802042213,
+            "ci95": [
+              0.22119026552338134,
+              0.2650484278580253
+            ]
+          },
+          "full_minus_roleblind_s43": {
+            "difference": 0.2273237772591475,
+            "ci95": [
+              0.20567791480987355,
+              0.24877355942564544
+            ]
+          }
+        },
+        "three_fixed_seed_means": {
+          "full": {
+            "mean_f1": 0.46032616382715524,
+            "seed_range": [
+              0.4555770827567119,
+              0.46285714285714286
+            ],
+            "example_bootstrap_ci95": [
+              0.43983297561906737,
+              0.4818562894646309
+            ]
+          },
+          "roleblind": {
+            "mean_f1": 0.22564350254371024,
+            "seed_range": [
+              0.22014158483672072,
+              0.22853561729684563
+            ],
+            "example_bootstrap_ci95": [
+              0.21070521243922283,
+              0.24113478572948166
+            ]
+          },
+          "frozen_encoder": {
+            "mean_f1": 0.013843365266160507,
+            "seed_range": [
+              0.010816125860373648,
+              0.016346153846153847
+            ],
+            "example_bootstrap_ci95": [
+              0.00688403521368073,
+              0.022685580289723773
+            ]
+          }
+        }
+      }
+    },
+    "task_gates": {
+      "17": {
+        "full_f1_at_least_40": true,
+        "full_roleblind_gap_at_least_10": true
+      },
+      "29": {
+        "full_f1_at_least_40": true,
+        "full_roleblind_gap_at_least_10": true
+      },
+      "43": {
+        "full_f1_at_least_40": true,
+        "full_roleblind_gap_at_least_10": true
+      }
+    },
+    "task_all_seeds_pass": true,
+    "error_breakdown": {
+      "full_s17": {
+        "counts": {
+          "positive_exact_counter": 828,
+          "positive_partial_overlap": 280,
+          "positive_empty_miss": 458,
+          "null_false_positive": 267,
+          "null_correct": 1037,
+          "positive_other": 323,
+          "positive_only_other_role_gold": 68
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "frozen_encoder_s17": {
+        "counts": {
+          "positive_empty_miss": 1877,
+          "null_correct": 1271,
+          "null_false_positive": 33,
+          "positive_only_other_role_gold": 18,
+          "positive_exact_counter": 9,
+          "positive_other": 50,
+          "positive_partial_overlap": 3
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "roleblind_s17": {
+        "counts": {
+          "positive_partial_overlap": 233,
+          "positive_other": 448,
+          "null_false_positive": 1118,
+          "positive_exact_counter": 524,
+          "positive_only_other_role_gold": 616,
+          "null_correct": 186,
+          "positive_empty_miss": 136
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "full_s29": {
+        "counts": {
+          "positive_exact_counter": 874,
+          "positive_partial_overlap": 278,
+          "positive_empty_miss": 348,
+          "null_false_positive": 341,
+          "null_correct": 963,
+          "positive_other": 372,
+          "positive_only_other_role_gold": 85
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "frozen_encoder_s29": {
+        "counts": {
+          "positive_empty_miss": 1840,
+          "null_correct": 1254,
+          "null_false_positive": 50,
+          "positive_only_other_role_gold": 25,
+          "positive_exact_counter": 13,
+          "positive_other": 73,
+          "positive_partial_overlap": 6
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "roleblind_s29": {
+        "counts": {
+          "positive_exact_counter": 454,
+          "positive_only_other_role_gold": 528,
+          "null_false_positive": 897,
+          "positive_other": 389,
+          "positive_partial_overlap": 237,
+          "null_correct": 407,
+          "positive_empty_miss": 349
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "full_s43": {
+        "counts": {
+          "positive_exact_counter": 807,
+          "positive_partial_overlap": 258,
+          "positive_empty_miss": 496,
+          "null_correct": 1057,
+          "null_false_positive": 247,
+          "positive_only_other_role_gold": 87,
+          "positive_other": 309
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "frozen_encoder_s43": {
+        "counts": {
+          "positive_empty_miss": 1843,
+          "null_correct": 1259,
+          "null_false_positive": 45,
+          "positive_only_other_role_gold": 29,
+          "positive_exact_counter": 15,
+          "positive_other": 64,
+          "positive_partial_overlap": 6
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      },
+      "roleblind_s43": {
+        "counts": {
+          "positive_exact_counter": 468,
+          "positive_only_other_role_gold": 546,
+          "null_false_positive": 859,
+          "positive_other": 368,
+          "positive_partial_overlap": 199,
+          "null_correct": 445,
+          "positive_empty_miss": 376
+        },
+        "total_queries": 3261,
+        "rule": "Mutually exclusive in order: null correctness;positive exact Counter;empty miss;all predictions exact other-role gold with no target exact;no target exact but any partial overlap;other. Categories describe annotations and outputs,not internal causes."
+      }
+    },
+    "overlap_flagged_events": 37,
+    "bootstrap": "2000 original source URL cluster samples,seed1729,same draws across models. CI conditional on these3 trained models,not training-seed population.",
+    "selection_on_test": false
+  },
+  "editorial_omissions": []
+}

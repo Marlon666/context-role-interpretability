@@ -1,0 +1,84 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_transfer/causal_protocol.json",
+  "original_sha256": "ed422a0ac0b1cf626e68e2431d54293ea48acc64df603bb6f692c23463d22c4a",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "epitome-feature-transfer-causal-v1",
+    "primary_claim_order": "Primary empathy candidate is transfer_retain. transfer_main is a predeclared secondary candidate with the same reported tests,not a posthoc replacement chosen because its result is more favourable.",
+    "site": "Raw256-dimensional h,after itsReLU and BEFORE both main and fixed-pair branches. Main alone divides this h by its frozen per-dimension TRAIN RMS.",
+    "conditions": {
+      "baseline": "Use current h_theta(R,C).",
+      "gate0": "Replace raw h by0 for BOTH heads. Fixed pair logits then equal c0;main is its trained R-only path. This is not the independently trained continued-response-only arm.",
+      "random_norm_101": "Replace raw h by deterministic Gaussian direction seed101 scaled to its L2norm. This matches raw-hidden norm,not the intervention distance or the RMS-scaled main-branch norm.",
+      "random_norm_202": "Same fixed operation with independent direction202;both controls reported.",
+      "blind_context_mean": "For each recipient R,compute current h_theta(R,C_anchor_j) for the same8fixed TRAIN contexts used by fusion and average raw h inFP32. Retains R-dependent computation but removes current specimen C.",
+      "initial_h": "Replace raw h_theta(R,C) by frozen sourceh0(R,C) for the SAME input,keeping the current mainR/readout. Fixed old pair logits recover source function by construction;main-label effect measures what changing this feature map contributed under the current readout.",
+      "restore_original": "Substitute the captured current h unchanged;verify logits reproduce baseline.",
+      "baseline_replay": "Replay the unmodified forward and verify parameter/logit equality."
+    },
+    "anchors": "Same8TRAIN source-pair IDs ranked bySHA256('fusion_blind_context|'+pair_id),distinct groups,as frozen fusion manifest. Save IDs,visible-token hashes and per-anchor h. Their original truncated C bodies are fixed;no label/output-driven donor choice.",
+    "natural_donors": {
+      "rule": "Use pre-existing random/hard quartet partners for same-response,different-context direct forwards;no new donor selection.",
+      "routing_check": "Replacement by h_theta(R,C_donor) must reproduce the direct donor-context forward. Gate0 gives identical logits for both contexts at fixedR.",
+      "label_boundary": "Save donor output changes and pairing scores,but do not compute empathy correctness/loss using original gold on crossed pairs."
+    },
+    "measurement_scope": {
+      "source": "Before transfer,evaluate each fixed sourceMLP on TRAIN,DEV and exploratoryTEST to establish ability. SourceTEST does not select a source checkpoint or cancel unfavourable seeds.",
+      "empathy_arms": "response_only,transfer_main,transfer_retain:main human-label metrics on naturalDEV/TEST;all fixed interventions on naturalTEST. Fixed pair readout evaluated on both quartet policies,with baseline/gate0/blind/initial_h.",
+      "pairing_control": "Evaluate its MAIN output on correspondenceDEV/TEST and gate0/blind/initial_h controls. Its output has been trained for provenance;do not call its natural-label score empathyF1 or compare it as an empathy model.",
+      "no_route_pseudoevidence": "Initial main W_h0,gate0 fixed-response invariance and sourcepair recovery underinitial_h are engineered identities. Scientific evidence is learned output behaviour and main-label contrasts after training.",
+      "quartet_interventions": "Allarms save baseline andgate0 main_logits/pair_logits on BOTH DEV andTEST quartets. TEST additionally savesblind_context_mean andinitial_h. Bothsplit pairing-control gain andexactgate0 invariance are checked;never infer an unsaved output from only a desired algebraic identity.",
+      "train_function_drift": "Save source andfinal fixedpairhead raw outputs on allTRAIN quartets,plusDEV/TEST,without requiring a mainR forward. Recompute teacher TRAIN margin population std independently and use it for normalized margin-MSE drift."
+    },
+    "metrics": {
+      "natural": "Corpus macroF1 primary;accuracy,per-classF1,AUROC,true-labelCE,gold margin and correct-to-wrong/wrong-to-correct secondary.",
+      "causal_main": "For each condition,macroF1(actual)-macroF1(condition) and CE(condition)-CE(actual),on original human labels only. Positive means the actual feature route was beneficial in that comparison.",
+      "pairing": "Score=logit1-logit0;I=(s00-s10)-(s01-s11). Quartet accuracy=1[I>0]+.5*1[I=0];report exact ties,meanI,rowaccuracy,rowAUROC,rowCE separately. A high quartet score does not guarantee calibrated row decisions.",
+      "functional_drift": "Use the SAME frozen sourcepairhead to compareh0 andh_theta. Report quartet-accuracy change and normalized margin MSE on TRAIN/DEV/TEST. This is change of a specified predictive function,not proof that information has been erased.",
+      "retention_comparison": "transfer_retain minus transfer_main for original-label metrics and fixed-pair-function metrics. Report both,including tradeoffs;do not assume retention helps or that forgetting must occur.",
+      "lexical": "Existing TFIDF and learned lexical correspondence baselines remain visible. Sourcefunction quality is an operational manipulation check,not a claim to outperform lexical semantics."
+    },
+    "statistics": {
+      "bootstrap_draws": 5000,
+      "seed": 20261110,
+      "natural_unit": "Sourceconnected group. TEST has452rows/446groups;DEV451rows/446groups. Draw multinomial group counts,retain all rows and recompute macroF1 per draw.",
+      "quartet_unit": "Whole quartet within one policy:185DEV or193TEST. Random/hard are separate dependent analyses,never pooled as independent.",
+      "pairing": "Use identical resampling draws across source/final models,all3fixedseeds,arms,heads and conditions within a split/unit family. Compute nonlinear metrics perrun and paired differences drawwise.",
+      "fixed_seed_mean": "Mean of3fixed fitted runs,with data-bootstrap95percentCI. This is not an uncertainty estimate over all possible training seeds.",
+      "equivalence": "Paired95percentCI entirely inside[-.02,+.02] for macroF1;crossing0 or failing a superiority test is not equivalence.",
+      "multiplicity": "Primary and secondary candidates and conjunctive routes are fixed here;other contrasts are descriptive. No global familywise guarantee from the many reported intervals."
+    },
+    "prerequisites": {
+      "engineering": "Original tokens/splits unchanged;source17/scaler exactly reused;source29/43 fixedrecipe;mainstep0 matchesnativeRO logits;g1pair reproducessource;frozen foundation/pairhead/inputscale/mainRMS unchanged;all12final400runs locked;raw-h substitutions/norms/anchoraverages independently verified;gate0 invariance and restore/replay checked.",
+      "source_pair_ability": "For BOTH DEV andTEST and BOTH policies,the3fixed-run-mean source quartetaccuracy>=.75,CI lower>.50,and each seed>.50. Report rowCE/rowAUROC even if unfavourable.",
+      "pairing_control_capacity": "For BOTH DEV andTEST and BOTH policies,thepairing-control MAIN output3fixed-run-mean quartetaccuracy>=.75,CI lower>.50,eachseed>.50;gate0 gives exactchance/ties and baseline-minus-gate0gain>=.20 withCI lower>0. This rules out only the coarse claim that this zero-initialized head cannot learn to readh within the stated budget.",
+      "strong_response_baseline": "Continuedresponse_only fixed-run-mean TESTmacroF1>=.70,and newRO minus historical originalresponse_only F1pairedCI lower>=-.02. Historical files old_root/results/predictions_response_only_{seed}.csv aligned bypair/group/label. Also compare to its immediate fusionRO source. Failure to establish noninferiority is not proof of undertraining;CE is reported separately and may be worse.",
+      "retained_pair_ability": "For primarytransfer_retain,its SAMEfixedpairhead after training satisfies the source ability criteria on BOTH DEV/TEST and policies. This demonstrates retained ranking ability,not calibration or semantic understanding."
+    },
+    "research_routes_not_official_course_thresholds": {
+      "main_gain_f1": 0.02,
+      "main_equivalence_margin_f1": 0.02,
+      "maximum_seed_reversal_f1": -0.01,
+      "pairing_floor": 0.75,
+      "positive_context_use_primary": "Engineering,source_pair_ability,pairing_control_capacity andstrong_response_baseline pass. Primarytransfer_retain minuscontinuedRO TESTF1>=.02 withpairedCI lower>0,noindividualseed delta<-.01;actualC CE benefit overblind hasCI lower>0. Report retained_pair_ability and allcontrols. Supports useful instance-context features in this recipe,not broad semantic empathy.",
+      "positive_context_use_secondary": "Apply the SAME criterion totransfer_main,clearly labelled secondary. Do not silently replace the primary candidate if only this passes.",
+      "bounded_ability_use_dissociation_primary": "Engineering,source_pair_ability,pairing_control_capacity,strong_response_baseline andretained_pair_ability ALLpass. Fortransfer_retain,pairedTEST95percentCIs foractual-minus-gate0F1,actual-minus-blindF1,andtransfer_retain-minuscontinuedROF1 are ALLwithin[-.02,+.02]. Then support only that an operational pairing ability can be retained and read by this architecture without a practically detectable main-labelmacroF1benefit at2pointresolution. Report CE separately;do not say allcontextutilityiszero.",
+      "bounded_dissociation_secondary": "Report the samepaired contrasts fortransfer_main descriptively,including its finalfixedpairhead ability. There is no separate passgate or replacement-primary decision for this candidate.",
+      "retention_recipe_benefit": "Descriptive only:reporttransfer_retain-minustransfer_main pairedmain-label andfixedpairfunction effects withCIs. No separate successgate or chosenwinner. Even if preservation andF1 both improve,the comparison alone does not isolate preservation from other regularization effects.",
+      "functional_forgetting": "Descriptive secondary:sourcefixedpairhead accuracy or margins may change under maintraining. Do not require harm to happen. Restoringh0 necessarily restores its pairfunction;only its additional effect under the current MAINhead is informative about task tradeoff,not a unique deletion mechanism.",
+      "inconclusive": "If source/retained/pairing-control ability is weak,or equivalence intervals are too wide,do not label the null result a capability/use dissociation. If onlypairingorfunction-preservation improves but main-use evidence is absent and equivalence unestablished,this remains preparatory evidence.",
+      "course_recommendation": "A clearly supported primaryorsecondary route with audited execution can form a focused component-analysis course story,subject to honest scope and student-owned interpretation. Training count,codeaudit or localgate alone does not guarantee high marks. Existing methods are acceptable;newalgorithmnoveltyisnotclaimed."
+    },
+    "remaining_alternative_explanations": [
+      "Pairing-control uses correspondence targets and different textual sampling from natural-label training. Its success excludes gross head unreadability,not every empathy-specific optimization barrier or a global optimum.",
+      "StrongROwarmstart,400updates,frozenfoundationfeatures andthisbinarylabeltask bound the conclusion. A smallvalue ofW_h orF1null cannot universally show contexts are unnecessary.",
+      "h also containsR-only information. Gate0 may remove usefulresponsefeatures;actualC-versusblind is the keyinstance-context comparison. Randomraw-hnorm controls do not match the effect afterRMSscaling andcanbeoffmanifold.",
+      "The teacher is overconfident onDEV;normalizedlogitmatching retains its function,including mistakes. It does not calibrate confidence or validate semantic fit.",
+      "OldTEST is development-exposed. Any paper-level generalization needs a later frozen independent confirmation;these results stayexploratory.",
+      "A capability-use dissociation under thisarchitecture is not proof of fullhumanlikeunderstanding,absenceofinformationorlabelsbeingcontextfree."
+    ]
+  },
+  "editorial_omissions": []
+}

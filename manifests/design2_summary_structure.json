@@ -1,0 +1,27 @@
+{
+  "original_sha256": "975ec86e35a4a5d300d218a0608988f98dafeab1c79d9bc1b7247fb404f97d29",
+  "keys": [
+    "schema_version",
+    "analysis_status",
+    "protocol_version",
+    "scope",
+    "splits",
+    "phenomenon",
+    "mechanism",
+    "qv",
+    "global_scale",
+    "selectivity",
+    "bounded_stage_account",
+    "selective_stage_claim_tracks",
+    "prevention",
+    "prevention_overall",
+    "learning_curves",
+    "thresholds",
+    "training_seeds_pooled",
+    "test_selection_used",
+    "analysis_records",
+    "consumed_artifact_hashes",
+    "limitations"
+  ],
+  "note": "Large cached analysis is local; selected aggregate sections are exported separately."
+}

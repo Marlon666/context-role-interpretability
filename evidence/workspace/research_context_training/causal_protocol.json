@@ -1,0 +1,54 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_training/causal_protocol.json",
+  "original_sha256": "db59c84ea285c0afe7aab077e9c896a05bc51c7760bba9442d8895d84ffb3fca",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "version": "context-use-causal-v1-before-new-neural-results",
+    "primary_question": "Does explicit conversation-correspondence supervision change the usefulness of a specified context-source computation for the original Interpretations classification?",
+    "construct": "Primary gold is unchanged human EPITOME level2 versus0/1. Auxiliary gold is original conversation membership. These are different targets.",
+    "existing_evidence": "Earlier D1 isolated context-swap score changes, E4 found nonadditive interactions, and E3 failed broader perturbation selectivity. None demonstrated more correct semantic understanding. This study changes the training objective and evaluates actual-label utility alongside internal interventions.",
+    "prospective_status": "New neural models/results not yet run at freeze. Old test texts/results and new CPU lexical baseline scores are already observed; all conclusions remain exploratory on training-held-out examples, not a pristine confirmatory study.",
+    "fixed_mechanism": {
+      "site": "Last DistilBERT layer (zero-based5), attention.out_lin input, CLS position, all12heads. No head/layer search or test-dependent selection.",
+      "operation": "Reconstruct the actual attention-weighted value contribution from context-token positions to CLS, concatenate the12head contributions, and subtract that vector before the output projection. Keep attention normalization, other tokens, residual stream and output-projection bias unchanged.",
+      "controls": [
+        "Subtract the response-source vector scaled to the same intervention norm",
+        "Subtract two deterministic random vectors with the same intervention norm (seeds101,202)",
+        "Subtract then add the context contribution with measured floating-point drift",
+        "Restore the cached original input exactly",
+        "Remove hooks and replay baseline"
+      ],
+      "applied_to": "Every original human-labelled test pair, all3 initial models and all9 trained models; both output heads saved separately.",
+      "engineering": "Reconstructed all-source preprojection CLS must match the actual vector within atol2e-5,rtol2e-5; masks and structural separators verified; exact cached-input restoration and hook removal must reproduce logits. Initial/final weights unchanged during evaluation.",
+      "limit": "Context-position values in layer5 already mix information from both text segments. This is a position-defined computational channel, not pure context semantics. Failure to affect output does not establish that context is unused elsewhere. Ablation can cause off-distribution internal states, so matched controls and restricted claims are mandatory."
+    },
+    "metrics": {
+      "natural": "MacroF1 primary, accuracy/AUROC/per-classF1 secondary, only on original labelled pairs.",
+      "mechanism_primary": "Mean cross-entropy loss increase after intervention (ablatedCE-cleanCE) on true human labels; positive means the removed channel was helpful under this intervention. Also report macroF1(clean)-macroF1(ablated), accuracy loss, correct-to-wrong and wrong-to-correct counts, and signed gold-logit margin decrease.",
+      "training_contrast": "true_correspondence minus main_only and minus shuffled_correspondence, separately. Always include initial checkpoint and old response-only natural-label baseline.",
+      "specificity": "Within each model, context-ablation CE cost minus mean random-ablation CE cost; separately context cost minus response-normmatched cost. Compare each specificity contrast between true-correspondence and main-only (difference-of-differences). Do not choose whichever control is favourable.",
+      "auxiliary": "Report quartet assignment accuracy and AUROC for random/hard separately, compared with TFIDF, learned lexical interaction and frozen neural readout. Empathy-head quartet interaction is a descriptive dependency metric, not empathy accuracy.",
+      "gradient_diagnostics": "Main/aux loss gradients at fixed layer0q,layer5q,andpreclassifier weights, steps1/100/200/300/400. Norm and cosine are descriptive training-interference evidence, not causal proof by themselves."
+    },
+    "statistics": {
+      "bootstrap_draws": 5000,
+      "seed": 20261105,
+      "natural_unit": "Original source connected component, keeping all rows and all models/interventions paired; recompute nonlinear macroF1 for each resample.",
+      "quartet_unit": "One complete quartet within each policy; retain all4cells and all model outputs. Policies reuse sources and are not pooled as independent observations.",
+      "seed_summary": "Each of the3training seeds separately plus mean of the3fixed-run effects. The latter bootstraps data groups, not a claim to estimate the population of possible training seeds.",
+      "confidence": "95percent intervals for predeclared contrasts; many diagnostics remain exploratory. Do not interpret a wide interval or null as equivalence."
+    },
+    "research_milestones_not_official_course_thresholds": {
+      "useful_improvement": "Mean trueaux-minus-main-only macroF1>=0.02 and paired data-bootstrap lower>0; no seed delta<-0.01. Trueaux must also improve over shuffledaux, not merely outperform a damaged random-label model. Comparison with response-only is reported even if unfavourable.",
+      "mechanistic_improvement_support": "In addition to useful_improvement, trueaux context-removal increases true-label CE and its context-specific CE-cost increment over main-only has CI lower>0 against BOTH random-norm and response-norm controls. Otherwise no claim that the improved performance depends selectively on this measured channel.",
+      "informative_failure_route": "A genuine auxiliary-learning gain accompanied by main-task harm can still motivate the project if removing the specified context channel measurably rescues human-label performance more than both matched controls, across seeds. This supports an operation-specific interference explanation, not a successful fix. Merely failing to improve F1 is not enough.",
+      "readout_only": "Auxiliary/probe improvements without new empathy-head utility or mechanism evidence are insufficient to recommend a strong final project under the user's requirement.",
+      "lexical_limit": "TFIDF baseline already reaches82.12percent(random)and84.20percent(hard)on the oldtestquartets. Exceeding chance or80percent is not evidence of semantic understanding. Even outperforming TFIDF does not substitute for independently labelled context suitability.",
+      "governance": "These are conservative local planning criteria; CS230 has no official numeric accuracy/F1 threshold. Student interpretation, real significance, literature comparison, code and required report/presentation remain necessary."
+    },
+    "next_month_validation": "A small independently judged same-response/context-fit set is needed before claims of more appropriate contextual empathy. It is not available or completed in this automatic study. No current swapped pair receives an invented empathy label."
+  },
+  "editorial_omissions": []
+}

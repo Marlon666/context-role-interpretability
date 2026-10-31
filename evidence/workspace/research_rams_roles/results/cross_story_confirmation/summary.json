@@ -1,0 +1,113 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/summary.json",
+  "original_sha256": "5bb1c44cd0c0988ca3c89de81b56499b5ffbbf3c80e644a03a7b99a8cad71399",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "THREE_SEED_TEST_SUMMARY_PENDING_INDEPENDENT_AUDIT",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "confirmed_across_three_seeds": true,
+    "per_seed_decisions": {
+      "17": {
+        "passed": true,
+        "gates": {
+          "support_directions": true,
+          "support_recipient_urls": true,
+          "same_role_A_retention": true,
+          "B_gain_vs_same": true,
+          "B_gain_vs_random": true,
+          "all_role_margin_CI_positive": true,
+          "all_specificity_margin_CI_positive": true,
+          "both_B_gain_vs_random_CI_positive": true
+        }
+      },
+      "29": {
+        "passed": true,
+        "gates": {
+          "support_directions": true,
+          "support_recipient_urls": true,
+          "same_role_A_retention": true,
+          "B_gain_vs_same": true,
+          "B_gain_vs_random": true,
+          "all_role_margin_CI_positive": true,
+          "all_specificity_margin_CI_positive": true,
+          "both_B_gain_vs_random_CI_positive": true
+        }
+      },
+      "43": {
+        "passed": true,
+        "gates": {
+          "support_directions": true,
+          "support_recipient_urls": true,
+          "same_role_A_retention": true,
+          "B_gain_vs_same": true,
+          "B_gain_vs_random": true,
+          "all_role_margin_CI_positive": true,
+          "all_specificity_margin_CI_positive": true,
+          "both_B_gain_vs_random_CI_positive": true
+        }
+      }
+    },
+    "sensitivity_all_seeds_pass": true,
+    "per_seed_sensitivity": {
+      "17": {
+        "passed": true,
+        "gates": {
+          "support_directions": true,
+          "support_recipient_urls": true,
+          "same_role_A_retention": true,
+          "B_gain_vs_same": true,
+          "B_gain_vs_random": true,
+          "all_role_margin_CI_positive": true,
+          "all_specificity_margin_CI_positive": true,
+          "both_B_gain_vs_random_CI_positive": true
+        }
+      },
+      "29": {
+        "passed": true,
+        "gates": {
+          "support_directions": true,
+          "support_recipient_urls": true,
+          "same_role_A_retention": true,
+          "B_gain_vs_same": true,
+          "B_gain_vs_random": true,
+          "all_role_margin_CI_positive": true,
+          "all_specificity_margin_CI_positive": true,
+          "both_B_gain_vs_random_CI_positive": true
+        }
+      },
+      "43": {
+        "passed": true,
+        "gates": {
+          "support_directions": true,
+          "support_recipient_urls": true,
+          "same_role_A_retention": true,
+          "B_gain_vs_same": true,
+          "B_gain_vs_random": true,
+          "all_role_margin_CI_positive": true,
+          "all_specificity_margin_CI_positive": true,
+          "both_B_gain_vs_random_CI_positive": true
+        }
+      }
+    },
+    "result_hashes": {
+      "17": "983630a30dc51b4741395f7e2344cb49afd5515c3c10c93a5842e38560c417bb",
+      "29": "0cd3bd603a6b75b6ced15907aa6adcf4befd9e134603311675c6d56a2bceddba",
+      "43": "0bd9cff42cd2d6976e126591e7e65f3284bc09364c393da16969719521c9db83"
+    },
+    "limitations": [
+      "TRAIN donor stories were seen in training; conditional recipient-source intervals do not establish unseen-donor generalization.",
+      "Opposite answer order controls a position-related explanation but does not exclude role-word identity, answer-type, named-entity-type or event-schema shortcuts.",
+      "Whole query-state replacement mixes features and can create incompatible activation combinations; success does not isolate a unique abstract role variable and failure does not prove no role representation.",
+      "Given gold event trigger/type and selected local windows are narrower than end-to-end event extraction.",
+      "Interchange interventions, EAE causal debiasing and role-representation analysis already exist; contribution is controlled empirical analysis, not a first causal method or guaranteed publication."
+    ],
+    "full_task_competence_reported_separately": true
+  },
+  "editorial_omissions": []
+}

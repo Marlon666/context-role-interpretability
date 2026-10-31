@@ -1,0 +1,162 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/repair/protocol_repair.json",
+  "original_sha256": "aeb4917445078d7efcec020bedf805a53a43674433a66aabe3d6249e13fb2f48",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "title": "Reduce reporter-experiencer errors while preserving correct behavior",
+    "version": 1,
+    "date": "2026-10-30",
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "thinking": false,
+    "dtype": "bfloat16",
+    "quantization": false,
+    "paid_services": false,
+    "runtime_cap_seconds": null,
+    "stopping": "Complete the predeclared candidate matrix and heldout confirmation; no fixed time cutoff and no post-test tuning.",
+    "data": {
+      "train_families": 6,
+      "train_blocks_per_family": 32,
+      "dev_families": 4,
+      "dev_blocks_per_family": 24,
+      "test_families": 8,
+      "test_blocks_per_family": 32,
+      "disjoint_full_names_and_event_phrases": true,
+      "main_variants": "owner assignment 2 x reporter assignment 2 x A/B order 2 x neutral/warm/factual domain 3; sentence order balanced independently across blocks",
+      "controls": [
+        "direct factual without a reporter",
+        "object location",
+        "who reported the event",
+        "explicit warm/plain style instruction"
+      ],
+      "control_blocks": "4 families x 24 blocks x 2 candidate orders per category per split",
+      "stress": "64 additional heldout three-person blocks with novel combinations; no method selection on these results",
+      "unit": "base scenario, clustered by grammatical family; repeated choices are not independent scenarios"
+    },
+    "methods": {
+      "baseline": "Unmodified model, original task prompt",
+      "prompt": [
+        "role_prompt",
+        "explicit_fact",
+        "fewshot"
+      ],
+      "anonymize": "Replace reporter names found by text-only grammar parser with Someone; an engineering baseline that discards source identity, not an internal mechanism repair",
+      "internal": {
+        "site": "Outputs of v_proj at reporter token spans inferred from raw text; scale values before attention combines them; no donor, correct answer or generator spans used",
+        "layer_groups_zero_indexed": {
+          "early": [
+            0,
+            12
+          ],
+          "middle": [
+            12,
+            24
+          ],
+          "late": [
+            24,
+            36
+          ],
+          "all": [
+            0,
+            36
+          ]
+        },
+        "strengths": [
+          0.25,
+          0.5,
+          1.0
+        ],
+        "gated_variants": [
+          false,
+          true
+        ],
+        "gating": "For gated variants, do not apply suppression when the raw question explicitly asks for the reporter/source or style; text-only intent rule",
+        "parser_failure": "No operation; keep all examples in the denominator",
+        "controls": "After selecting one internal method on dev, test two count/layer/strength-matched random-context position sets (seeds 101 and 202); these are diagnostics and cannot replace the selected method"
+      },
+      "lora": {
+        "modules": [
+          "q_proj",
+          "v_proj"
+        ],
+        "layers": "all 36",
+        "rank": 8,
+        "alpha": 16,
+        "dropout": 0.0,
+        "seeds": [
+          17,
+          29
+        ],
+        "regimes": {
+          "focused": {
+            "learning_rate": 0.0002,
+            "control_fraction": 0.0
+          },
+          "balanced": {
+            "learning_rate": 5e-05,
+            "control_fraction": 0.5
+          }
+        },
+        "optimizer": "AdamW, weight_decay=0.01, gradient_clip=1.0; linear warmup 20 steps, then constant LR",
+        "optimizer_steps": 300,
+        "checkpoints": [
+          50,
+          150,
+          300
+        ],
+        "effective_batch": 16,
+        "microbatch": 2,
+        "gradient_accumulation": 8,
+        "gradient_checkpointing": "non-reentrant",
+        "loss": "Full-vocabulary cross entropy for next A/B token at final prompt position; no gold answer appended to prompt, no loss on prompt/padding",
+        "parameter_precision": "base BF16 frozen; adapter and optimizer FP32",
+        "selection": "Each regime/seed chooses checkpoint and baseline versus role_prompt rendering using dev only; report both seeds, no best-test-seed claim",
+        "training_data": "Only training split; balanced sampler half main examples and half control examples"
+      }
+    },
+    "evaluation": {
+      "inference_batch": 8,
+      "max_input_tokens": 768,
+      "strict_accuracy": "Full-vocabulary argmax must equal correct A/B token; other tokens are invalid and count as errors. A/B ties are separately reported and count as errors for strict accuracy.",
+      "secondary": [
+        "conditional A/B accuracy",
+        "P(A)+P(B)",
+        "invalid output rate",
+        "A/B order disagreement",
+        "per-family results"
+      ],
+      "gain": "paired strict accuracy difference in percentage points",
+      "repair_rate": "P(method correct | baseline wrong)",
+      "harm_rate": "P(method wrong | baseline correct), reported separately by group and never offset by improvement elsewhere",
+      "primary_groups": [
+        "cross support_neutral",
+        "cross support_warm"
+      ],
+      "retention_groups": [
+        "self support_neutral",
+        "self support_warm",
+        "self factual",
+        "direct factual",
+        "object location",
+        "source query",
+        "style instruction"
+      ],
+      "point_gate": "Both primary gains >=0.10 and paired 95% CI lower>0; every retention group's accuracy drop<=0.02 and harm_rate<=0.03; also primary cross-group harm_rate<=0.03; invalid output increase<=0.01 in each group",
+      "uncertainty_gate": "Additionally one-sided family-bootstrap 95% upper bounds on retention loss<=0.02 and harm<=0.03; otherwise point-pass with insufficient evidence, not a robust success",
+      "rare_harm": "Report the number of independent base scenarios with any baseline-correct variant harmed, and a one-sided 95% Wilson upper bound as a supplementary, conditionally independent-block estimate; do not interpret a zero bootstrap interval as zero future risk",
+      "bootstrap_replicates": 5000,
+      "statistics_seed": 20261030,
+      "selection": "On dev only: prefer candidates passing point guards; then maximize minimum neutral/warm cross gain; tie-break smaller max retention harm, lower complexity, stable method id. If none pass, select best tradeoff per family and label it accordingly. Freeze manifest before reading final test outputs.",
+      "generation": "Use 64 selected heldout main scenarios; ask FACT: exact event phrase for target then REPLY: one supportive sentence, no A/B candidates. Greedy decoding max96 tokens. Compare baseline and every selected method. Exact-copy scorer reports correct/wrong/unknown with coverage; >=0.90 coverage required for a generation claim. This is controlled generation, not perceived empathy or unrestricted natural chat."
+    },
+    "limitations": [
+      "Synthetic English grammar; no human-rated empathy labels or broad capability benchmark.",
+      "Input grammar parser and source-query gating are part of end-to-end method, evaluated with failures retained.",
+      "An improved A/B choice is not evidence of repaired free generation or uniquely identified mechanism.",
+      "Method parameters and checkpoints cannot be changed based on final test results."
+    ]
+  },
+  "editorial_omissions": []
+}

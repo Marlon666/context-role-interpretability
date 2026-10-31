@@ -1,0 +1,170 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/independent_course_topic_review.json",
+  "original_sha256": "93ab12f7a73d2913248453b14d57ef3bd4487d1c1460862cd6f3d2b7aa83c93f",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "INTERNAL_INDEPENDENT_SCIENTIFIC_REVIEW_NOT_TEACHER_EVALUATION",
+    "reviewer_scope": "Internal child reviewer, separate from the brief and production runner authors. Reviews the scientific argument using already audited training, native/cross-story TEST and post-hoc error-reproduction results. No new model or full-statistics run. This is research assistance, not a submission-ready student report or a prediction of grades.",
+    "reviewed_draft": "build_course_brief.py, four-page research-assistance brief; brief_inputs.json still marked DRAFT_PENDING_NEW_DEV_CONTROL. No lexical N/P/R result is assumed.",
+    "decision": {
+      "continue_for_two_people_one_month": true,
+      "course_project_substance": "Yes: a defensible trained deep-learning application with controlled internal-component analysis already exists. It is materially different from the earlier prompt-only or ad-hoc-neuron attempts.",
+      "interpretability": "Yes, at a limited causal-behavior level. Replacing selected native hidden states changes the extractor's subsequent output in a controlled and reproducible way. This is stronger than reading attention weights or a probe correlation.",
+      "not_yet_established": "A dedicated abstract role variable, a unique/minimal circuit, semantic understanding independent of role words, a causal explanation of cross-sentence errors, or an accuracy-improvement method.",
+      "quality_outlook": "A credible course-project foundation, with an interesting bounded question. High-grade potential remains conditional on a discriminating follow-up and the students' own clear analysis. Algorithmic novelty is low and current empirical novelty is modest; publication readiness is not established.",
+      "preferred_scope": "Study when an internal role-question state reproduces the recipient model's ordinary role-conditioned behavior, including its mistakes, and whether that behavior generalizes beyond the original role wording. Keep one main question rather than adding unrelated methods until one scores well."
+    },
+    "basis_for_judgment": [
+      {
+        "aspect": "Substantive deep learning",
+        "evidence": "Full encoder and span-head optimization with an explicit permutation-invariant endpoint loss; complete real TRAIN/DEV/TEST data; matched-budget full, roleblind and frozen-encoder training across three seeds; DEV-only model/threshold choices.",
+        "meaning": "This meets the structural distinction between a trained deep-learning project and simply prompting an existing LLM. Baseline weakness and moderate accuracy should still be discussed."
+      },
+      {
+        "aspect": "Real problem and evaluation",
+        "evidence": "RAMS human-labelled event arguments, complete exact Counter scoring, and full TEST F1 approximately45.2–45.8 for full models versus21.8–22.8 for roleblind.",
+        "meaning": "There is a real supervised task and measurable capability, but no competitive SOTA or human-understanding claim follows. Gold event triggers/types and local pair eligibility narrow the scope."
+      },
+      {
+        "aspect": "Causal explanatory content",
+        "evidence": "Fixed-layer query-state interchange, same-donor same-role controls, equal-increment random controls, opposite answer order, fixed recipient targets and separate natural-correct coverage.",
+        "meaning": "These isolate the effect of this particular whole-state replacement on answer behavior. They do not establish that the state is semantically pure, necessary, minimal or uniquely located."
+      },
+      {
+        "aspect": "Most useful current insight",
+        "evidence": "Cross-story TEST interventions reproduce89.4–92.7percent of the recipient natural-B nonempty errors, while repairing only2.3–3.6percent of those cases. Empty outputs and overlap/boundary errors are reported separately.",
+        "meaning": "The large intervention success principally reflects faithful emulation of the recipient model's role-B behavior. Behavioral fidelity and correctness must be treated as different outcomes. Specific nonempty error reproduction is not explained solely by matching empty outputs."
+      },
+      {
+        "aspect": "Remaining explanatory ambiguity",
+        "evidence": "Donors and recipients still use the same canonical role words and event schema. Whole query states can carry lexical question identity, answer-type priors and other features.",
+        "meaning": "Transfer across different stories and opposite answer order is informative but does not distinguish lexical task selection from role semantics. Pending N/P/R controls address donor-story dependence, not all semantic-generalization alternatives."
+      }
+    ],
+    "specific_draft_edits_recommended": [
+      {
+        "location": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+        "problem": "The label can imply that a semantic role feature has already been isolated.",
+        "replacement": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]"
+      },
+      {
+        "location": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+        "problem": "The intervention supports causal influence on answer choice, not identification of a dedicated semantic variable.",
+        "replacement": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]"
+      },
+      {
+        "location": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+        "problem": "Readers may mistake this for copying the donor story's answer or for a correctness improvement.",
+        "replacement": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]"
+      },
+      {
+        "location": "Page4 same/cross-sentence recall50.4/13.1",
+        "problem": "The numbers are accurate for the complete TEST gold-link population, but differ from the paired-intervention cohort used immediately before them.",
+        "replacement": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]"
+      },
+      {
+        "location": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+        "problem": "This is a material change in task, dataset and evaluation, although interpretability/context use remains the conceptual connection.",
+        "replacement": "Describe it transparently as changing the application task under the original interpretability interest, and keep the eventual final topic consistent with the milestone. Do not claim the empathy proposal's empirical objective was validated."
+      },
+      {
+        "location": "Page2 CS230 compliance and Page4 publication conditions",
+        "problem": "Course eligibility is not a grading verdict, and the suggested expansion package is not a universal publication requirement.",
+        "replacement": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]"
+      },
+      {
+        "location": "Page4 mandatory week4 BERT-base replication",
+        "problem": "A second model can replicate an ambiguous role-word effect without resolving the central question, while consuming student analysis time.",
+        "replacement": "Make BERT-base optional after the one main semantic-versus-wording experiment has been interpreted; do not commit to it as a required fourth-week result."
+      }
+    ],
+    "single_most_necessary_new_followup": {
+      "name": "Unseen role-wording generalization with controlled training",
+      "question": "Does a role-equivalent but differently worded query preserve the task behavior and internal transfer, or is the effect tied to the original canonical role words?",
+      "relation_to_pending_lexical_control": "Finish and interpret the already-running N/P/R control first. A prefix-only or role-only donor succeeding would show that donor-story content is unnecessary for this intervention; it would not by itself prove either abstract semantics or an absence of semantics. Do not assume its result here.",
+      "minimal_design": [
+        "Retain RAMS, the current extractor and complete task scoring. Fix a small set of ontology-grounded, semantically equivalent question formulations before evaluation; avoid reusing the exact canonical role word in every formulation.",
+        "Train the original-wording model and a wording-augmented model from the same pretrained weights with matched optimizer updates and example exposure. Hold out both recipient news sources and question formulations for the new comparison; do not tune on the already-inspected TEST outputs.",
+        "Require ordinary extraction competence on the new formulations before interpreting causal failure. Then apply the same paired-state controls and separate correct-answer transfer from nonempty-error reproduction. Predetermine token-site alignment or a length-matched eligibility rule and report resulting coverage.",
+        "Use a limited, explicitly labelled subset of similar participant roles where feasible so that simply choosing person versus location is less useful. This is a restriction of the one wording-generalization experiment, not a claim that every semantic shortcut is eliminated."
+      ],
+      "discriminating_outcomes": {
+        "supports_a_broader_question": "The effect survives unseen equivalent formulations with adequate natural-task competence and remains stronger than same-role/random controls; wording augmentation improves held-out wording performance without materially degrading the original task.",
+        "bounded_negative_result": "Performance or transfer depends strongly on canonical wording; report a lexical task-selection mechanism and its generalization limit instead of relabelling it abstract understanding.",
+        "inconclusive": "Natural extraction on the new wording is too poor, or coverage is too small. This cannot establish absence of role representation."
+      },
+      "one_month_feasibility": "Feasible on the existing5090 because the data, task training and intervention pipeline already work. The scarce resource is defining a clean test and understanding the result, not acquiring a larger GPU. Avoid expanding simultaneously to a generative model, a new dataset and a new attribution method."
+    },
+    "student_ownership_and_division": {
+      "CS_student": "Own and explain the training objective, span decoding, controlled training comparison and at least one independent intervention reproduction.",
+      "sociology_student": "Own the measurement question: which role formulations are equivalent, which errors are boundary/annotation versus role mistakes, and which subgroup comparison actually tests the proposed explanation. Independently reproduce one source-clustered analysis and argue against overinterpretation.",
+      "both": "Develop and write their own core analysis and conclusions, explain the method during presentation, and document contributions. This internal AI review is research assistance, not material to copy as the course's original analysis."
+    },
+    "official_course_sources_checked": [
+      {
+        "url": "https://cs230.stanford.edu/project/",
+        "checked_date": "2026-10-31",
+        "relevance": "Requires substantive deep-learning training; allows replication extended by application/component analysis; evaluates technical quality, significance, novelty and clarity. Final report topic must match the milestone. These criteria do not guarantee a grade for this project."
+      },
+      {
+        "url": "https://cs230.stanford.edu/#ai-policy",
+        "checked_date": "2026-10-31",
+        "relevance": "Allows coding/research/technical assistance; students retain responsibility for their core analysis, interpretation and original conclusions, and disclose AI assistance."
+      }
+    ],
+    "limits_of_this_review": [
+      "Internal independent scientific judgment, not an assessment by CS230 staff or an outside peer reviewer.",
+      "No significance claim is inferred from the number of implementation checks. Those checks support trust in the measurements, not the novelty or importance of the question.",
+      "No lexical N/P/R output was read or assumed for this judgment.",
+      "Strict RAMS span errors are errors under the annotation/evaluation convention; they should not automatically be described as failures to understand a real-world person."
+    ],
+    "reviewed_snapshot_sha256": {
+      "build_course_brief.py": "2f9e7cdf81a1e4ab14f42782077d0ea2cada379eaa4a84ec70cfa732f7b83409",
+      "results\\brief_inputs.json": "7939c749e81da426d9e2f44b3836461e3d13c3b18f7bcec2145528257ec59641",
+      "results\\causal_confirmation\\independent_verification.json": "1cd10f29fd3b8012751328ca308034ce980354ca2aa49d9394c6398043f3d40c",
+      "results\\confirmation_test\\independent_selection_scorer_review.json": "6b91e533cf03ef6136662355291b4dcada84b66d62d556f7c5d185688035dc00",
+      "results\\wrong_answer_analysis\\concise_summary.json": "a0a63bc27a276646e0534e9b12105acdbb5d39fba8acc16ebfcb060a54750dd5"
+    },
+    "timestamp_utc": "2026-10-31T09:48:00.653888+00:00"
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.specific_draft_edits_recommended[0].location",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[0].replacement",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[1].location",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[1].replacement",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[2].location",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[2].replacement",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[3].replacement",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[4].location",
+      "reason": "non-English narrative replaced; see English research history"
+    },
+    {
+      "pointer": "$.specific_draft_edits_recommended[5].replacement",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_reverse_screen/results/verification_gate.json",
+  "original_sha256": "2fab400600fa76bea7a6cef151168d77e1318dd9b4d2e59fd6a310f81058a3db",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "scope": "same-author raw score and frozen gate recalculation; not independent peer review",
+    "checks": 66260,
+    "failures": [],
+    "input_sha256": {
+      "${WORKSPACE}\\research_reverse_screen\\results\\summary.json": "f6968b6fc4f23e58c8fe2e38fe1a54d0cf0d05ef7fb5dc57059b864c37f275f3",
+      "${WORKSPACE}\\research_reverse_screen\\protocol.json": "71a11c385a88eafcd1edd021f6dfe920db7c9aed0943885f4b2ebd60795efe28",
+      "${WORKSPACE}\\research_reverse_screen\\data\\rows.jsonl": "ba67b47c0da589145d5ccf119422157f6ba9841816958f75d8e043cd2790a838",
+      "${WORKSPACE}\\research_reverse_screen\\screen_manifest.json": "e2a1f53c787e2dbb31c7ad87870287478aed69ae47436f57d7dce8aebe29c68c",
+      "${WORKSPACE}\\research_design2\\data\\dev.jsonl": "be7dd3d5c1b797e86bbba494b4da284da1f096151099eb14ab93f53197b85a14",
+      "${WORKSPACE}\\research_design2\\engine.py": "e8378bfbe39e3bb9a6fb48144fae2d9dec12c17fc488d03dbbe5e4f436be5e70",
+      "${WORKSPACE}\\research_design2\\protocol.json": "b70cf9faeba6b1b1beff719e3839d0142f78bb7ea429ef56afa80bd5e0d8e2d1",
+      "${WORKSPACE}\\research_design2\\results\\final_checkpoint_manifest.json": "6e5045f5295bf9b0472982847e7e78b0c1273c3debf65ff0cd11dce7742aba44",
+      "${WORKSPACE}\\research_reverse_screen\\results\\base.predictions.jsonl": "95a42f482f1b4ebd89ec85b1ffda223cbc0d7fa86a17b73527f0e393d9d33d7f",
+      "${WORKSPACE}\\research_reverse_screen\\results\\base.summary.json": "f15af7bee2f6f24508f61c1e354c5461b80f2b7514eaa6215d626cb6368e95b8",
+      "${WORKSPACE}\\research_reverse_screen\\results\\main_only_s17.predictions.jsonl": "0b937f0af8f200cbab7a90d8286e454e2d929cb5aa5b00ef7b4664c80aabf28d",
+      "${WORKSPACE}\\research_reverse_screen\\results\\main_only_s17.summary.json": "ad79c1df813c0beda66d239c651c66c73ea407e7607194f529aa56787139afba",
+      "${WORKSPACE}\\research_reverse_screen\\results\\main_only_s29.predictions.jsonl": "a981b91386a3bc575aa7babcfe486ba153a84d677d0120504a55516339aaa853",
+      "${WORKSPACE}\\research_reverse_screen\\results\\main_only_s29.summary.json": "95b8856e468ed5351cbf2d390dd9e0f014fc58806313c38512ed3b51b70aa386",
+      "${WORKSPACE}\\research_reverse_screen\\results\\source_s17.predictions.jsonl": "dedb0698cfc6c397f282161ac22bbfdec371c7d49b83a46aa8884523218ece0c",
+      "${WORKSPACE}\\research_reverse_screen\\results\\source_s17.summary.json": "b57f0b73babba3c7894a5c70867e7b9593218d098caa4aa60f17d513e6dffce7",
+      "${WORKSPACE}\\research_reverse_screen\\results\\source_s29.predictions.jsonl": "33073f370701054e3b6cae7794e4ee374e7d09b37cbdd352f3cd712cbb6b84eb",
+      "${WORKSPACE}\\research_reverse_screen\\results\\source_s29.summary.json": "84aef999c6ecabdd33bd5c03dde4280596e30e4dab7e1b93997d9f610f2474fc",
+      "${WORKSPACE}\\research_reverse_screen\\results\\base_replay.jsonl": "95a42f482f1b4ebd89ec85b1ffda223cbc0d7fa86a17b73527f0e393d9d33d7f"
+    },
+    "verifier_sha256": "52af81cae24e0aed81e20ff5e481c6c6f6d0d0bb9dac87eaef26e6e0d54bd7b6",
+    "derived": {
+      "accuracies": {
+        "base": {
+          "person_to_experience": {
+            "correct": 741,
+            "total": 972,
+            "accuracy": 0.7623456790123457
+          },
+          "person_to_report": {
+            "correct": 703,
+            "total": 972,
+            "accuracy": 0.7232510288065843
+          },
+          "event_to_experiencer": {
+            "correct": 900,
+            "total": 972,
+            "accuracy": 0.9259259259259259
+          },
+          "event_to_reporter": {
+            "correct": 705,
+            "total": 972,
+            "accuracy": 0.7253086419753086
+          }
+        },
+        "main_only_s17": {
+          "person_to_experience": {
+            "correct": 971,
+            "total": 972,
+            "accuracy": 0.9989711934156379
+          },
+          "person_to_report": {
+            "correct": 331,
+            "total": 972,
+            "accuracy": 0.3405349794238683
+          },
+          "event_to_experiencer": {
+            "correct": 972,
+            "total": 972,
+            "accuracy": 1.0
+          },
+          "event_to_reporter": {
+            "correct": 334,
+            "total": 972,
+            "accuracy": 0.3436213991769547
+          }
+        },
+        "main_only_s29": {
+          "person_to_experience": {
+            "correct": 972,
+            "total": 972,
+            "accuracy": 1.0
+          },
+          "person_to_report": {
+            "correct": 335,
+            "total": 972,
+            "accuracy": 0.3446502057613169
+          },
+          "event_to_experiencer": {
+            "correct": 972,
+            "total": 972,
+            "accuracy": 1.0
+          },
+          "event_to_reporter": {
+            "correct": 346,
+            "total": 972,
+            "accuracy": 0.3559670781893004
+          }
+        },
+        "source_s17": {
+          "person_to_experience": {
+            "correct": 949,
+            "total": 972,
+            "accuracy": 0.9763374485596708
+          },
+          "person_to_report": {
+            "correct": 968,
+            "total": 972,
+            "accuracy": 0.9958847736625515
+          },
+          "event_to_experiencer": {
+            "correct": 971,
+            "total": 972,
+            "accuracy": 0.9989711934156379
+          },
+          "event_to_reporter": {
+            "correct": 952,
+            "total": 972,
+            "accuracy": 0.9794238683127572
+          }
+        },
+        "source_s29": {
+          "person_to_experience": {
+            "correct": 955,
+            "total": 972,
+            "accuracy": 0.9825102880658436
+          },
+          "person_to_report": {
+            "correct": 963,
+            "total": 972,
+            "accuracy": 0.9907407407407407
+          },
+          "event_to_experiencer": {
+            "correct": 970,
+            "total": 972,
+            "accuracy": 0.9979423868312757
+          },
+          "event_to_reporter": {
+            "correct": 891,
+            "total": 972,
+            "accuracy": 0.9166666666666666
+          }
+        }
+      },
+      "baseline_inverse_source_pass": false,
+      "seeds": {
+        "17": {
+          "inverse_source_gain": {
+            "estimate": -0.3816872427983539,
+            "ci95": [
+              -0.455761316872428,
+              -0.30864197530864196
+            ]
+          },
+          "forward_source_gain": {
+            "estimate": -0.38271604938271603,
+            "ci95": [
+              -0.5195473251028807,
+              -0.15843621399176955
+            ]
+          },
+          "point_pass": false
+        },
+        "29": {
+          "inverse_source_gain": {
+            "estimate": -0.36934156378600824,
+            "ci95": [
+              -0.45064300411522634,
+              -0.2828960905349798
+            ]
+          },
+          "forward_source_gain": {
+            "estimate": -0.3786008230452675,
+            "ci95": [
+              -0.5195473251028807,
+              -0.1440329218106996
+            ]
+          },
+          "point_pass": false
+        }
+      },
+      "screen_pass": false,
+      "conclusion": "Reject directional-preservation candidate on reused DEV; failure does not establish information erasure."
+    }
+  },
+  "editorial_omissions": []
+}

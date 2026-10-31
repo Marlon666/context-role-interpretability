@@ -1,0 +1,170 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/results/train_response_context_17.json",
+  "original_sha256": "083915a6d0235f5a7d73787d19f9af957f40961163b64e3b192b78fdc139c566",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "tag": "response_context_17",
+    "condition": "response_context",
+    "seed": 17,
+    "best_epoch": 4,
+    "history": [
+      {
+        "epoch": 1,
+        "loss": 0.5979290862581623,
+        "validation": {
+          "n": 451,
+          "accuracy": 0.7450110864745011,
+          "macro_f1": 0.7390794709649506,
+          "per_class_f1": [
+            0.7784200385356455,
+            0.6997389033942559
+          ],
+          "auc": 0.8429813664596274,
+          "confusion": [
+            [
+              202,
+              74
+            ],
+            [
+              41,
+              134
+            ]
+          ],
+          "predicted_positive_rate": 0.4611973392461197
+        },
+        "seconds": 2.0057408809661865
+      },
+      {
+        "epoch": 2,
+        "loss": 0.42737898186071593,
+        "validation": {
+          "n": 451,
+          "accuracy": 0.7871396895787139,
+          "macro_f1": 0.7804017041996348,
+          "per_class_f1": [
+            0.8188679245283019,
+            0.7419354838709677
+          ],
+          "auc": 0.8818219461697723,
+          "confusion": [
+            [
+              217,
+              59
+            ],
+            [
+              37,
+              138
+            ]
+          ],
+          "predicted_positive_rate": 0.43680709534368073
+        },
+        "seconds": 1.994446039199829
+      },
+      {
+        "epoch": 3,
+        "loss": 0.3406303178018598,
+        "validation": {
+          "n": 451,
+          "accuracy": 0.811529933481153,
+          "macro_f1": 0.8025851636326184,
+          "per_class_f1": [
+            0.8446069469835467,
+            0.7605633802816901
+          ],
+          "auc": 0.8887370600414077,
+          "confusion": [
+            [
+              231,
+              45
+            ],
+            [
+              40,
+              135
+            ]
+          ],
+          "predicted_positive_rate": 0.3991130820399113
+        },
+        "seconds": 1.9969685077667236
+      },
+      {
+        "epoch": 4,
+        "loss": 0.298512074484754,
+        "validation": {
+          "n": 451,
+          "accuracy": 0.8181818181818182,
+          "macro_f1": 0.8108144055657868,
+          "per_class_f1": [
+            0.8481481481481481,
+            0.7734806629834254
+          ],
+          "auc": 0.8953002070393375,
+          "confusion": [
+            [
+              229,
+              47
+            ],
+            [
+              35,
+              140
+            ]
+          ],
+          "predicted_positive_rate": 0.4146341463414634
+        },
+        "seconds": 2.0003039836883545
+      }
+    ],
+    "test": {
+      "n": 452,
+      "accuracy": 0.8163716814159292,
+      "macro_f1": 0.8148482650044664,
+      "per_class_f1": [
+        0.8316430020283976,
+        0.7980535279805353
+      ],
+      "auc": 0.8969531928328992,
+      "confusion": [
+        [
+          205,
+          41
+        ],
+        [
+          42,
+          164
+        ]
+      ],
+      "predicted_positive_rate": 0.45353982300884954
+    },
+    "seconds": 9.604126453399658,
+    "context_swap_sensitivity": {
+      "mean_abs_margin_change": 0.6519075036048889,
+      "prediction_flip_rate": 0.11061946902654868,
+      "note": "Sensitivity only. No inherited gold labels on swapped contexts."
+    },
+    "truncation": {
+      "train": {
+        "response_fraction": 0.06483672503549456,
+        "context_fraction": 0.015617605300520587
+      },
+      "val": {
+        "response_fraction": 0.057649667405764965,
+        "context_fraction": 0.015521064301552107
+      },
+      "test": {
+        "response_fraction": 0.030973451327433628,
+        "context_fraction": 0.0022123893805309734
+      }
+    },
+    "implementation": {
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "warmup_fraction": 0.1,
+      "gradient_clip": 1.0,
+      "training_precision": "BF16 autocast",
+      "evaluation_precision": "FP32",
+      "attention": "sdpa"
+    }
+  },
+  "editorial_omissions": []
+}

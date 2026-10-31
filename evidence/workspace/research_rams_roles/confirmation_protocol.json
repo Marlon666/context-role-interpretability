@@ -1,0 +1,45 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/confirmation_protocol.json",
+  "original_sha256": "d99f1d2b0f66ab930c0572e8e1826fefb0c4ff14ad58eac0fcc40c2bf4d947c5",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "rams-native-role-causal-confirmation-v1",
+    "status": "DESIGN_BEFORE_ANY_TEST_NEURAL_OUTPUTS_PENDING_DEV_SELECTION_FREEZE",
+    "scope": "Independent TEST confirmation of a DEV-selected internal role-query intervention, conditional on this architecture/task and three fixed training seeds. Not proof of abstract understanding or a unique circuit.",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "training": "Unchanged repetition_protocol.json. Include all three arms and all seeds. Fix each checkpoint/threshold from complete DEV only.",
+    "internal_layer": "Use the single internal layer chosen by causal_protocol.json on full seed17 DEV. This same layer is fixed across all TEST seeds. Do not select a layer using other-seed DEV or any TEST effect.",
+    "native_test_population": "Apply exactly causal_runner.build_pairs to prepared complete TEST inputs and annotations, including its equal capacity, equal role token/mask, nonoverlapping single-gold and first common window rules. Publish all exclusions. No selection by model outputs.",
+    "native_conditions": [
+      "natural_a",
+      "natural_b",
+      "query",
+      "self",
+      "context",
+      "random_103",
+      "random_211",
+      "random_307",
+      "random_401"
+    ],
+    "native_layers": "0, the frozen internal layer, and6. 0/6 are numerical/graph sanity endpoints only.",
+    "native_math": "Use unchanged causal_protocol.json scores, full-Counter decoder success, fixed random directions/delta norms and same self/replay/restore checks. FP32, eval/no_grad; no weight or threshold changes.",
+    "primary": "For each seed, on all eligible directed TEST pairs, paired mean difference in M=S(B)-S(A) between query replacement and mean of four equal-norm random controls. Its source-URL clustered95% bootstrap interval must exclude0 in the positive direction.",
+    "behavior": "Report all-eligible exact donor-B answer rate first. On natural-both-correct subset, require at least100 directed pairs and50 recipient-source URLs, exact donor-B success gain versus unchanged recipient>=0.10 and versus random>=0.05. Require the latter paired95% source-URL interval lower bound>0. Report subset coverage; never describe its success as overall task accuracy.",
+    "robustness_decision": "All three seeds must pass numerical checks, primary contrast and behavior requirements to call the fixed-layer native result confirmed across these seeds. Report failures individually. A pooled mean cannot hide a failed run.",
+    "task_gate": "Each full model must achieve complete TEST exact span-plus-role microF1>=0.40 and exceed its matched roleblind by>=0.10. Report frozen-encoder performance as a weak matched-budget control, not an optimized probing upper bound.",
+    "uncertainty": "2000 bootstrap draws with NumPy default_rng1729; resample original recipient source-URL clusters, keeping all event/pair/direction/control records in each draw. Each seed is reported separately, with shared draw scheme; these are example-population uncertainty intervals conditional on trained models, not uncertainty over the universe of training seeds. No claim of significance for secondary subgroups.",
+    "multiplicity": "One preselected layer and one primary margin contrast per seed. Confirmation requires conjunction of all3 seed criteria and actual-answer criteria; no post-hoc minimum-p selection across layers/seeds. Other conditions, strata and endpoints are diagnostic.",
+    "overlap_sensitivity": "Full official TEST remains primary. Separately report task and native-intervention metrics after excluding TEST events whose normalized original text shares any contiguous25-word sequence with TRAIN. Define this source-text rule and exclusion IDs before TEST neural outputs; do not drop examples based on correctness. This conservative text-overlap flag does not establish that labels or whole examples leaked.",
+    "cross_story": "A separately fixed cross_story_protocol.json governs paired TRAIN-story donor experiments, with fixed DEV-selected layer. It is an additional test of transfer and answer-order alternatives; same-story confirmation alone cannot establish it.",
+    "failure_policy": "Preserve all outputs. Do not tune on TEST or lower gates. A failed native or cross-story claim remains a reported failure; new designs need new evaluation data or explicit exploratory status.",
+    "freeze": "Before any TEST forward, create results/causal_dev_selection_freeze.json with status FROZEN_BEFORE_TEST_NEURAL_INFERENCE, created_epoch, actual selected_checkpoint_manifest_sha256, nonempty primary_selection containing the fixed layer and protocol hashes, and annotation-only TEST pair/overlap manifests. Do not change the freeze after TEST starts.",
+    "course_boundary": "These numeric criteria are project planning and empirical claim standards, not official CS230 grade or publication thresholds. Students own the final course analysis and must disclose AI assistance."
+  },
+  "editorial_omissions": []
+}

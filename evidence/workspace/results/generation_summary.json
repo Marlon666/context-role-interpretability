@@ -1,0 +1,127 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/results/generation_summary.json",
+  "original_sha256": "c6518b7c9f2d1414330ec7bf80f260f1fc04664f02b043ab1ec9ce771614406f",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "gold_only": {
+      "mean": 0.5260416666666667,
+      "ci95": [
+        0.40611979166666673,
+        0.6510416666666667
+      ],
+      "per_family": {
+        "4": 0.8333333333333334,
+        "5": 0.5416666666666666,
+        "6": 0.2916666666666667,
+        "7": 0.4583333333333333,
+        "8": 0.5833333333333334,
+        "9": 0.5416666666666666,
+        "10": 0.25,
+        "11": 0.7083333333333334
+      },
+      "n_families": 8,
+      "n_observations": 192
+    },
+    "wrong_only": {
+      "mean": 0.015625,
+      "ci95": [
+        0.0,
+        0.046875
+      ],
+      "per_family": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.125,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "n_families": 8,
+      "n_observations": 192
+    },
+    "both": {
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "per_family": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.0
+      },
+      "n_families": 8,
+      "n_observations": 192
+    },
+    "unscored": {
+      "mean": 0.29166666666666663,
+      "ci95": [
+        0.15104166666666666,
+        0.4270833333333333
+      ],
+      "per_family": {
+        "4": 0.125,
+        "5": 0.16666666666666666,
+        "6": 0.4583333333333333,
+        "7": 0.4583333333333333,
+        "8": 0.125,
+        "9": 0.375,
+        "10": 0.625,
+        "11": 0.0
+      },
+      "n_families": 8,
+      "n_observations": 192
+    },
+    "ambiguous_negation": {
+      "mean": 0.13541666666666666,
+      "ci95": [
+        0.06770833333333333,
+        0.20833333333333334
+      ],
+      "per_family": {
+        "4": 0.041666666666666664,
+        "5": 0.2916666666666667,
+        "6": 0.0,
+        "7": 0.08333333333333333,
+        "8": 0.2916666666666667,
+        "9": 0.08333333333333333,
+        "10": 0.125,
+        "11": 0.16666666666666666
+      },
+      "n_families": 8,
+      "n_observations": 192
+    },
+    "unscored_other_person": {
+      "mean": 0.03125,
+      "ci95": [
+        0.0,
+        0.078125
+      ],
+      "per_family": {
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.125,
+        "7": 0.0,
+        "8": 0.0,
+        "9": 0.0,
+        "10": 0.0,
+        "11": 0.125
+      },
+      "n_families": 8,
+      "n_observations": 192
+    },
+    "n_outputs": 192,
+    "coverage": 0.5416666666666667,
+    "interpretation": "Exact event phrase with explicit addressee/you subject only, not human-rated support or full semantic generation accuracy. Unscored remains unknown."
+  },
+  "editorial_omissions": []
+}

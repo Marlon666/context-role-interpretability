@@ -1,0 +1,98 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_fusion/causal_protocol.json",
+  "original_sha256": "0a5783e189075ff1e99b313807bb9155fc952d88108aa6f1e0f42f3b77b6fdd8",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "explicit-context-route-causal-v1",
+    "status": "FIXED_BEFORE_NEW_FUSION_NEURAL_OUTPUTS",
+    "construct": "Human-label Interpretations classification and observed-dialogue pairing remain separate targets. This experiment measures an explicit context route's contribution to those outputs, not empathic quality or semantic fit of invented pairings.",
+    "unit_and_site": "The complete768-dimensional crossattention contribution A to response CLS, immediately before z=r+A and the shared preclassifier. No search over heads,layers,tokens or best intervention strength.",
+    "conditions": {
+      "baseline": "Use actual A(R,C).",
+      "gate0": "Use z=r. This is complete removal of current context influence, also removing a response-dependent transformation; causal interpretation requires the additional controls.",
+      "random_norm_101": "Replace A by a deterministic isotropic Gaussian direction normalized to ||A||2, seed101. This matches residual intervention magnitude relative to gate0, not distance from original A.",
+      "random_norm_202": "Same operation with independent fixed direction seed202; both controls always reported.",
+      "blind_context_mean": "Replace A(R,C) by mean_j A(R,C_anchor_j), j1..8. This retains dependence on R and trained fusion parameters while removing the current instance's C content. Anchor length/content distribution is not a perfect matched counterfactual; report this limitation.",
+      "uniform_context": "Use uniform weights over the actual context's valid keys instead of learned attention. Keep actual values/projection; tests attention weighting only, not all context content. Secondary diagnostic.",
+      "restore_original": "After capturing and substituting the original A unchanged, repeat classification. Must recover baseline logits within declared numerical tolerance; no meaningful semantic claim from small numerical drift.",
+      "baseline_replay": "Remove intervention and replay the original forward. Check weights unchanged and logits reproduced."
+    },
+    "blind_context_anchors": {
+      "number": 8,
+      "source": "Original natural TRAIN rows only, with exactly their originally visible context token IDs.",
+      "selection": "Sort rows by SHA256(UTF8('fusion_blind_context|'+pair_id)),then pair_id; take the first8 with distinct source groups. No label, model output or test text enters selection. Save pair/group IDs and input hashes before inference.",
+      "operation": "For each recipient response, compute all8 A vectors using that response's same r and each fixed context; average vectors in FP32. Do not substitute a global A mean, which would erase response-query dependence.",
+      "interpretation": "Difference from baseline estimates sensitivity/usefulness of the current instance's context relative to this fixed context-blind comparator, not an intervention on a pure semantic feature."
+    },
+    "natural_donor_control": {
+      "source": "The existing quartet off-diagonal cells provide same-response,different-natural-context donors, without semantic/empathy labels for those cells.",
+      "operation": "For fixed R, substituting A(R,C_donor) must reproduce direct full-forward logits for that same donor-context cell. Gate0 must make both cells identical for each response. This verifies complete routing and intervention implementation.",
+      "outcome": "Save corresponding raw baseline/gate0/blind logits. Natural donor label loss is not calculated on crossed cells because their empathy labels are unknown; their observed-correspondence labels remain valid provenance labels."
+    },
+    "applied_scope": {
+      "natural_test": "All452 original test rows for all9 fixed final models; all conditions reported, including response-only controls.",
+      "quartets_test": "All193 quartets per policy for all9 final models; baseline,gate0,blind_context_mean and uniform_context scores for both heads. Policies remain separate.",
+      "development": "Training/validation learning curves are descriptive. Engineering preflight does not choose a scientifically favourable model or condition."
+    },
+    "engineering_checks": [
+      "Every response/context body sequence exactly equals the old prepared visible token IDs; original split/data hashes unchanged.",
+      "Frozen C stays eval in training; no C gradients or parameter changes; R/C parameters are not tied.",
+      "All arms share initial parameters and schedules within seed; all nine complete400 real optimizer steps and fixed exposure budgets.",
+      "Every padded context key has zero attention probability; softmax weights on valid keys sum to1.",
+      "At gate0 the same response has identical empathy and membership logits across alternate contexts; verify numerical exactness or explicitly report any tolerance/score residuals rather than manufacturing chance via tie rounding.",
+      "Natural donor A replacement matches direct donor-cell forward; original-A restoration and baseline replay reproduce outputs; parameter hashes remain unchanged during evaluation.",
+      "Random vector directions/norms and eight-anchor arithmetic are independently reconstructed from saved inputs, seeds and metadata."
+    ],
+    "metrics": {
+      "natural_primary": "MacroF1 on original human labels; use paired changes under interventions and independently trained arms. Never assign original labels to crossed contexts for empathy-loss evaluation.",
+      "main_loss": "Mean true-label CE and gold-oriented margin; actual-context CE benefit relative to condition M is CE(M)-CE(baseline). Positive means actual C was helpful under this comparison.",
+      "pairing": "Quartet I=(s00-s10)-(s01-s11), accuracy1/.5/0 for positive/tie/negative, rowAUROC, tie counts. Report random/hard separately. Pairing loss/accuracy does not measure empathy understanding.",
+      "interventions": "Report baseline-minus-condition macroF1, condition-minus-baseline CE, correct-to-wrong and wrong-to-correct, both random controls individually and their mean, blind-context and uniform-context separately.",
+      "arm_contrasts": [
+        "context_CE minus response_only",
+        "context_CE_plus_correspondence minus context_CE",
+        "context_CE_plus_correspondence minus response_only"
+      ],
+      "error_evidence": "A few examples can illustrate the measured pattern only; they cannot uniquely identify a neural algorithm or establish semantic correctness."
+    },
+    "statistics": {
+      "bootstrap_draws": 5000,
+      "seed": 20261106,
+      "natural_unit": "Original source group:446test groups preserving all452 rows. Draw multinomial counts over sorted groups, preserve every associated row, and recompute nonlinear macroF1 within each draw.",
+      "quartet_unit": "One complete quartet:193 per test policy. Bootstrap policies separately and keep their4cells together; never pool policies as independent.",
+      "pairing": "Use the same resampling counts for every arm,seed,head and intervention within a dataset/unit family. Compute paired differences draw by draw.",
+      "seed_summary": "All3training runs separately, plus mean of per-run metrics/effects under each common data resample. This fixed-run mean CI represents data uncertainty, not the population of possible random training seeds.",
+      "confidence": "Percentile95percent intervals. Equivalence means the entire interval lies within the fixed practical margin; non-significance or interval crossing zero is not equivalence.",
+      "multiplicity": "Separate predeclared routes/questions and their conjunctions; secondary controls are descriptive. These exploratory data-bootstrap intervals do not provide a global familywise false-positive guarantee."
+    },
+    "planning_thresholds": {
+      "not_official_course_standard": "These numeric thresholds are local criteria for whether the next research direction has sufficiently clear evidence. CS230 does not prescribe these performance cutoffs; passing them neither guarantees a grade nor publication.",
+      "adequate_main_baseline_f1": 0.7,
+      "useful_main_gain_f1": 0.02,
+      "main_equivalence_margin_f1": 0.02,
+      "historical_response_only_noninferiority_margin_f1": 0.02,
+      "auxiliary_accuracy_floor": 0.75,
+      "auxiliary_chance": 0.5,
+      "auxiliary_min_context_gain": 0.2,
+      "seed_worst_main_reversal": -0.01,
+      "auxiliary_learning": "For the correspondence-trained arm, fixed3-run-mean quartet accuracy>=.75 and95percentCI lower>.50 for BOTH policies; every individual run is>.50 for both policies. Baseline-minus-gate0 gain>=.20 and CI lower>0 for both policies. Verify gate0 exact tie/chance behavior as an architectural property, not an independent scientific discovery.",
+      "positive_context_use_route": "For context_CE compared with independently trained response_only: fixed-run-mean macroF1 gain>=.02, pairedCI lower>0, no seed delta<-.01; context_CE true-label CE is lower than its own blind-context-mean condition with pairedCI lower>0 for CE(blind)-CE(actual). Report g0/random/uniform controls even if unfavourable. This supports usefulness of the instance-specific route in this architecture, not semantic understanding.",
+      "auxiliary_usefulness_route": "For context_CE_plus_correspondence compared with context_CE: same >=.02 F1/CI/seed criterion, auxiliary_learning passes, and actual-context CE benefit over blind hasCI lower>0. Also report comparison to independently trained response_only; if it is harmed beyond2points, no recommendation as an improved original classifier.",
+      "historical_response_only_check": "Read all3 old_root/results/predictions_response_only_{seed}.csv, align pair/group/label to the same natural test rows, and compute new-response-only minus historical-response-only fixed-run-mean F1 with the same paired source-group bootstrap. Require95percentCI lower>=-.02 for the bounded-dissociation route. Failing this is failure to establish noninferiority, not proof of undertraining. OnlyCI upper<-.02 establishes a deficit greater than2points under this comparison; different training schedules still prevent a unique cause claim.",
+      "bounded_dissociation_route": "auxiliary_learning passes; independently trained response_only fixed-run-mean macroF1>=.70 and historical_response_only_check passes; paired95percentCIs for correspondence-trained baseline minus its gate0, baseline minus its blind_context_mean, and correspondence-trained baseline minus independently trained response_only are ALL entirely within[-.02,+.02]. Also report every seed's corresponding deltas. Then support only: pairing can be learned through this route without a practically detectable macroF1 benefit on these labels at2point resolution. Do not infer no context information, no CE utility, or no empathy understanding; CE effects may require a narrower interpretation.",
+      "unsupported_null": "If auxiliary learning fails, or main-task intervals are too wide for equivalence, record INCONCLUSIVE/FAILED for the relevant route. Do not label ordinary null results as a useful dissociation.",
+      "harm_or_other_pattern": "Report statistically supported harm or other patterns honestly, but do not automatically mark a strong-project gate passed. A targeted follow-up needs an independently specified causal prediction and matched intervention evidence."
+    },
+    "interpretive_limits": [
+      "All method components have established precedents; contribution is a controlled application/component analysis in the submitted topic, not a new architecture or new causal-discovery algorithm.",
+      "Old test has been seen. New fixed comparisons are exploratory and require a fresh test or independent dataset before confirmatory generalization claims.",
+      "Human EPITOME labels judge expressed Interpretations, not independently measured context suitability. Correspondence labels describe provenance; high performance can reflect lexical overlap.",
+      "TFIDF pairing baseline already reaches82.12/84.20percent. Passing a75percent learning floor establishes a usable manipulation for this experiment, not superiority to lexical methods or semantic competence.",
+      "Frozen C, one CLS query, current visible-token cap and small dataset may bound the usefulness of context. Failure in this adaptation does not show context is universally unhelpful.",
+      "Equivalent macroF1 can coexist with meaningful changes in probability quality or individual examples; CE and swap counts must accompany any bounded dissociation statement."
+    ]
+  },
+  "editorial_omissions": []
+}

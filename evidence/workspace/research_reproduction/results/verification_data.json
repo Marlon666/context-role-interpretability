@@ -1,0 +1,93 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_reproduction/results/verification_data.json",
+  "original_sha256": "042bb6ccf4e2056cd150cd715efaa798206f5c0c7dccc1eea6ebec28a715d4c9",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "scope": "prepared data audit",
+    "checks": 1213832,
+    "failed_checks": 0,
+    "failures": [],
+    "input_sha256": {
+      "${WORKSPACE}\\research_reproduction\\protocol.json": "3f1f3dc91baa1c60e183868f2ef17186c0fcf107281b6cdde9379fa35a637b31",
+      "${WORKSPACE}\\research_reproduction\\data\\manifest.json": "c3d7e50a051b2899e21ce6fb13abe5e1832cb213a88136cdfb454254fc5c6f96",
+      "${WORKSPACE}\\research_reproduction\\prepare_data.py": "5fc0037a618db5f772f6d0bc29193103c274deae096f1cf1d196f0914b84e725",
+      "${WORKSPACE}\\research_reproduction\\reproduction_plan.json": "f1f8e83f840cf1d9c4ab4d281f917a4553d9465b95a05d7deacc942a5083e319",
+      "${WORKSPACE}\\research_reproduction\\upstream\\mixing-mechs\\training.py": "296474fbaac3b92740ba4542f3255073f72a45fc290b53ba15c3bb90013c49e7",
+      "${WORKSPACE}\\research_reproduction\\upstream\\mixing-mechs\\grammar\\grammar.py": "5ae81b53442eaf023a41f5868b15f6188ace460c6ec3bf0148c8b2386218ef5a",
+      "${WORKSPACE}\\research_reproduction\\upstream\\mixing-mechs\\grammar\\schemas.py": "392d01a79ea2729683761f45e3869eab39bc4ef52b02307af407c3ac6d94ae4f",
+      "${WORKSPACE}\\research_reproduction\\upstream\\mixing-mechs\\grammar\\task_to_causal_model.py": "d20b6212bda621e8995c9ec6918e06a92630907e604ff6f4623715ab6f5ff720",
+      "${WORKSPACE}\\research_reproduction\\upstream\\mixing-mechs\\tasks\\dist.py": "618fd3386859541b2b6dc34747e61a9997845158225ec0e7d6e33be39b81df8b",
+      "${WORKSPACE}\\models\\Qwen2.5-3B-Instruct\\tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539",
+      "${WORKSPACE}\\models\\Qwen2.5-3B-Instruct\\tokenizer_config.json": "5b5d4f65d0acd3b2d56a35b56d374a36cbc1c8fa5cf3b3febbbfabf22f359583",
+      "${WORKSPACE}\\models\\Qwen2.5-3B-Instruct\\vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+      "${WORKSPACE}\\models\\Qwen2.5-3B-Instruct\\merges.txt": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+      "${WORKSPACE}\\models\\Qwen2.5-3B-Instruct\\config.json": "eed00b17e22553979d090fa492e587e92885e328914c8e0b0b78f0a0d3576b3b",
+      "${WORKSPACE}\\research_reproduction\\data\\smoke.jsonl": "061cf620f86c71a67de7961633b204d8892fcdaf9e6f9cc831582025decc2960",
+      "${WORKSPACE}\\research_reproduction\\data\\confirmation.jsonl": "58f08c204c4d89fa15e33ad416a1b3ba0ea85e845c1c4cd5489dd0cd9b450c92",
+      "${WORKSPACE}\\research_reproduction\\data\\missing_payload.jsonl": "1c2b6f7ffbf8cadc2e7ca64292b744edbdf269b7475ef0a0a46654668ec1bc75",
+      "${WORKSPACE}\\research_reproduction\\data\\preparation_audit.json": "9be800fd0b709aa213d7f5e62d44cb73204176c59634efc3d0eb0630b20bea3a"
+    },
+    "derived": {
+      "data": {
+        "n_pairs": 3608,
+        "counts": {
+          "smoke__boxes_answer_box": 32,
+          "smoke__boxes_answer_object": 32,
+          "smoke__music_answer_instrument": 32,
+          "confirmation__boxes_answer_box": 1000,
+          "confirmation__boxes_answer_object": 1000,
+          "confirmation__music_answer_instrument": 1000,
+          "missing_payload__boxes_answer_box": 256,
+          "missing_payload__boxes_answer_object": 256
+        },
+        "collisions": {
+          "smoke__boxes_answer_box": 2,
+          "smoke__boxes_answer_object": 3,
+          "smoke__music_answer_instrument": 1,
+          "confirmation__boxes_answer_box": 52,
+          "confirmation__boxes_answer_object": 49,
+          "confirmation__music_answer_instrument": 51,
+          "missing_payload__boxes_answer_box": 13,
+          "missing_payload__boxes_answer_object": 16
+        },
+        "four_distinct": {
+          "smoke__boxes_answer_box": 30,
+          "smoke__boxes_answer_object": 29,
+          "smoke__music_answer_instrument": 31,
+          "confirmation__boxes_answer_box": 948,
+          "confirmation__boxes_answer_object": 951,
+          "confirmation__music_answer_instrument": 949,
+          "missing_payload__boxes_answer_box": 256,
+          "missing_payload__boxes_answer_object": 256
+        },
+        "tail_patterns": {
+          "boxes_answer_box/repo_literal/recipient/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"\\u0120Box\", \"question_and_answer_label\"]]": 1288,
+          "boxes_answer_box/repo_literal/donor/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"\\u0120Box\", \"question_and_answer_label\"]]": 1288,
+          "boxes_answer_box/qwen_canonical/recipient/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"\\u0120Box\", \"question_and_answer_label\"]]": 1288,
+          "boxes_answer_box/qwen_canonical/donor/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"\\u0120Box\", \"question_and_answer_label\"]]": 1288,
+          "boxes_answer_object/repo_literal/recipient/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1288,
+          "boxes_answer_object/repo_literal/donor/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1288,
+          "boxes_answer_object/qwen_canonical/recipient/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1288,
+          "boxes_answer_object/qwen_canonical/donor/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1288,
+          "music_answer_instrument/repo_literal/recipient/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1032,
+          "music_answer_instrument/repo_literal/donor/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1032,
+          "music_answer_instrument/qwen_canonical/recipient/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1032,
+          "music_answer_instrument/qwen_canonical/donor/[[-1, \"\\u010a\", \"chat_suffix\"], [-4, \"\\u010a\", \"chat_suffix\"], [-6, \":\", \"question_and_answer_label\"], [-8, \"?\", \"question_and_answer_label\"]]": 1032
+        },
+        "tokenization_checked": true
+      }
+    },
+    "verifier_sha256": "80b667c253a6e379e984fe32ad61ddcb875b0d980e95a1461821557d48f0f208",
+    "created_utc": "2026-10-31T06:13:20.640707+00:00",
+    "limitations": [
+      "CPU verification recomputes saved measurements; it does not rerun model forwards.",
+      "A full-vocabulary top token is checked against saved candidate/alias logits, not all unsaved vocabulary logits.",
+      "Counterfactual payload membership alone does not distinguish reflexive retrieval from answer transport.",
+      "The literal candidate metric excludes some correct natural answer spellings; alias scores remain separate."
+    ]
+  },
+  "editorial_omissions": []
+}

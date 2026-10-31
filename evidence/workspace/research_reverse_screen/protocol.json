@@ -1,0 +1,71 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_reverse_screen/protocol.json",
+  "original_sha256": "71a11c385a88eafcd1edd021f6dfe920db7c9aed0943885f4b2ebd60795efe28",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "version": 1,
+    "title": "Exploratory forward/reverse retrieval screen on reused DEV contexts",
+    "scope": "Screening only: the 36 original development bases are already observed. New question directions do not make these heldout or confirmatory scenarios.",
+    "model": "models/Qwen3-4B",
+    "dtype": "bfloat16",
+    "thinking": false,
+    "tasks": [
+      "person_to_experience",
+      "person_to_report",
+      "event_to_experiencer",
+      "event_to_reporter"
+    ],
+    "bases": 36,
+    "contexts_per_base": 9,
+    "answer_orders": [
+      0,
+      1,
+      2
+    ],
+    "rows": 3888,
+    "batch": 4,
+    "max_tokens": 512,
+    "models": [
+      "base",
+      "main_only_s17",
+      "main_only_s29",
+      "source_s17",
+      "source_s29"
+    ],
+    "target_person_rule": "Original base.target_slot; names and contexts unchanged.",
+    "target_event_rule": "Original base.target_slot interpreted as an event index, fixed independently of model predictions and role assignments.",
+    "questions": {
+      "person_to_experience": "Which event did {person} experience?",
+      "person_to_report": "Which event did {person} report?",
+      "event_to_experiencer": "Which person experienced the event described as \"{event}\"?",
+      "event_to_reporter": "Which person reported the event described as \"{event}\"?"
+    },
+    "choices": "Original full event phrases for person-to-event; original full names for event-to-person. Three cyclic ABC rotations for every context/question.",
+    "scoring": "Saved full-vocabulary argmax must equal gold A/B/C, with no tied ABC maximum; invalid/tied outputs count as wrong.",
+    "statistics": {
+      "draws": 5000,
+      "seed": 20261103,
+      "unit": "paired family then base-scenario bootstrap; seeds separate"
+    },
+    "screen": {
+      "population": "All source questions, including aligned and conflicting roles; conflict-only results are separately descriptive.",
+      "baseline_inverse_source_accuracy_min": 0.8,
+      "main_only_inverse_source_accuracy_drop_max": 0.05,
+      "main_only_forward_source_accuracy_drop_min": 0.15,
+      "both_seeds_required": true,
+      "decision": "Point thresholds screen a candidate, not a mechanism claim. CIs reported without changing the frozen point gate. Failure rejects this directional-preservation candidate on this screen; no rewording selection."
+    },
+    "controls": "Inverse experiencer question controls the person-answer format; source-trained models are reported as preservation comparisons, not gate-selected alternatives.",
+    "resources": "Inference only; one BF16 model, batch4, no training or FP32 numerical controls. CPU preparation does not load model weights.",
+    "limitations": [
+      "A passing exploratory screen must be followed by new heldout scenarios and within-model causal interventions.",
+      "One fixed wording per task cannot establish direction effects independent of every paraphrase.",
+      "Inverse tasks choose names whereas forward tasks choose events; inverse experiencer is a format control, not a complete elimination of this difference.",
+      "Retained reverse accuracy would refute universal unavailability of reporting relations, not prove information-theoretic preservation.",
+      "This screen neither changes the primary research decisions nor supports publication or course-grade guarantees."
+    ]
+  },
+  "editorial_omissions": []
+}

@@ -1,0 +1,166 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_fusion/protocol.json",
+  "original_sha256": "bfa8003c335680dc89277dac8a6063a12ce4be10f0ea8e5dd88732f148507e87",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "epitome-explicit-context-fusion-v1",
+    "status": "PROSPECTIVELY_FIXED_BEFORE_NEW_FUSION_NEURAL_OUTPUTS",
+    "project": "Empathic Phrases or Contextual Understanding? Explicit context-route training and intervention",
+    "primary_question_zh": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "old_root": "${EMPATHY_PILOT}",
+    "pretrained_path": "${EMPATHY_PILOT}/models/distilbert-base-uncased",
+    "model": "distilbert-base-uncased",
+    "data_root": "${WORKSPACE}/research_context_training/data",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "development_evidence": {
+      "previous_study": "The completed shared-encoder study in research_context_training passed implementation/statistical audit but failed both scientific planning gates. Its observed main-F1 effect was about +0.084 percentage points with an interval spanning zero; auxiliary pairing was about 66/63 percent, below the existing lexical baseline. These observed results motivate the new architecture; they do not supply evidence for its success.",
+      "previous_test_exposure": "All original held-out texts and earlier outcomes have already been inspected. This is a prospectively specified exploratory extension on training-held-out texts, not a pristine confirmatory experiment. No new fusion neural output is used to choose its architecture, final checkpoint or gates.",
+      "scope_change": "Retains the submitted EPITOME empathy-expression/context-use topic. This is not the synthetic role-retrieval project and does not establish that the old CLS bottleneck caused failure."
+    },
+    "data": {
+      "reuse": "Reuse the six prepared natural/quartet JSONL files from research_context_training unchanged; inherit source-group split and prepared-data hashes.",
+      "natural_counts": {
+        "train": 2113,
+        "val": 451,
+        "test": 452
+      },
+      "natural_group_counts": {
+        "train": 2079,
+        "val": 446,
+        "test": 446
+      },
+      "quartets_per_policy": {
+        "train": 995,
+        "val": 185,
+        "test": 193
+      },
+      "main_gold": "Existing human EPITOME Interpretations label2 versus labels0/1, only on original natural pairs.",
+      "aux_gold": "Observed conversation correspondence: cell order C1R1,C1R2,C2R1,C2R2 with labels1,0,0,1. Swapped cells receive no empathy/semantic-fit label.",
+      "policies": [
+        "random",
+        "hard"
+      ],
+      "hard_meaning": "TRAIN-only context TF-IDF nearest-neighbour pairing within exact truncated response-length buckets. This policy name does not promise semantic difficulty; the measured lexical baseline is actually higher here.",
+      "dependence": "No source-group reuse within one split/policy's quartets. Policies reuse sources and are analysed separately, never as independent pooled samples."
+    },
+    "encoding": {
+      "source": "Original prepared input_ids plus explicit response_mask/context_mask; never recover deleted text or decode/retokenize.",
+      "response": "Take exactly the original response body IDs in order, then add new structural CLS and SEP; right-pad to162.",
+      "context": "Take exactly the original context body IDs in order, then add new structural CLS and SEP; right-pad to255.",
+      "visibility": "All arms retain the original response cap160 and response-dependent remaining context budget. Separate encoding changes positions/segment processing, not visible words.",
+      "masking": "Context crossattention includes structural CLS/SEP, excludes every padding key. Literal special-token IDs inside bodies retain their original body positions.",
+      "cache": "Optional frozen-C cache is keyed by full extracted IDs plus mask, not source/group identity. Precision is recorded and cached/recomputed equivalence audited."
+    },
+    "architecture": {
+      "response_encoder": "Trainable independent DistilBertModel initialized from the same local public foundation checkpoint in every arm.",
+      "context_encoder": "Separate foundation DistilBertModel, requires_grad=False and eval mode even when the surrounding model trains; no tied trainable parameters with the response encoder.",
+      "crossattention": "Single head,dim768. r=R_CLS; q=W_Q r; k_j=W_K C_j; v_j=W_V C_j; p=masked softmax(q dot k_j/sqrt(768)); A=W_O sum_j p_j v_j. All four projections have bias=False.",
+      "fusion": "z=r+g*A. g0 directly bypasses A; no later operation or hidden route reads context. There is no post-fusion transformer or extra layer normalization.",
+      "readouts": "Shared Linear768-to768,ReLU,dropout0.2,then separate Linear768-to2 empathy and correspondence heads. Only the correspondence head predicts observed pairing.",
+      "initialization": "Seed before module creation. Same response/context foundation parameters and paired new-module initialization within each seed. Q/K/V and new classifier weights Normal(0,.02); classifier biases0; W_O zero. Thus every arm starts with the same zero context contribution. This deliberate adaptation is not original-paper initialization.",
+      "coverage_limit": "g0 guarantees no current-context influence, but removing A also removes a response-query-dependent transformation. Hence g0 alone cannot establish use of instance-specific context; the blind-context mean control in causal_protocol.json is required."
+    },
+    "training": {
+      "arms": [
+        "response_only",
+        "context_CE",
+        "context_CE_plus_correspondence"
+      ],
+      "arm_specs": {
+        "response_only": {
+          "gate": 0,
+          "auxiliary_weight": 0
+        },
+        "context_CE": {
+          "gate": 1,
+          "auxiliary_weight": 0
+        },
+        "context_CE_plus_correspondence": {
+          "gate": 1,
+          "auxiliary_weight": 0.5
+        }
+      },
+      "total_runs": 9,
+      "steps": 400,
+      "main_batch_size": 16,
+      "aux_batch_size": 16,
+      "aux_quartets_per_step": 4,
+      "aux_policy_counts": {
+        "random": 2,
+        "hard": 2
+      },
+      "main_examples_per_run": 6400,
+      "aux_cells_per_run": 6400,
+      "encoder_learning_rate": 2e-05,
+      "new_parameters_learning_rate": 0.001,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "gradient_clip_norm": 1.0,
+      "warmup_steps": 40,
+      "schedule": "Linear warmup and decay,ending at fixed step400",
+      "auxiliary_weight": 0.5,
+      "loss": "Human-label empathy cross-entropy plus arm-specific lambda times true correspondence cross-entropy; both independently averaged over their16rows.",
+      "precision": "BF16 training autocast; FP32 evaluation and saved logits; record actual dtype and precision in manifests.",
+      "matched_computation": "Identical main and auxiliary schedules, visible inputs, forward passes, total steps and paired initial states across arms within each seed. Compute the auxiliary forward in every arm, but do not attach its loss when lambda0, so unused head gradients remain None. Gate0 bypasses the contribution so fusion parameters have no gradient in response-only training.",
+      "selection": "All9 final step400 checkpoints are fixed and all reported. DEV at100/200/300/400 is descriptive learning-curve evidence only; do not select a checkpoint, seed, arm or intervention using test results.",
+      "rationale_objective": "Omitted to isolate context-route architecture and pairing supervision; no claim to replicate the original joint rationale-loss model."
+    },
+    "baselines": {
+      "independent_response_only": "Independently trained response_only arm with the same foundation and schedule is the primary classifier baseline. Ablating a context-trained model is not a replacement for it.",
+      "context_CE": "Separates adding a context route from adding correspondence supervision.",
+      "old_response_only": "Previously trained original response-only predictions from old_root/results/predictions_response_only_{seed}.csv, aligned by pair/group/label for all3seeds. This is a historical sufficient-learning reference, not an identical-budget architectural control. Its noninferiority check is required for the bounded-dissociation interpretation.",
+      "tfidf_cosine": {
+        "test_random_quartet_accuracy": 0.8212435233160622,
+        "test_hard_quartet_accuracy": 0.8419689119170984,
+        "source": "research_context_training/lexical_baselines.json"
+      },
+      "learned_lexical_interaction": {
+        "test_random_quartet_accuracy": 0.7383419689119171,
+        "test_hard_quartet_accuracy": 0.7823834196891192
+      },
+      "frozen_neural_readout": "Previous frozen-encoder correspondence probe is historical evidence, not a matched probe of this new architecture."
+    },
+    "measurement": {
+      "main": "MacroF1 primary on original human-labelled pairs; accuracy,per-classF1,AUROC,cross-entropy and calibration-related loss are secondary.",
+      "pairing": "Use logit1-logit0 score. Stable quartet interaction I=(s00-s10)-(s01-s11), comparing contexts for each fixed response first. Quartet accuracy is1 for I>0,.5 for exact I=0,0 for I<0; report exact tie counts and raw interaction magnitude as well as rowAUROC.",
+      "head_separation": "Pairing-head accuracy and empathy-head nonadditivity are different measurements. Empathy-score interaction is not correctness on swapped responses.",
+      "decision_location": "causal_protocol.json fixes both positive-use and bounded-dissociation evidence routes. These are research planning criteria, not official course grades or publication promises."
+    },
+    "novelty": {
+      "method": "Separate response/context encoders, crossattention, auxiliary dialogue correspondence, ablation and control comparisons all have precedents. Do not claim a new algorithm.",
+      "modest_project_increment": "Within the original empathy-classifier problem, compare learned pairing ability and actual human-label usefulness under a complete, manipulable context entry route with matched independently trained response-only and blind-context controls.",
+      "cannot_claim": "No psychological empathy validation, semantic-fit ground truth for swapped pairs, general model understanding, original-paper numerical replication, or proof that the earlier shared-encoder failure had a unique internal cause."
+    },
+    "primary_sources": [
+      {
+        "url": "https://aclanthology.org/2020.emnlp-main.425/",
+        "role": "Sharma etal2020 EPITOME dual encoders and response-to-context crossattention; original also includes3classes and rationale supervision."
+      },
+      {
+        "url": "https://github.com/behavioral-data/Empathy-Mental-Health/tree/0e11f98901527550885dbf253bd2af92dbcec43b",
+        "role": "Official implementation reference; our frozen-eval C, explicit padding masks, initialization and binary DistilBERT adaptation are disclosed departures."
+      },
+      {
+        "url": "https://aclanthology.org/N19-1423/",
+        "role": "BERT next-sentence prediction is an earlier correspondence auxiliary objective, not semantic-fit validation."
+      },
+      {
+        "url": "https://aclanthology.org/N19-1357/",
+        "role": "Attention plots alone are insufficient explanations; this study requires interventions and task-specific controls."
+      }
+    ],
+    "freeze": "Hash this protocol,causal_protocol,engine,runner,analysis code,prepared data and fixed training schedules before new fusion neural outputs. Technical preflight failures may be repaired with preserved logs; scientific conditions/gates must not be tuned from the ensuing test outcomes."
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.primary_question_zh",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

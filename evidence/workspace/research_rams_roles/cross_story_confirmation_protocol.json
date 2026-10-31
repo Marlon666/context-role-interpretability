@@ -1,0 +1,76 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/cross_story_confirmation_protocol.json",
+  "original_sha256": "a2029d595826dce667ad986e6f23f4ef8c07c96fe17f80ac2779b1ad1ac0042f",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "rams-cross-story-paired-train-donor-test-confirmation-v1",
+    "status": "FIXED_BEFORE_ANY_CROSS_STORY_TEST_FORWARD_PENDING_DEV_GATE_AND_MASTER_FREEZE",
+    "scope": "Confirm the fixed cross-story role-state transfer procedure on untouched TEST recipients for three separately trained full models. No test-driven layer, checkpoint, threshold, donor or subgroup selection.",
+    "dev_protocol": "research_rams_roles/cross_story_protocol.json",
+    "dev_protocol_sha256": "5ddd2f838833b0a9bc1b784b7722e4892f2381c6d7c957e46294e9b6209dfb85",
+    "dev_runner_sha256": "ad5b2a92fe59c1479f2c82ed066b8b0bd1c5b65ec957e033bae8c3959440e871",
+    "scientific_rules": "Inherit the DEV protocol's eligible human-labelled role pairs, same event type/schema, equal role shape/capacity, first co-visible windows, disjoint answer surfaces, fixed TRAIN donor bank, opposite/same order strata, one donor per unordered pair/stratum and SHA256 selection seed31337. Replace only the split-specific recipient ID by TEST. Do not filter donors by model output.",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "internal_layer": 2,
+    "layers": [
+      0,
+      2,
+      6
+    ],
+    "model_selection": "For each seed use the full model's exact checkpoint and threshold selected by the already fixed complete DEV procedure in repetition_protocol.json. All seeds use layer2, chosen once by the seed17 native DEV screen. Layers0 and6 are execution sanity endpoints, not alternatives for selection.",
+    "prepared_test_inputs": "data/confirmation_test, validated by repeat_runner.validate_test_preparation. CPU annotation inspection/preparation is allowed before the DEV cross-story decision; no TEST forward is allowed before the guard below.",
+    "execution_guard": {
+      "master_freeze": "results/causal_dev_selection_freeze.json",
+      "base_guard": "repeat_runner.test_guard must pass, locking the actual nine DEV-selected checkpoints and existing preparation hashes.",
+      "dev_gate": "results/cross_story_dev/summary.json must exist, its decision.passed must be true, and its SHA256 must match the master freeze. A failed DEV decision blocks this confirmation runner.",
+      "primary_selection_required": [
+        "native_layer=2",
+        "cross_story_confirmation_protocol_sha256",
+        "cross_story_test_preparation_sha256",
+        "cross_story_dev_summary_sha256",
+        "cross_story_dev_protocol_sha256"
+      ],
+      "chronology": "The cross-story TEST preparation and all four hash values must be included in the same immutable master freeze before any TEST model forward, including full-task or native confirmation. Do not append the cross-story protocol after inspecting those outputs. Each seed execution records the master freeze hash and all selected model/input/protocol/code hashes.",
+      "no_silent_rerun": "Existing per-seed execution files block a repeated run. Any implementation failure is archived and documented; no scientific choices or success criteria change after TEST starts."
+    },
+    "primary_population": "All annotation-eligible opposite-order directed TEST recipient cases with a fixed eligible TRAIN donor. Same-order cases and matched recipient order contrasts are secondary. Report every eligibility loss and natural-recipient-both-correct subset coverage.",
+    "interventions": "Unchanged DEV math: C_A=R_A<-D_A query states, C_B=R_A<-D_B at L. Four random controls replace query states with D_A+noise matched to ||D_B-D_A|| using seeds103/211/307/401. Keep recipient story, attention mask and decoder. FP32 eval/no_grad, self/identity replay/restore, unchanged weights; layer0 C_A==R_A/C_B==R_B and layer6 answer-logit invariance within1e-5, with exact decoded-Counter equality.",
+    "scores": "Use the same uncalibrated null-relative max-over-two-slot span score S and M=S(R_goldB)-S(R_goldA), without normalized margin ratios. Exact B success requires the complete decoded Counter to equal the recipient's single goldB span. Conditional success is not overall extraction accuracy.",
+    "per_seed_confirmation": {
+      "all_opposite_role_margin": "The recipient-source clustered95percent interval for mean[M(C_B)-M(C_A)] must have lower bound strictly greater than0.",
+      "all_opposite_specificity_margin": "The corresponding interval for mean[M(C_B)-mean_r M(random_r)] must have lower bound strictly greater than0.",
+      "minimum_recipient_both_correct_directed_cases": 100,
+      "minimum_recipient_both_correct_source_urls": 50,
+      "minimum_C_A_exact_A_retention": 0.75,
+      "minimum_C_B_minus_C_A_exact_B_rate": 0.1,
+      "minimum_C_B_minus_random_exact_B_rate": 0.05,
+      "behavior_interval": "On recipient-both-correct opposite-order cases, the paired95percent interval for C_B-minus-random exact B success must additionally have lower bound strictly greater than0.",
+      "minimums_meaning": "All point thresholds are inherited unchanged from DEV. The additional TEST interval criteria were fixed before TEST outputs. Retention75percent is a point requirement, not a requirement that its CI lower bound exceed75percent."
+    },
+    "across_seed_decision": "All three seeds must pass every implementation, support, point-effect and interval requirement to call cross-story transfer confirmed across these seeds. Show each seed and failed criterion separately; no pooled mean, best seed or changed layer can rescue a failed claim. Complete-task TEST competence and matched baselines are reported separately and remain necessary for the overall project conclusion.",
+    "uncertainty": "Exactly2000 recipient canonical-source-URL cluster bootstrap draws, NumPy default_rng1729. Keep a source's event/role/direction/stratum/control records together. Use the same deterministic bootstrap scheme per seed and population. Intervals condition on the selected trained model, fixed TRAIN bank, deterministic assignment and inherited layer; they do not integrate over a new donor population or the universe of training seeds.",
+    "overlap_sensitivity": {
+      "source": "results/causal_confirmation/overlap_sensitivity.json",
+      "frozen_rule": "The same37 pre-neural TEST events already flagged by any normalized contiguous25-word sequence shared with TRAIN. Copy exact IDs/rule/hash; do not recompute an outcome-dependent exclusion.",
+      "analysis": "Full official TEST paired population remains primary. Separately repeat all and recipient-both-correct summaries and the same gate calculation after excluding flagged recipient events; report resulting support and intervals. This is sensitivity analysis, not an alternative score chosen to pass.",
+      "interpretation": "A reversal or substantial loss of effect weakens robustness and must appear in conclusions. Failing minimum support on the smaller subset is inconclusive sensitivity, not proof of no effect. The flag does not establish label leakage or duplicate whole examples."
+    },
+    "diagnostics": "Retain all per-role-pair, event-type and order-stratum results, including descriptive{origin,destination},{giver,recipient},{communicator,recipient} subsets if present and zero counts otherwise. These are approximate role-category contrasts, not gold NER matching. Report natural donor correctness without filtering, copy opportunities, donor reuse and intervention norms.",
+    "artifacts": "Before outputs: independently auditable TEST pairs/exclusions, fixed bank and code/input/protocol hashes, exact overlap flags and master freeze. Afterwards: every raw FP32 logit, noise seed/norm, self/replay/restore output, complete decoded Counters, exact pair-index coverage, population/stratum summaries, bootstrap samples, per-seed and combined decisions. Preserve negative results.",
+    "scientific_limits": [
+      "TRAIN donor stories were seen in training; conditional recipient-source intervals do not establish unseen-donor generalization.",
+      "Opposite answer order controls a position-related explanation but does not exclude role-word identity, answer-type, named-entity-type or event-schema shortcuts.",
+      "Whole query-state replacement mixes features and can create incompatible activation combinations; success does not isolate a unique abstract role variable and failure does not prove no role representation.",
+      "Given gold event trigger/type and selected local windows are narrower than end-to-end event extraction.",
+      "Interchange interventions, EAE causal debiasing and role-representation analysis already exist; contribution is controlled empirical analysis, not a first causal method or guaranteed publication."
+    ],
+    "course_boundary": "These criteria are research planning and empirical claim standards, not official CS230 grade boundaries. Mature-method training, baselines and honest controlled analysis can support a student project; final analysis remains the students' responsibility."
+  },
+  "editorial_omissions": []
+}

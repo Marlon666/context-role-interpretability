@@ -1,0 +1,73 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/lexical_control_protocol_draft.json",
+  "original_sha256": "78ff6cdfd2d3dc1f19d775a03abc353512faf6b93b18ed543d113c5c09f090e6",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "rams-dev-donor-information-removal-v1",
+    "status": "DESIGN_FIXED_BEFORE_NEW_CONTROL_OUTPUTS_PENDING_IMPLEMENTATION_AUDIT",
+    "scope": "New DEV-only diagnostic, seed17, internal layer2; no new training and no TEST-driven parameter choice. Do not alter any earlier protocol, threshold or claim gate.",
+    "plain_question_zh": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "population": "Exactly the1762 opposite_order directed cases from the frozen cross_story_dev/pairs.jsonl, in original order. No new donor selection, support filtering or same-order fallback. Use the same natural recipient-both-correct subset as the original natural forward; its previous DEV support was320 directions/94 source URLs. Reconfirm equality, never redefine it using altered-donor answers.",
+    "checkpoint": "The unchanged full seed17 checkpoint and threshold0 used in cross_story_dev/execution.json. Layer2 is inherited, not chosen using this diagnostic. Recipient input, mask, weights, original word spans and decoder remain unchanged.",
+    "conditions": {
+      "N_natural": "Original TRAIN donor input and attention mask. Recompute D_A/D_B and every recipient intervention as a reference, comparing all layer2 raw logits to the frozen original cross-story outputs within1e-5.",
+      "P_prefix_only": "Keep the original donor input IDs and positions. Preserve its original attention-mask values at positions0..63, including the role, event-type and trigger fields. Set every mask value at positions64..511 to0, including context, trailing context SEP and padding. The donor body cannot act as an attention key at any layer.",
+      "R_role_only": "Keep all original donor IDs and positions but set the attention mask to0 except position0 CLS, position1 literal role, position2 colon, all originally active role-field token positions and position63 prefix SEP. Validate the actual tokenizer IDs and preparation layout. Never open an originally masked PAD position. Event/type/trigger framing and contents are all masked.",
+      "meaning": "P tests the necessity of the donor's specific body text for this transfer procedure; it still contains event type and trigger information. R additionally removes those fields. Neither condition changes or removes the recipient story, where the output answer must still be found."
+    },
+    "operations": {
+      "paired_reference": "For each mode m in{N,P,R}, cache native donor role-query states h_mA and h_mB at the output of transformer block2. Patch R_A query sites with h_mA (same_role) or h_mB (cross_role), leaving every other recipient state and its mask untouched.",
+      "random": "For each mode use the same four deterministic Gaussian directions/seeds103,211,307,401 as the original cross-story protocol. Replace recipient query states with h_mA+noise, where ||noise||_F=||h_mB-h_mA||_F. Reuse the original stable-seed inputs without a mode suffix, giving common random directions across modes. Do not use the natural-mode norm for P/R or normalize each token separately.",
+      "self_replay_restore": "Self-patch recipient states, run one identity-hook replay per batch and an unmodified recipient forward after each mode's hooks are removed; require max full-logit difference<=1e-5 and equal decoded Counters. Every hook has try/finally cleanup. FP32 eval/no_grad, dropout and TF32 disabled.",
+      "no_modified_donor_accuracy": "The masked donor is no longer an ordinary labelled extraction example. Do not score P/R against the original donor span labels, or call a label invalidation an accuracy drop. Its role-site states are the object of this diagnostic.",
+      "reference_boundary": "N must reproduce the previous raw natural_A/natural_B, same_role, cross_role, self and four random logits for these exact cases. A mismatch stops interpretation; it is not a new scientific result."
+    },
+    "mask_sanity": {
+      "positions": "Validate prefix_length64, role field positions3..10, tokenizer([CLS]), tokenizer('role:') and tokenizer([SEP]) against actual prepared IDs. Within each D_A/D_B pair the mode masks must be identical and differ only in permitted input role IDs.",
+      "unchanged_layout": "All512 IDs are unchanged; no deletion, token shifting, replacement text, new position IDs or additional token is introduced. Only the donor attention mask changes.",
+      "invariance": "For P/R, group different donor rows by the exact active-position/visible-token pattern. Query states for an identical visible pattern must agree within1e-5. In R, this implies the same role words at the same positions have story-independent states by construction; record this as an implementation sanity, not an empirical discovery of abstraction.",
+      "finite": "All compared states, logits and norms must be finite. Save failures inside the new diagnostic directory without overwriting any prior study."
+    },
+    "metrics": {
+      "margin": "Use unchanged S(x)=max over slots of start[x_start]+end[x_end]-start[CLS]-end[CLS] and M=S(recipient_goldB)-S(recipient_goldA). These are raw scores, not probabilities; do not divide by natural margin gaps.",
+      "behavior": "Exact B success means the entire decoded recipient span Counter equals{goldB:1}. Same-role A retention analogously requires exactly{goldA:1}. Keep the original threshold, same-sentence boundaries, multiplicity and capacity.",
+      "natural_subset": "For behavioral retention/noninferiority use the fixed original natural recipient-both-correct subset. Always report the all-1762 population first, including support and source counts. Never restrict by modified-donor or intervention correctness.",
+      "noninferiority": "For each of P/R, paired differences from N are computed case by case on that fixed subset: cross_role exact-B success(mode)-cross_role exact-B success(N), and same_role exact-A retention(mode)-same_role exact-A retention(N). A one-sided retained-performance claim requires the lower endpoint of the paired95percent percentile bootstrap interval to be strictly above-0.05 for BOTH differences. This is a5percentage-point tolerance, not a test of identical outputs.",
+      "specificity": "For each mode report all-eligible cross_role-minus-random margin and exact-B behavior contrasts, and cross_role-minus-same_role contrasts. A positive retained-transfer interpretation requires BOTH the all-eligible target-minus-random margin interval lower bound>0 and the fixed-both-correct exact-B-minus-random success interval lower bound>0.",
+      "output_fidelity": "Report full-Counter agreement of mode cross_role with N cross_role and with natural recipient_B. Separately report agreement with natural recipient_B among its incorrect cases, and among incorrect nonempty answers. Shared null outputs must not be presented as detailed copied reasoning errors.",
+      "norms": "Record each mode's query-state RMS/norm, h_mB-h_mA norm, same_role-minus-recipient and cross_role-minus-recipient norms, actual random increments, per-token norms and active donor-key counts. No post-hoc recentering or RMS matching is performed."
+    },
+    "statistics_and_decision": {
+      "bootstrap": "2000 paired recipient canonical-source-URL bootstrap draws with NumPy default_rng1729. Keep all directions and modes for a source together. Intervals condition on the fixed TRAIN donor bank, selected layer/checkpoint and this DEV population; this is exploratory DEV evidence, not new held-out confirmation.",
+      "minimum_fixed_both_correct_directions": 100,
+      "minimum_fixed_both_correct_urls": 50,
+      "minimum_same_role_A_retention": 0.75,
+      "noninferiority_margin": 0.05,
+      "positive_mode": "A mode retains the role-control effect only if all numerical/reference checks pass, original-subset support meets100/50, same-role A retention>=0.75, both noninferiority bounds exceed-0.05, all-eligible cross_role-minus-random margin has positive95percent lower bound, and fixed-both-correct cross_role-minus-random exact-B success also has positive95percent lower bound. Report all-eligible accuracy changes alongside this gate. Do not hide a behavioral collapse behind a margin shift.",
+      "both_P_R_retain": "The donor body, event type and trigger fields are not necessary inputs for producing the measured transferable role-control effect under this intervention. This favors a reusable query/task-selection signal over a requirement for donor-specific facts. It does not show those facts are unused in the original natural run, or explain how the recipient computes the answer.",
+      "P_retains_R_fails": "The donor body is unnecessary for this effect, while the event/trigger prefix or the altered attention distribution may matter. The experiment cannot isolate which explanation caused R to fail.",
+      "mask_modes_fail": "Do not infer that donor facts are necessary. Masking changes attention normalization and can produce atypical states; failure is ambiguous. Report this as unresolved, not a positive relational-understanding result.",
+      "accuracy_retains_predictions_change": "If noninferiority passes but full-output agreement is low, say accuracy was retained within the prespecified tolerance while detailed predictions changed; do not call the computations equivalent.",
+      "no_cherry_picking": "Always report N,P,R and both success/failure criteria. No new layer, donor, mask, scaling or threshold is chosen after outputs. This diagnostic may narrow the project claim rather than produce a more impressive score."
+    },
+    "critical_limits": [
+      "Masking context changes softmax attention normalization and active-key counts even though positions are unchanged. P/R can be out of the training distribution; their failure is not a clean necessity result.",
+      "Successful P/R interventions establish sufficiency of these alternative donor states for this procedure, not absence of context use in natural donor computation.",
+      "R still contains the explicit role word, its learned embedding and all model weights. A successful result is compatible with a lexical task-identity code, not proof of pure lexical semantics or abstract social reasoning.",
+      "The recipient still receives all context. This experiment does not say recipient facts are unnecessary, nor test ordinary accuracy improvement.",
+      "Equal random-delta norms control perturbation size within a mode but do not put masked states back on the natural activation distribution.",
+      "The5percentage-point noninferiority tolerance concerns population-level behavior on the fixed natural-correct subset; it does not certify that every individual case is unaffected or that no case benefits from donor facts."
+    ],
+    "alternative_not_run": "A leave-source-out mean of paired natural TRAIN role states could triangulate the result without masking donor inputs. It is not cleaner by default: averaging changes norms, may leave the natural state distribution and preserves population-level story/schema correlations. It also introduces support/averaging choices. Do not add it automatically to rescue a failed mask result; define a separate prospective experiment if needed.",
+    "artifacts": "Freeze new protocol/runner/input/model/reference hashes and the exact opposite-order case list. Save all N/P/R raw FP32 recipient logits, mode donor query states/logits, random seeds/norms, self/replay/restore outputs, finite/mask/invariance/reference checks, per-case Counters, all and fixed-subset summaries, paired bootstrap samples and every decision. Use a new isolated results/lexical_control_dev directory.",
+    "course_value": "This is an alternative-explanation test that can reduce an overstrong interpretability claim. A finding that a word-like task signal suffices is useful only when reported with the model's remaining extraction errors and its limits, not advertised as newly discovered relational understanding."
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.plain_question_zh",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

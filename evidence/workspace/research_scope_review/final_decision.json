@@ -1,0 +1,51 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_scope_review/final_decision.json",
+  "original_sha256": "cdb7f241919f5651b3ed0752a53bff46978e816ca3d01724925ebc13febacb6a",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "VALIDATED_NEXT_PROJECT_TOPIC_SELECTED_RESEARCH_BRIEF_COMPLETE",
+    "updated_utc": "2026-10-31T09:57:24.029543+00:00",
+    "recommended_title_zh": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "scope_completed": "Local empirical feasibility screening, alternative-explanation controls, literature/course assessment and readable four-page brief. This is not a completed student-authored final course submission.",
+    "application_change": "From empathy-expression classification to factual event-role extraction; retains the context-use and internal-causal-analysis theme under the user-authorized scope change.",
+    "dataset": "Official RAMS1.0c; human annotations; 7329/924/871 event train/dev/test splits; given event trigger/type.",
+    "training": "DistilBERT, six layers, about66M parameters; full, roleblind and fixed-encoder arms, three seeds each, threeepochs; all runs completed on local RTX5090.",
+    "course_judgment": "Substantive training plus controlled component analysis fits the official CS230 project route. Novelty is a limited empirical analysis; no instructor approval, high-grade guarantee or paper readiness is claimed.",
+    "scientific_summary": {
+      "full_test_mean_F1": 0.4556042253250741,
+      "roleblind_test_mean_F1": 0.22405088191373837,
+      "native_and_cross_test": "All three fixed-seed confirmations passed; conditional switch rates are not full-task accuracy.",
+      "wrong_answer_reproduction": "CrossTEST nonempty natural-target errors reproduced89.4-92.7%; repaired only2.3-3.6%; post-hoc exploratory.",
+      "new_lexical_control": "P and R both FAILED the prespecified joint5pp noninferiority requirement. Strong residual role-control effects remain. Masking confounds prevent a necessity or abstract-understanding claim."
+    },
+    "single_priority_next_month": "Train and evaluate meaning-preserving unseen role-query wordings, establish natural task competence first, and compare paired internal effects under matched budgets. Use a new source-disjoint evaluation plan; the observed TEST is not a new selection set.",
+    "limitations": [
+      "Roles versus role-word identity and answer type are not disentangled.",
+      "Cross-sentence task failure is measured, not causally explained.",
+      "The modified donor input is out of distribution; failure of masking does not prove donor facts necessary.",
+      "Both students must understand, verify and independently write their core course analysis and disclose assistance."
+    ],
+    "no_live_gpu_runs": true,
+    "paid_cloud_used": false,
+    "master_test_freeze_sha256": "1312c0c4cab98af967464ef06b01dd439b4f620e8571fe0940e01887bfa6f2d5",
+    "evidence_sha256": {
+      "research_rams_roles/results/confirmation_test/task_analysis.json": "45c7596f0203553fcf1c6222007b9c0dbdfd64cc27add7318eeed8eba1f4cfea",
+      "research_rams_roles/results/causal_confirmation/independent_verification.json": "1cd10f29fd3b8012751328ca308034ce980354ca2aa49d9394c6398043f3d40c",
+      "research_rams_roles/results/cross_story_confirmation/independent_verification.json": "f254a75d6dbdf8333876f0bf3ce4ce6f9da523b972c657de0f728fcb89eab34a",
+      "research_rams_roles/results/wrong_answer_analysis/concise_summary.json": "a0a63bc27a276646e0534e9b12105acdbb5d39fba8acc16ebfcb060a54750dd5",
+      "research_rams_roles/results/lexical_control_dev/independent_verification.json": "3dfe8a51a63e8fc1d12a3ec3a98938c465a7a8669bcdf07c1840aa990155dd44",
+      "research_rams_roles/course_readiness_assessment.json": "e1241d4834ddaf81eb08b3e42e7bb5a509278106d6a342721a34d9409ba2b1f8",
+      "research_rams_roles/results/independent_course_topic_review.json": "93ab12f7a73d2913248453b14d57ef3bd4487d1c1460862cd6f3d2b7aa83c93f",
+      "output/pdf/cs230-role-interpretability-brief.pdf": "fda623ba656d8b39a8838c4b17a5e7e4462800f2258b8c977d82a0d839be2cee",
+      "output/pdf/cs230-role-interpretability-brief-qa.json": "22729b329d937b971596d058ebc823ba2f150e4a5b5572e5361b7858f7daebfa"
+    }
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.recommended_title_zh",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

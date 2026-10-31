@@ -1,0 +1,201 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_context_transfer/protocol.json",
+  "original_sha256": "5107ff12f1b6bdf88154ddff8b158c5e0a9c8b2e2c58a1fc712f7872c8f26076",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "schema_version": "epitome-pretrained-pair-feature-transfer-v1",
+    "status": "FIXED_BEFORE_NEW_TRANSFER_TRAINING_RESULTS",
+    "primary_question_zh": "[Editorial narrative omitted from this English evidence view; see docs/experiment-history.md.]",
+    "scope": "Keep the original EPITOME Interpretations proposal. This is standard feature transfer and function-preserving regularization, not a new architecture or proof of semantic empathy. Forgetting is a possible observation, not a required outcome.",
+    "old_root": "${EMPATHY_PILOT}",
+    "pretrained_path": "${EMPATHY_PILOT}/models/distilbert-base-uncased",
+    "source_ro_root": "${WORKSPACE}/research_context_fusion",
+    "source_learning_root": "${WORKSPACE}/research_context_learning",
+    "data_root": "${WORKSPACE}/research_context_training/data",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "development_basis": {
+      "observed": "Previous fusion passed implementation audit but failed scientific routes: its auxiliary pairing was weak. TRAIN/DEV diagnostics then fit64training quartets and obtained useful frozen-foundation matching features;seed17 fixed2000-step MLP DEV quartet accuracy86.49/82.16percent,while rowCE3.13/3.50 showed overconfident probabilities.",
+      "interpretation": "The source provides an empirically usable correspondence-ranking function, not calibrated semantic confidence. Its success motivates transfer instead of another from-scratch architecture.",
+      "test_history": "Original TEST was already examined in multiple earlier studies. All future results here are exploratory on training-held-out examples, not a fresh confirmatory test. This new design and fixed checkpoints are frozen before transfer outputs; no best seed,arm or checkpoint will be selected from TEST."
+    },
+    "data": {
+      "natural_counts": {
+        "train": 2113,
+        "val": 451,
+        "test": 452
+      },
+      "natural_group_counts": {
+        "train": 2079,
+        "val": 446,
+        "test": 446
+      },
+      "quartets_per_policy": {
+        "train": 995,
+        "val": 185,
+        "test": 193
+      },
+      "policies": [
+        "random",
+        "hard"
+      ],
+      "natural_gold": "Existing human Interpretations label2 versus0/1 on original pairs only.",
+      "quartet_order": [
+        "C1R1",
+        "C1R2",
+        "C2R1",
+        "C2R2"
+      ],
+      "quartet_gold": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "auxiliary_construct": "Observed dialogue correspondence,not semantic suitability. No counterfactual empathy labels for swapped cells.",
+      "visibility": "Unchanged prepared body token IDs and source-group splits. The trainable main R encoder uses the NEW fusion response-only162-token framing;frozen foundation means use exactly the original visible body IDs,not recovered truncated text.",
+      "policies_not_independent": "Random/hard reuse source groups and are analysed separately. Hard means context-TFIDF neighbour pairing within response-length buckets,not guaranteed harder."
+    },
+    "source_models": {
+      "response_only": "source_ro_root/checkpoints/response_only_s{seed}.safetensors from the completed NEW fusion study,with native162response inputs,preclassifier,ReLU,dropout0.2 and main classifier. This is distinct from the older historical256input baseline.",
+      "matching_features": "Frozen foundation response/context body means u,v. Form x=[u,v,abs(u-v),u*v],3072dimensions. Apply the unchanged TRAIN-only input center/scale from source_learning_root/features/train_scaler.npz.",
+      "matching_hidden": "h0=ReLU(W0*x_scaled+b0),256dimensions;source pair logits=V0*h0+c0. Preserve exact feature ordering,input scaler and masking.",
+      "local_source_paths": "source_mlp/seed_{seed}/step2000.safetensors plus source manifests. Seed17 is copied with identical file/state hash from source_learning_root/checkpoints/frozen_mlp_s17_step2000.safetensors. Seeds29/43 use the same fixed recipe below;no source checkpoint selection.",
+      "source_mlp_training": {
+        "steps": 2000,
+        "hidden_size": 256,
+        "dropout": 0.0,
+        "batch_quartets": 32,
+        "batch_cells": 128,
+        "aux_policy_counts": {
+          "random": 16,
+          "hard": 16
+        },
+        "learning_rate": 0.001,
+        "weight_decay": 0.01,
+        "gradient_clip_norm": 1.0,
+        "optimizer": "AdamW",
+        "schedule": "Constant learning rate;cycling shuffled per-policy queues from NumPy default_rng(20261108+seed),identical algorithm to diagnostic source17.",
+        "loss": "Mean rowwise correspondence CE;encoders frozen and eval. Set seed before default PyTorch Linear initialization.",
+        "eval_steps": [
+          0,
+          400,
+          1000,
+          2000
+        ],
+        "selection": "Fixed final2000 for every seed,not best validation checkpoint. Record all source TRAIN/DEV curves. All transfer arms use their paired seed's same source."
+      },
+      "no_extra_c_route": "Frozen meanR is a separate foundation representation and is not taken from the evolving trainable R encoder. All current-context influence on either output enters solely through h."
+    },
+    "transfer_architecture": {
+      "main_response": "r=the source response-only encoder's CLS,updated by its own response-only input;the main R encoder never sees C.",
+      "student_hidden": "h_theta=ReLU(W_theta*x_scaled+b_theta),initialized exactly from h0. This small hidden map is trainable in transfer arms;frozen input means and input scaler never change.",
+      "main_scale": "For each seed and hidden dimension j, s_j=sqrt(mean over all TRAIN quartet cells of h0_j^2). Replace s_j<1e-6 with1. Save this positive diagonal RMS scale once;do not center h or refit scale after training. Only main head reads h/s.",
+      "main_readout": "p=W_R*r+b_R+W_h*(g*h/s);main logits=classifier(dropout(ReLU(p))). W_R,b_R,classifier initialize from the paired sourceRO. W_h is768-by256,zero initialized,no bias. Keep the original RO affine path separate from the zero branch to preserve its evaluation logits rather than changing the GEMM layout.",
+      "fixed_pair_readout": "pair logits=V0*(g*h)+c0. V0,c0 are frozen source output weights,bias. It has no R_CLS bypass and always reads raw h,not RMS-scaled h.",
+      "shared_intervention_site": "Gate or replace raw h BEFORE the main/pair split. Gate0 therefore removes the complete h contribution to BOTH heads;do not only zero mainW_h and claim the pair route was removed.",
+      "initial_behavior": "At step0 every main arm equals its sourceRO logits because W_h0. With g1,the fixed pair readout reproduces sourceMLP raw logits. These are engineered initialization checks,not learned scientific findings.",
+      "gate_limit": "h contains information about both R and C. Zeroing it also removes a response-dependent transform;actualC versus fixed-context-mean and natural-donor controls are essential."
+    },
+    "training": {
+      "arms": [
+        "response_only",
+        "transfer_main",
+        "transfer_retain",
+        "pairing_control"
+      ],
+      "total_transfer_runs": 12,
+      "steps": 400,
+      "main_batch_size": 16,
+      "aux_batch_size": 128,
+      "aux_quartets_per_step": 32,
+      "aux_policy_counts": {
+        "random": 16,
+        "hard": 16
+      },
+      "encoder_learning_rate": 2e-05,
+      "existing_readout_learning_rate": 2e-05,
+      "transfer_learning_rate": 0.0001,
+      "retention_weight": 0.5,
+      "optimizer": "AdamW",
+      "weight_decay": 0.01,
+      "gradient_clip_norm": 1.0,
+      "warmup_steps": 40,
+      "schedule": "Linear warmup then decay to zero at fixed400updates",
+      "precision": "BF16 training autocast;FP32 evaluation,saved logits and teacher margins",
+      "arm_specs": {
+        "response_only": {
+          "gate": 0,
+          "main_target": "human empathy label",
+          "retention_weight": 0.0,
+          "effective_updates": "R encoder,original preclassifier and main classifier only;W_h,h and fixed pair head receive no gradient"
+        },
+        "transfer_main": {
+          "gate": 1,
+          "main_target": "same human empathy label",
+          "retention_weight": 0.0,
+          "effective_updates": "R encoder,original readout,W_h and h;pair head remains frozen"
+        },
+        "transfer_retain": {
+          "gate": 1,
+          "main_target": "same human empathy label",
+          "retention_weight": 0.5,
+          "effective_updates": "same as transfer_main;additional fixed-old-pair-function matching loss updates h"
+        },
+        "pairing_control": {
+          "gate": 1,
+          "main_target": "balanced correspondence labels on quartet cells,not empathy",
+          "retention_weight": 0.0,
+          "effective_updates": "same parameter set as transfer_main;the formerly empathy main output is now a correspondence output"
+        }
+      },
+      "main_exposure": "The three empathy arms share exactly6400natural-example exposures and the original sourceRO initial weights within seed. Reuse the frozen fusion main-indices schedule. Pairing-control instead receives6400balanced quartet-cell exposures through the SAME main head;its update count and batch size match,but its input distribution and targets differ.",
+      "forward_matching": "Every arm computes the same main16 plusaux128 h rows each step. Trainable mainR encoder processes only main16;aux128 uses cached frozen foundation means and the student h map. Only transfer_retain attaches the auxiliary matching loss. Pairing-control main16 is selected from the scheduled balanced quartets. No trainable pair readout can compensate for hidden drift.",
+      "checkpoint_selection": "All12 final400 checkpoints fixed before TEST and all reported. DEV at0/100/200/300/400 is a descriptive learning curve only. No best checkpoint/seed selection.",
+      "gradient_records": "Save main and retention losses every step;at fixed steps1/100/200/300/400 record their gradient norms on h and W_h separately,plus combined norm. The retention loss starts nearzero by construction;record numerical drift rather than claiming a gradient-free failure proves no benefit.",
+      "auxiliary_schedule": "For each seed,use independent per-policy cycling shuffled queues with NumPy default_rng(20261111+seed). Each step takes16random and16hard TRAIN quartets,preserving all4cells. Save400steps before training. For pairing-control main16,take the first2random and first2hard quartets from that same step,not the first16cells from one policy.",
+      "auxiliary_cell_exposures_per_run": 51200
+    },
+    "retention_objective": {
+      "teacher": "Frozen sourceMLP function for the paired seed,on the same TRAIN quartet cells. Save teacher margins t=logit1-logit0 and exact input IDs.",
+      "normalizer": "sigma=population std of teacher margins over all TRAIN quartet cells,both policies together. Use max(sigma,1e-6);save sigma and verify it independently. Do not fit using DEV/TEST.",
+      "formula": "L_retain=mean(((m_theta-t)/sigma)^2),m_theta=(V0*h_theta+c0)_1-(V0*h_theta+c0)_0. Main loss is human-label CE;total=mainCE+0.5*L_retain only in transfer_retain.",
+      "meaning": "Standard normalized logit-function matching. It retains the source's uncalibrated ranking/logit function,not semantic truth or calibrated probabilities. Original rowCE was close to saturated on TRAIN,which motivated this smoother change penalty.",
+      "limits": "Preservation on TRAIN need not preserve DEV/TEST function;measure both. A retained classifier function does not establish unchanged full information content of h."
+    },
+    "primary_sources": [
+      {
+        "url": "https://aclanthology.org/D17-1070.pdf",
+        "role": "Established sentence-pair matching features[u,v,absdiff,product];our frozen DistilBERT use is an adaptation."
+      },
+      {
+        "url": "https://arxiv.org/abs/1503.02531",
+        "role": "Teacher-output/logit matching has established distillation precedent;normalized binary-margin MSE here is a specified adaptation."
+      },
+      {
+        "url": "https://arxiv.org/abs/1606.09282",
+        "role": "Preserving old predictive functions during new-task learning has existing precedent. This study has original auxiliary TRAIN data and is not an exact Learning-without-Forgetting replication."
+      },
+      {
+        "url": "https://aclanthology.org/2020.emnlp-main.425/",
+        "role": "Original EPITOME construct and context-aware empathy-classifier work;not a new dataset/application claim."
+      }
+    ],
+    "freeze_and_reporting": "Freeze this protocol,causal_protocol,source-model manifests,input/scaler/RMS/teacher hashes,schedules,training and analysis code before transfer outputs. Preserve failures. Separate source learning,pairing-control capacity,main-label usefulness and functional drift. Passing a local planning gate is not an official CS230 grade guarantee or a publication claim.",
+    "output_naming": {
+      "main_logits": "Main output;human empathy labels in the three empathy arms,provenance labels in pairing_control",
+      "pair_logits": "Fixed source pair readout on the intervened rawh;never labelled empathy logits"
+    }
+  },
+  "editorial_omissions": [
+    {
+      "pointer": "$.primary_question_zh",
+      "reason": "non-English narrative replaced; see English research history"
+    }
+  ]
+}

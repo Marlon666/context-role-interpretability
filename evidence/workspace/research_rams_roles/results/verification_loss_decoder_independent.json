@@ -1,0 +1,18 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/verification_loss_decoder_independent.json",
+  "original_sha256": "8658ae7fa55088959566328234a96d02e92a5926e7fa530c2cf7436c7c0c4860",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "decoder_reference_cases": 100,
+    "pit_loss_reference_batches": 50,
+    "maximum_loss_absolute_error": 1.5420960397527494e-07,
+    "gpu_used": false,
+    "pretrained_loaded": false,
+    "runner_sha256": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+    "verifier_sha256": "8d03fc80fad679b45b5f87a8caa10a64d9c2f56e5f6d5fc796282d025792d168"
+  },
+  "editorial_omissions": []
+}

@@ -1,0 +1,86 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/causal_dev_selection_freeze.json",
+  "original_sha256": "1312c0c4cab98af967464ef06b01dd439b4f620e8571fe0940e01887bfa6f2d5",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "FROZEN_BEFORE_TEST_NEURAL_INFERENCE",
+    "created_epoch": 1793438092.238425,
+    "created_utc": "2026-10-31T09:14:52.238425+00:00",
+    "selected_checkpoint_manifest_sha256": "05c4eb251a89b0de33a1545d9d5355d466773eb7a136a25d96e757e4587b4168",
+    "primary_selection": {
+      "native_layer": 2,
+      "confirmation_protocol_sha256": "d99f1d2b0f66ab930c0572e8e1826fefb0c4ff14ad58eac0fcc40c2bf4d947c5",
+      "native_test_preparation_sha256": "487ad125514af3f53bcaa18f36cddd0b8979b45c6112bfb712a9dbb4acf41a6e",
+      "cross_story_confirmation_protocol_sha256": "a2029d595826dce667ad986e6f23f4ef8c07c96fe17f80ac2779b1ad1ac0042f",
+      "cross_story_test_preparation_sha256": "2bd0a708313cf6aae6f21d2610dc1dc012c524c0cb1f7d30b5c4b1a2f1297223",
+      "cross_story_dev_summary_sha256": "9bb92e8f7e80dc1ba290f61afd0a51a6518af679cfac038a4b2d859b7fb31281",
+      "cross_story_dev_protocol_sha256": "5ddd2f838833b0a9bc1b784b7722e4892f2381c6d7c957e46294e9b6209dfb85",
+      "task_analysis_code_sha256": "d70054fdc55db7ed076164113ac64503c06c1f190f35857d052b539896935a28"
+    },
+    "selection_evidence": {
+      "results/causal_dev/summary.json": "c3db8fc896977f4367b346e1166dea5907398c9644a69e13ca19382de3168c7e",
+      "results/cross_story_dev/summary.json": "9bb92e8f7e80dc1ba290f61afd0a51a6518af679cfac038a4b2d859b7fb31281",
+      "results/causal_dev/independent_verification.json": "60cc87cbeb43342c3be0e40edc59379c6296fad04dfc4935ddcb9478fdb23e6c",
+      "results/cross_story_dev/independent_verification.json": "ce70f0ca84e46df496b1e101e713e24ebe77752b4e01e34f734117950ae71cfb",
+      "results/cross_story_dev/independent_pair_review.json": "f934fe0c7b940c990f03803a4f912bed819dc8f61a5fab1a1c83a45da8c417e9",
+      "results/causal_dev/independent_replay/summary.json": "198d1df8bf999fc0f960feed00dd461a05f1e5294102576a359904dea6961f72",
+      "results/cross_story_dev/independent_replay/summary.json": "53bdf47c9f6a753b3b7571c6c96561a1338b6a5431bd1e697f912d58d8c360f2",
+      "results/repeated/independent_selection_review.json": "db0452ae75d8807fed19afc01ead1a11fa883c26e687b2efbdaadcc489052bd4",
+      "results/repeated/secondary_results_checks.json": "cac5a29719e6570e6d10e6ba33aca83f48fde6a7aa9d08ace5ca4e0718b82bf5",
+      "results/causal_confirmation/independent_preparation_verification.json": "f1cb481bbfd7da68cd3fb4ab62a19bb2e811aa600ee59e857ce13504b47d4883"
+    },
+    "checkpoints_and_thresholds": {
+      "full_s17": {
+        "epoch": 3,
+        "threshold": 0,
+        "checkpoint_sha256": "477614461fd758163662d406c80a437460bad92425c14cf7d09e7d7be0b6452b"
+      },
+      "frozen_encoder_s17": {
+        "epoch": 3,
+        "threshold": -3,
+        "checkpoint_sha256": "f48a95aa4ab79f6f64b9e5d775c0d5743c383621eb1387b43fa81e4f5bea3894"
+      },
+      "roleblind_s17": {
+        "epoch": 2,
+        "threshold": -3,
+        "checkpoint_sha256": "555ec70647784f1539ed2f484d96f41cc3e329caee2083fbf238033f2002f8ec"
+      },
+      "full_s29": {
+        "epoch": 3,
+        "threshold": -1,
+        "checkpoint_sha256": "0c31153e29cf446bb858803f3a93e962a20066b57724653709af904ad3c47824"
+      },
+      "frozen_encoder_s29": {
+        "epoch": 3,
+        "threshold": -3,
+        "checkpoint_sha256": "8e10e67383b59bf4107e068834bb7d16c62dcce669eb940235fface7ce4c054f"
+      },
+      "roleblind_s29": {
+        "epoch": 3,
+        "threshold": -2,
+        "checkpoint_sha256": "cbbb69d9fbff2cadaa2808774e097c0b0d4effe3070b4919dec32574cb9da1b6"
+      },
+      "full_s43": {
+        "epoch": 3,
+        "threshold": 0,
+        "checkpoint_sha256": "ec6cdb60449f1ae001cef683ffa47db8cbf1189594230ba9e03fd1241bbb806e"
+      },
+      "frozen_encoder_s43": {
+        "epoch": 3,
+        "threshold": -3,
+        "checkpoint_sha256": "cf4eb5f23adc9fc398264a8619da65490da471e0e49a496783ec2bc4b42b57fe"
+      },
+      "roleblind_s43": {
+        "epoch": 3,
+        "threshold": -2,
+        "checkpoint_sha256": "6a897e0fd18ed237c264bc6d93f0c4528d41d973d739b0a16a83a2fa8dd85470"
+      }
+    },
+    "rules": "One fixed layer2 for all3seeds; complete official TEST task score, native same-story and cross-story opposite-order primaries, all previously written gates unchanged. No TEST layer/threshold/model/donor selection. Overlap exclusion remains sensitivity only.",
+    "test_execution_files_absent_at_freeze": true,
+    "new_scope": "A test of causal role-query control in an extractive model, not a psychological empathy measure or proof of humanlike understanding."
+  },
+  "editorial_omissions": []
+}

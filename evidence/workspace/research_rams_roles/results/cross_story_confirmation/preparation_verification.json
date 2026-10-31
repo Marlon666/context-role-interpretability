@@ -1,0 +1,110 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/cross_story_confirmation/preparation_verification.json",
+  "original_sha256": "77c35ea2c09cedd848230645cca1c044b6008ded29f5fd92a67792b9a93c887a",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "checks": 345019,
+    "failed_checks": 0,
+    "failures": [],
+    "seeds": {},
+    "derived": {
+      "coverage": {
+        "annotation_selected": {
+          "opposite_order": {
+            "unordered_recipients": 728,
+            "directed_recipients": 1456,
+            "recipient_urls": 233,
+            "donor_urls": 487,
+            "event_types": 92,
+            "selected_unique_donor_events": 575,
+            "maximum_reuses_of_one_donor": 3
+          },
+          "same_order": {
+            "unordered_recipients": 727,
+            "directed_recipients": 1454,
+            "recipient_urls": 233,
+            "donor_urls": 508,
+            "event_types": 94,
+            "selected_unique_donor_events": 604,
+            "maximum_reuses_of_one_donor": 3
+          },
+          "both_order_strata_unordered_recipients": 710
+        },
+        "test_base_unordered_pairs": 748,
+        "fixed_train_bank_unordered_pairs": 6833,
+        "directed_cases": 2910,
+        "excluded_unordered_strata": 41,
+        "overlap_flagged_test_events": 37,
+        "overlap_flagged_directed_cases": 192,
+        "dev_helper_parity_cases": 3524,
+        "canonical_source_overlap": 0,
+        "selection_uses_neural_outputs": false
+      }
+    },
+    "input_sha256": {
+      "${WORKSPACE}\\research_rams_roles\\verify_cross_story_confirmation.py": "f573672903c1f4769c2c0498f9861e4629213d0b1e2e5fa2d8a4122b9512d2ce",
+      "${WORKSPACE}\\research_rams_roles\\verify_cross_story.py": "2bbcff90c8863503fd995ea7ec6737c9b6c1ea9414421de59909a5f50938d6c9",
+      "${WORKSPACE}\\research_rams_roles\\verify_causal.py": "4a81d4b8060307fd5cd5ebff3f164af0ecdd8af0cdfc74f93ef4330ecfb77ad0",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_dev_selection_freeze.json": "1312c0c4cab98af967464ef06b01dd439b4f620e8571fe0940e01887bfa6f2d5",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\selected_checkpoint_manifest.json": "05c4eb251a89b0de33a1545d9d5355d466773eb7a136a25d96e757e4587b4168",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\preparation.json": "2bd0a708313cf6aae6f21d2610dc1dc012c524c0cb1f7d30b5c4b1a2f1297223",
+      "${WORKSPACE}\\research_rams_roles\\cross_story_confirmation_protocol.json": "a2029d595826dce667ad986e6f23f4ef8c07c96fe17f80ac2779b1ad1ac0042f",
+      "${WORKSPACE}\\research_rams_roles\\cross_story_confirmation_runner.py": "45b0383b04fed912e89816e14b67601ceb610ad93914a096812912e065442b9b",
+      "${WORKSPACE}\\research_rams_roles\\cross_story_engine.py": "766032f233edc529ba7b0032573083f3f134dee680563adbf0a33da0a4c562c0",
+      "${WORKSPACE}\\research_rams_roles\\cross_story_protocol.json": "5ddd2f838833b0a9bc1b784b7722e4892f2381c6d7c957e46294e9b6209dfb85",
+      "${WORKSPACE}\\research_rams_roles\\cross_story_runner.py": "ad5b2a92fe59c1479f2c82ed066b8b0bd1c5b65ec957e033bae8c3959440e871",
+      "${WORKSPACE}\\research_rams_roles\\cross_story_coverage.py": "4fad20725e059e3c70411f2d3ebe069a6a642b0b8d41ab194554ac3be5a70dd9",
+      "${WORKSPACE}\\research_rams_roles\\causal_runner.py": "da596223e3cd56901d8f8e9e25f04dfb31b350bfea1008219c03a90f3552d23a",
+      "${WORKSPACE}\\research_rams_roles\\training_runner.py": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+      "${WORKSPACE}\\research_rams_roles\\prepare_data.py": "0c8d6723ef513d1aef1313fa244cf7309b3def9a4c0baf1ab22c2e21b1a71622",
+      "${WORKSPACE}\\research_rams_roles\\repeat_runner.py": "d1f0f3f486f603a62b36efb3ade319d05b966cbed026bfb0d7304e56aace9f07",
+      "${WORKSPACE}\\research_rams_roles\\data\\prepared_manifest.json": "eed98747dc154632322765c7ac3b6dd217d44a42f63bfd3bb5b5a73f4316cc25",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\prepared_manifest.json": "82f27ee519aebb5d69dc2fa83093018a026098dad04c5af6c00fc898e1fb7dcd",
+      "${WORKSPACE}\\research_rams_roles\\cross_story_annotation_bank_train.jsonl": "623a63d4925ced17dd9130c1d4f8269fc5be9ad59a424ab66a2a14018406ede4",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\overlap_sensitivity.json": "72c46167fca8e7cc3f879082594f9a2b66403b64e3b8ff7e2188d8b05c1e2782",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\eligible_recipients.jsonl": "5444ab074243fdd05b619b9ab52e3202ffcfbf7b709680dfd5ccc9dc8000071e",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\selected_donors.jsonl": "288ba43c9f6e61c2d6b01886acce8a23fcae4d583528d1c9f9eccc8d7b81348f",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\pairs.jsonl": "4ad277840da840a6468e238b242d2b8114b4673c67be3054c3abb866a3d11459",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\exclusions.jsonl": "543fd2da21052fa621573d4b27d7a900f3ee3861c8acb6e126dd62758ddf9882",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_confirmation\\overlap_sensitivity.json": "72c46167fca8e7cc3f879082594f9a2b66403b64e3b8ff7e2188d8b05c1e2782",
+      "${WORKSPACE}\\research_rams_roles\\results\\summary.json": "68986823451506a15b6d35ea8e7c75a2bcf98e51ff5f2c4273f5d8c754a2ad7b",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\seed_29\\summary.json": "3f7ef0d78dc20c0ed573fd1afe98ea123cefc566e7ed64117ba3a45e98ac9b7e",
+      "${WORKSPACE}\\research_rams_roles\\results\\repeated\\seed_43\\summary.json": "8b48c4c512ca5547a5ae111bb4d1cfd406b05775804fbc6cdfd6d3037f7e6c87",
+      "${WORKSPACE}\\research_rams_roles\\results\\cross_story_dev\\summary.json": "9bb92e8f7e80dc1ba290f61afd0a51a6518af679cfac038a4b2d859b7fb31281",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\preparation.json": "487ad125514af3f53bcaa18f36cddd0b8979b45c6112bfb712a9dbb4acf41a6e",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\encoded_test.npz": "89252407a3273c9426dc71477e686a980185fcb3c00747e246748ce8cedff7d5",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\rows_test.jsonl": "2650bb0c024692d5e1303f220e9f8a34a4aad78fa0cd934cfcb18dab5977635b",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\queries_test.jsonl": "18ce667546c0b8ed9976b1722f7104c836e7660c18dcc6bf8575a2c7a056ff9c",
+      "${WORKSPACE}\\research_rams_roles\\data\\confirmation_test\\events_test.jsonl": "2429a18dac72c02c9a2e3f50f388d161762a86cc21282c45a962dcb9c35af0cd",
+      "${WORKSPACE}\\research_rams_roles\\data\\encoded_train.npz": "5aed5f730052b0e7c89831c8e5530bfdd91c83abeccfccfe5785056c8db378ca",
+      "${WORKSPACE}\\research_rams_roles\\data\\rows_train.jsonl": "b86a7cb08949a50fa58ef51943e8422d3b77d811206db0f37a052b87a7d22f0d",
+      "${WORKSPACE}\\research_rams_roles\\data\\queries_train.jsonl": "7732288c135769aa69855bf23d30f506227995c1f0ecc817da4caba2f3241b0c",
+      "${WORKSPACE}\\research_rams_roles\\data\\events_train.jsonl": "0d9bafb0d093d7926e6ee0665fbe7d9b1965b8d1424690f783b61833687d7de0",
+      "${WORKSPACE}\\research_rams_roles\\data\\events_dev.jsonl": "c35089ffc17f4a015f50237831fa6547eee54a2013bde9db3375885b1745d565",
+      "${WORKSPACE}\\research_rams_roles\\data\\queries_dev.jsonl": "b8382f93a74eaa7363943e677f3371e9143da659b879030db269441ef847379e",
+      "${WORKSPACE}\\research_rams_roles\\data\\rows_dev.jsonl": "114637a97d66e2d8597d7e4f298ba15b0908c3eef011a9320bb27e0a09e8f207",
+      "${WORKSPACE}\\research_rams_roles\\data\\encoded_dev.npz": "e0842073789bfc9bcb34774388d63877df3c8b1c9c249b7f99555adb2e2bad73",
+      "${WORKSPACE}\\research_rams_roles\\data\\training_schedule.json": "a9af44c432c87b3ad2481c7e2619c624fe4bf0762a705cd3b363a570728787c4",
+      "${WORKSPACE}\\research_rams_roles\\results\\causal_confirmation\\pairs.jsonl": "96e93135485b4afde9e08d23db7e8e51d0b0b530a5070ceb23a3b238bcfdd0be"
+    },
+    "authorship": "Auditor authored base training runner but neither cross-story runner nor its analysis. Verification-only exhaustive decoding/Counter/URL bootstrap utilities reused; no production math imported.",
+    "runtime": {
+      "device": "CPU",
+      "GPU_used": false,
+      "model_forward": false,
+      "production_runner_imported": false,
+      "TEST_outputs_read": false
+    },
+    "limitations": [
+      "Saved norm consistency is checked for every TEST case; hidden tensors/noise directions are not independently replayed for the full TEST population. DEV first-batch independent GPU replay supports implementation, not all TEST activation bytes.",
+      "Bootstrap intervals condition on the fixed TRAIN donor bank, deterministic assignment and three fixed trained models.",
+      "Role-word, answer-type and event-schema explanations remain possible; opposite order is one controlled alternative, not a unique abstract-role proof."
+    ],
+    "timestamp_utc": "2026-10-31T09:27:02.067898+00:00",
+    "preparation_only": true
+  },
+  "editorial_omissions": []
+}

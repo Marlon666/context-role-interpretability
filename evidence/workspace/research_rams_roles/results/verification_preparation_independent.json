@@ -1,0 +1,34 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/verification_preparation_independent.json",
+  "original_sha256": "be5da4c8c21a98e2cc43fa5ed987fcf439c9044711eb2b85f628989b2f806bf7",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "scope": "Independent source-hash, complete ontology/multiset, null and duplicate targets, all-gold coverage, roleblind input identity, schedule and scope checks",
+    "counts": {
+      "train": {
+        "role_queries": 27370,
+        "model_window_rows": 27453,
+        "gold_links": 17026,
+        "null_role_queries": 10791,
+        "multiple_value_role_queries": 447,
+        "duplicate_canonical_gold_links": 34
+      },
+      "dev": {
+        "role_queries": 3439,
+        "model_window_rows": 3446,
+        "gold_links": 2188,
+        "null_role_queries": 1305,
+        "multiple_value_role_queries": 54,
+        "duplicate_canonical_gold_links": 6
+      }
+    },
+    "test_neural_inference": false,
+    "prepared_manifest_sha256": "eed98747dc154632322765c7ac3b6dd217d44a42f63bfd3bb5b5a73f4316cc25",
+    "verification_source_sha256": "708035a6f3f3a03d571c4ea191a0d76fb7c9591893f0b0398e7b82d73cdbb131",
+    "remaining": "Model/loss/decoding and training results need separate independent audit."
+  },
+  "editorial_omissions": []
+}

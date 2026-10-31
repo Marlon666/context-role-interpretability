@@ -1,0 +1,52 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "empathy-context-pilot/d1_followup/protocol.json",
+  "original_sha256": "8914e48fb2636a5895676be4477d306298f8117c86f1738e4a134a63de3b0b16",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "version": "d1-followup-frozen-before-new-results",
+    "date": "2026-10-23",
+    "scope": "Exploratory mechanistic follow-up, not an untouched benchmark or a fully multiplicity-controlled confirmatory study",
+    "seeds": [
+      17,
+      29,
+      43
+    ],
+    "dataset": "Existing EPITOME Reddit Interpretations test set: 452 rows / 446 source groups, with v2 fixed donor pairs; no new human labels",
+    "selection": "Reuse v2 discovery-only six-head selections and 20 scale/layer-matched random selections without reselection. Last-layer subset is chosen structurally as layer 6, not by new effects.",
+    "E1": {
+      "question": "Does the final-layer subset already account for most of the multi-layer patch recovery?",
+      "conditions": "all six, last-layer subset only, non-final subset only, each selected layer, and leave-one-selected-head-out from last-layer subset",
+      "milestone": "F_last>=0.50 and paired group-bootstrap 95% lower bound of F_last-F_all > -0.10 in >=2/3 seeds; third seed F_last>0",
+      "interpretation": "A pass prioritizes a late readout explanation; it does not prove exclusively late computation, minimality, or a complete circuit. Cross-layer all-six patch can repeatedly inject clean states."
+    },
+    "E2": {
+      "question": "At final-layer CLS heads, which position contributions and attention-pattern versus value changes mediate the effect?",
+      "source_partition": "Replace summed alpha_0j V_j contributions from response/context/CLS/separators separately; masks determined by positions, not token IDs; no within-partition renormalization. Selected heads versus the 20 matched head sets. These are source positions, not original semantic origins.",
+      "QK_V": "Use pattern donor x recipient V and recipient pattern x donor V, both directions, only when attention masks and positions agree. Evaluate original equal-mask donor subset plus new count-matched context MASK and context WordPiece permutation.",
+      "milestone": "A consistent pattern-versus-V dominance is a lead if |F_pattern-F_V|>=0.10, paired 99% CI excludes zero, dominant F>=0.25 and normalized context signal>=0.10 in >=2/3 seeds and >=2 of the three perturbation conditions. Each condition must have >=100 source groups. Otherwise report mixed or inconclusive.",
+      "interaction": "Report RMS(e_both-e_pattern-e_value)/RMS(delta) across forward/reverse effects; not an additive causal share",
+      "source_decisions": "Source contribution effects are descriptive, no additional winner-selection or paper-ready gate"
+    },
+    "E3": {
+      "question": "Does the previously selected set generalize to new perturbations with relative context selectivity?",
+      "mask_control": "For each example mask exactly the same k=min(ceil(0.2*n_context),ceil(0.2*n_response)) tokens in either context or response, sampled deterministically; no changes outside target positions",
+      "shuffle_control": "Separately permute all context or all response WordPiece tokens; same length, masks and target token multiset, but not word-preserving, grammar-preserving or semantic-preserving; number of altered tokens may differ",
+      "milestone": "For the original six heads: F_context>=0.50, advantage over matched random>=0.10 with paired 95% CI lower>0, F_context-F_response>=0.10, context signal>=0.10 in >=2/3 seeds for each of the two perturbation families; third seed positive. Evaluate fixed last-layer subset descriptively."
+    },
+    "E4": {
+      "question": "Are context effects strictly additive across replies at the logit margin, and can selected heads reproduce context-by-reply interaction?",
+      "design": "Take one row per existing test source group, bucket by exact response token length, deterministically pair without replacement. Each quartet uses two contexts and two replies in all four combinations; no source group overlaps quartets; same reply length keeps context positions and truncation budget fixed.",
+      "interaction": "I=[m(C1,R1)-m(C2,R1)]-[m(C1,R2)-m(C2,R2)]. Patch the two context contrasts separately with fixed replies and subtract their effects; compute the same bidirectional recovery F_I on I.",
+      "milestone": "At least 100 disjoint quartets; RMS(I)/SD(all four margins)>=0.10; F_I>=0.50; advantage over 20 matched random sets>=0.10 with 95% quartet-bootstrap lower>0 in >=2/3 seeds, third seed F_I>0.",
+      "boundary": "Interaction rejects a strictly additive logit model only. It does not establish semantic context fit, accuracy, empathy understanding, or exclude nonlinear generic readout. All new quartet cross-combinations are unlabeled."
+    },
+    "statistics": "5000 original-source-group bootstrap draws retaining paired interventions; E4 uses disjoint quartets. Source-group resampling does not fully integrate donor or random-set uncertainty. Thresholds are project milestones; numerous follow-ups remain exploratory. Report absolute delta RMS and 95% intervals; use 99% intervals for E2 dominance.",
+    "checks": "Per seed: FP32 reconstructed attention preprojection CLS output equals actual within 1e-5; 4 partitions sum correctly; self head/source patches baseline; all-source replacement equals complete last-head patch; P_donor V_donor hybrid equals complete patch on equal-mask pairs in both directions. Recompute F independently float64 and verify protocol hash.",
+    "runtime_cap_seconds": 28800,
+    "paid_services": false,
+    "semantic_boundary": "Tests computational dependencies of an empathy-label classifier. No gold judgment of new context fit, experienced empathy, or normative correctness is available."
+  },
+  "editorial_omissions": []
+}

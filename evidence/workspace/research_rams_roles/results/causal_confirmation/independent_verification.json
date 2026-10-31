@@ -1,0 +1,60 @@
+{
+  "export_kind": "English derivative evidence view, not an executable historical manifest",
+  "original_source": "workspace/research_rams_roles/results/causal_confirmation/independent_verification.json",
+  "original_sha256": "1cd10f29fd3b8012751328ca308034ce980354ca2aa49d9394c6398043f3d40c",
+  "selected_fields_only": false,
+  "path_rewriting": "Local workspace/home paths replaced with symbolic roots; numeric values are unchanged.",
+  "data": {
+    "status": "PASS",
+    "scope": "Three separately audited fixed-seed native TEST results; conjunction only, no pooling across seeds.",
+    "all_three_native_confirmed": true,
+    "seed_results": {
+      "17": {
+        "audit_status": "PASS",
+        "checks": 711541,
+        "failed_checks": 0,
+        "native_claim_passed": true,
+        "gates": {
+          "all_primary_ci_positive": true,
+          "sufficient_both_count": true,
+          "sufficient_both_sources": true,
+          "actual_B_gain": true,
+          "actual_B_random_gap": true,
+          "actual_B_random_ci_positive": true
+        }
+      },
+      "29": {
+        "audit_status": "PASS",
+        "checks": 711541,
+        "failed_checks": 0,
+        "native_claim_passed": true,
+        "gates": {
+          "all_primary_ci_positive": true,
+          "sufficient_both_count": true,
+          "sufficient_both_sources": true,
+          "actual_B_gain": true,
+          "actual_B_random_gap": true,
+          "actual_B_random_ci_positive": true
+        }
+      },
+      "43": {
+        "audit_status": "PASS",
+        "checks": 711541,
+        "failed_checks": 0,
+        "native_claim_passed": true,
+        "gates": {
+          "all_primary_ci_positive": true,
+          "sufficient_both_count": true,
+          "sufficient_both_sources": true,
+          "actual_B_gain": true,
+          "actual_B_random_gap": true,
+          "actual_B_random_ci_positive": true
+        }
+      }
+    },
+    "total_checks": 2134623,
+    "timestamp_utc": "2026-10-31T09:24:20.961479+00:00",
+    "not_overall_project_decision": "Full-task competence gates and cross-story claims are separate; this artifact does not claim their success."
+  },
+  "editorial_omissions": []
+}
