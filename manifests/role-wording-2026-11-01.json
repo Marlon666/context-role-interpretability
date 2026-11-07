@@ -1,0 +1,33 @@
+{
+  "study_date": "2026-11-01",
+  "publication_date": "2026-11-07",
+  "scope": "Exploratory RAMS DEV wording audit and post-hoc restoration on three fixed checkpoints",
+  "byte_identical_files": {
+    "archive/workspace/research_role_wording/run_wording.py": "7709b108cff67fcf4aecf6014a7e8443db11d6c975572631511fc3e76c94df48",
+    "archive/workspace/research_role_wording/analyze_wording.py": "3d805d81207abefd09794916f9567bd1614ca3218bceb86f5e0e25fe500b09e7",
+    "archive/workspace/research_role_wording/verify_wording.py": "24a8d6771682ecad49a69721e47ef4add2eb0bfdeaf901962394d54c45297f05",
+    "archive/workspace/research_role_wording/run_restoration.py": "8190da3d9fe5d727b8dca8c8dec063dec0c8ea931646b55191d7130b3b6253e7",
+    "archive/workspace/research_role_wording/analyze_restoration.py": "92782f24d954bcab4ccd743ae9d34249686b2e3b779392a9369850961ee27168",
+    "archive/workspace/research_role_wording/protocol.json": "7e1633acf46b1690c6f99dabb1d3860d835810d1904df95cb21ff13abcfab557",
+    "archive/workspace/research_role_wording/restoration_protocol.json": "e8b11b692abe87af40bbf8a16c4b55e251eb1ce186c88c11ccdfb90aca3cbfe0",
+    "archive/workspace/research_role_wording/results/summary.json": "e149e73751db503559a0e3f23036e7b0233cdbcab47e1a480efa43d741506e13",
+    "archive/workspace/research_role_wording/results/verification.json": "9c967f377b819e49699c6a076954340408a95b8cab2f055b3b00c94c41171bc7",
+    "archive/workspace/research_role_wording/restoration/summary.json": "87bd95ac3c2f31e1084bd20737fcf6d04359bb6f4059788571f548d26bc61798",
+    "archive/workspace/research_role_wording/restoration/verification.json": "06bf4e64b36b65aead4b30318b33133446b907483800d288912c5a7092499588",
+    "reports/cs230-role-wording-progress-2026-11-01.pdf": "bbbd8d03464e9c5bc8da152b46e9b60fb4627e5b4786747246a28afd86e7fc52"
+  },
+  "checkpoints": {
+    "17": {
+      "sha256": "477614461fd758163662d406c80a437460bad92425c14cf7d09e7d7be0b6452b",
+      "threshold": 0
+    },
+    "29": {
+      "sha256": "0c31153e29cf446bb858803f3a93e962a20066b57724653709af904ad3c47824",
+      "threshold": -1
+    },
+    "43": {
+      "sha256": "ec6cdb60449f1ae001cef683ffa47db8cbf1189594230ba9e03fd1241bbb806e",
+      "threshold": 0
+    }
+  }
+}

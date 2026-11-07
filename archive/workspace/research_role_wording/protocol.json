@@ -1,0 +1,36 @@
+{
+  "study": "Equal-token role wording transfer on existing RAMS models",
+  "date_local": "2026-11-01",
+  "status": "FROZEN_BEFORE_NEW_NEURAL_OUTPUTS",
+  "scope": "Exploratory extension on previously used official DEV; no new TEST inference or weight updates. This is the feasibility/diagnostic part of the roadmap, not the matched wording-training experiment.",
+  "seeds": [17, 29, 43],
+  "aliases": {
+    "place": "location",
+    "recipient": "receiver",
+    "origin": "source",
+    "money": "funds",
+    "employee": "worker",
+    "manufacturer": "producer",
+    "instrument": "tool",
+    "passenger": "traveler"
+  },
+  "core_roles": ["place", "recipient", "origin", "money", "employee", "manufacturer"],
+  "wording_review": "AI-selected plausible alternatives, not independently human validated. Traveler can include non-passengers and tool can narrow instrument. Report the prespecified six-role sensitivity excluding these two. Other terms can also differ in nuance. No wording changed after model outputs.",
+  "selection": "Natural evaluation includes every DEV query (including nulls and all windows) for the eight roles. Causal cases are all historical DEV opposite-order cross-story pairs with BOTH roles in the inventory. Pair choice uses annotations, not current model predictions. Existing TRAIN donors, fixed per recipient, are reused.",
+  "natural_conditions": ["canonical", "alias", "wrong_role"],
+  "wrong_role_rule": "Cycle alphabetically sorted canonical roles by one position. All replacements are one tokenizer token. This is a mismatched-role sensitivity control, not an equivalent-wording condition.",
+  "input_invariants": "Each canonical and alias encodes to one distinct token at position 3. Input masks, all other token IDs, context positions, gold labels and decoding are unchanged. No truncation, padding activation, or alignment projection is permitted.",
+  "causal_layer": 2,
+  "causal_conditions": ["cross_canonical_B", "cross_alias_B", "same_canonical_A", "same_alias_A", "random_103", "random_211", "random_307", "random_401"],
+  "causal_design": "Recipient always asks canonical A. Patch position 3 after block 2 using a different story's canonical/alias A/B state. Four random changes match the L2 norm of the cross_alias_B displacement separately per case. Keep recipient story, masks and weights fixed. Natural canonical A/B and alias A/B outputs are reported.",
+  "controls": "Self-patch must preserve logits; restoration must preserve logits; cross-role embedding patch at layer 0 in the same recipient must reproduce natural B; patching only the query at layer 6 must not change context/CLS output scores. Compare historical canonical predictions where available.",
+  "metrics": "Natural exact-span-and-role micro-F1 on eight-role subset, paired source-cluster bootstrap. Causal target-B exact-set accuracy, preservation of A, natural-output reproduction including nonempty errors, and repair. All eligible cases, fixed canonical-both-correct subset, and four-natural-correct subset reported separately, with coverage.",
+  "statistics": {"bootstrap_repetitions": 5000, "seed": 20261101, "confidence": 0.95, "cluster": "canonical recipient news URL", "across_seeds": "Mean across three fixed models; resample shared source groups jointly; not population inference over training seeds or donor banks."},
+  "decision_rules": {
+    "natural_noninferiority": "Alias minus canonical F1 lower 95% bound > -0.05, per seed; descriptive diagnostic, not a course standard.",
+    "causal_support": "At least 100 fixed canonical-both-correct directed cases and 30 recipient source groups per seed before a positive meaning-transfer interpretation.",
+    "specificity": "Alias-B target success exceeds both same-alias-A and mean random controls by >=0.20; paired 95% lower bounds >0, each seed.",
+    "preservation": "Alias-B minus canonical-B target success lower 95% bound >-0.05 AND same-alias-A minus same-canonical-A A-preservation lower bound >-0.05, each seed.",
+    "limits": "Missing competence/support means no abstract-semantic conclusion. Failure is a bounded wording-dependence finding, not evidence of absence of semantic representations. Do not search further aliases until significant. Any further experiment gets a new protocol."
+  }
+}

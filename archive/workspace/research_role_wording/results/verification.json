@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "new_natural_prediction_sets_redecoded": 14445,
+  "causal_prediction_sets_redecoded": 14112,
+  "historical_canonical_prediction_sets_matched": 4815,
+  "source_and_raw_hashes_verified": true,
+  "weight_invariance_verified": true,
+  "decoder": "brute-force valid start/end Cartesian product",
+  "reviewer": "same AI, separate implementation; not independent human review",
+  "summary_sha256": "e149e73751db503559a0e3f23036e7b0233cdbcab47e1a480efa43d741506e13"
+}
