@@ -4,7 +4,11 @@
 
 This private collaboration repository contains our research code, measured benchmarks, unsuccessful experiments, and next-study plans. The project began with empathy-expression classification and now uses event argument extraction to give “who did what” a testable definition. Snapshot: **31 October 2026**.
 
-## Current finding
+## November 1 wording experiment
+
+On 1,605 development queries covering eight roles, changing a single role word reduced mean exact span F1 from 45.29 to 31.22 across three trained models. Restoring the canonical role state at block 2 recovered F1 to 45.44. Matched random changes averaged 31.01. The study used the previously inspected development split and a known canonical reference. [Experiment, audit and Chinese review report](docs/wording-study-2026-11-01.md)
+
+## October 31 baseline
 
 After training DistilBERT on RAMS, replacing its internal states at the role-question positions can make it answer a different role question, even when the replacement states come from another story. **This transfers question-conditioned behavior, including mistakes. It is not an automatic repair method or proof of humanlike understanding.**
 
@@ -55,4 +59,4 @@ This uses only the Python standard library. For mathematical checks and training
 
 **Not included in Git:** downloaded datasets, pretrained or trained weights, raw prediction texts/logits, caches, and machine-specific report binaries. They remain in the original local research workspace. See [artifact handling](docs/artifacts-and-data.md); this repository is a collaboration snapshot, not a complete backup of all experiment bytes.
 
-No claim of publication readiness or a guaranteed course grade is made. The next priority is a controlled test of **unseen, meaning-preserving role-question wording**. No results for that study exist yet.
+The next study compares canonical-only training with training on multiple expressions for each role, then evaluates held-out wording families. The November 1 diagnostic used the existing checkpoints.

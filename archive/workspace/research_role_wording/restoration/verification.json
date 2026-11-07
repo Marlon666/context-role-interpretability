@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "predictions_redecoded": 57780,
+  "endpoint_predictions_verified": 19260,
+  "raw_hashes_verified": true,
+  "weights_unchanged": true,
+  "summary_sha256": "87bd95ac3c2f31e1084bd20737fcf6d04359bb6f4059788571f548d26bc61798",
+  "reviewer": "Same AI; independent brute-force scorer, not human review"
+}

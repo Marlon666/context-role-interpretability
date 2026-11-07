@@ -1,0 +1,13 @@
+{
+  "study": "Where can a canonical role state restore the alias response?",
+  "date_local": "2026-11-01",
+  "status": "POST_HOC_DESIGN_FROZEN_BEFORE_RESTORATION_OUTPUTS",
+  "motivation": "Designed after the frozen wording audit found 14-point natural F1 loss and reduced cross-story switching. It is an explanatory follow-up, not an independent confirmation.",
+  "input": "All 1605 DEV queries for the same eight fixed roles, including nulls, using the same three checkpoints and fixed decoding thresholds.",
+  "intervention": "Run canonical and alias input for the SAME story and intended role. In the alias computation, replace either position 3 only (query) or all other positions including CLS, event/trigger fields and context (other). No masks or weights change. The canonical reference provides the known standard role wording, not gold answer spans.",
+  "layers": [0, 2, 4, 6],
+  "controls": "At each layer, whole-state replacement must reproduce canonical logits. Query self-replacement must preserve alias logits. At layer 0, query patch must reproduce canonical and other patch must preserve alias. At layer 6, query patch preserves all scoreable logits, while other patch reproduces canonical scoreable logits. At layer 2, use four isotropic random query changes with matched per-row L2 displacement, seeds 103/211/307/401.",
+  "metrics": "Exact-span-and-role micro-F1 on all eight-role queries, paired source-cluster bootstrap, same six-role sensitivity. Also agreement with canonical predictions and recovery among canonical-correct/alias-wrong query sets. Never call this blind correction: the reference input supplies the intended canonical wording.",
+  "interpretation": "A query patch restoring baseline supports a sufficient clean role-state route at that layer for this lexical perturbation. It does not establish unique necessity, an abstract semantic subspace, or general repair. The other patch includes more than story tokens; do not label it story-only.",
+  "analysis": "Report all fixed layers; no best-layer selection. 5000 shared-source bootstrap draws, seed 20261101, condition on the same three fixed models. This follow-up does not change first-study gates."
+}
