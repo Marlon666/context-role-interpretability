@@ -1,0 +1,15 @@
+{
+  "family_order": ["description", "question"],
+  "primary": "Equally weighted mean of exact span micro-F1 evaluated separately for the two held-out families. Each role has one fixed form in each family.",
+  "roles": {
+    "recipient": {"train":["recipient","receiver","the receiving party"],"heldout":["party on the receiving end","who or what received it"]},
+    "place": {"train":["place","location","where it happened"],"heldout":["the site of the event","where did this happen"]},
+    "origin": {"train":["origin","source","starting location"],"heldout":["the point where movement began","where did it start from"]},
+    "money": {"train":["money","funds","monetary value"],"heldout":["the financial resources at issue","what currency or amount was involved"]},
+    "employee": {"train":["employee","worker","person employed"],"heldout":["the person in the job","who held or took the position"]},
+    "manufacturer": {"train":["manufacturer","producer","party producing the item"],"heldout":["the maker of the item","who or what made it"]},
+    "instrument": {"train":["instrument","tool","means employed"],"heldout":["the means used for this","what was used to do it"]},
+    "passenger": {"train":["passenger","traveler","person being transported"],"heldout":["the person to be transported","who was being taken somewhere"]}
+  },
+  "interpretation": "Whole role expressions and both evaluation families are held out. Related words, stems and ordinary function words can recur across forms. Descriptions and compressed questions occupy the same fixed eight-slot role field. Wording was drafted and reviewed by AI; human equivalence review remains open. Traveler and tool have broader or narrower senses in some stories."
+}
