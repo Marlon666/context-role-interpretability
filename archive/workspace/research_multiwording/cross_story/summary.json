@@ -1,0 +1,5473 @@
+{
+  "design": {
+    "conditional_on": "positive natural primary point difference, all seeds then run",
+    "layer": 2,
+    "recipient_donor_split": "holdout and training respectively",
+    "families": [
+      "canonical",
+      "description"
+    ],
+    "design": "compare each family within itself on common opposite-order directed pairs. Both roles must have disjoint single gold spans visible in the recipient and donor, identical capacity, same event type, same active role mask within family, disjoint source and answer surfaces. Replace all active role positions. Same-role A, opposite-role B and four deterministic per-token norm matched random changes.",
+    "denominators": "all eligible primary; additional canonical/held-out natural both-correct subsets by arm with counts, and common-correct sensitivity",
+    "strength": "separate intervention specificity and noninferiority from training gains. For broad semantic-transfer interpretation require at least 100 both-correct directions and 30 sources per seed, target B success >=20 points above each of same-role and random controls with lower paired CI >0, and retained target switching and A preservation within a -5 point lower CI margin. Scope limited to fixed families and donor bank."
+  },
+  "coverage": {
+    "eligible_directions": 536,
+    "base_unordered_holdout": 275,
+    "candidate_train_pairs": 980,
+    "recipient_sources": 182,
+    "donor_sources": 194,
+    "event_types": 61,
+    "targets_by_role": {
+      "place": 202,
+      "manufacturer": 8,
+      "recipient": 110,
+      "money": 33,
+      "instrument": 86,
+      "employee": 15,
+      "passenger": 41,
+      "origin": 41
+    },
+    "source_overlap": 0
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 20261107,
+    "unit": "recipient news source",
+    "conditional_on": "fixed trained models and donor bank"
+  },
+  "arms": {
+    "canonical": {
+      "17": {
+        "all": {
+          "canonical": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.3694029850746269,
+                "ci95": [
+                  0.3305384574717158,
+                  0.40893861293345823
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.016791044776119403,
+                "ci95": [
+                  0.00597609561752988,
+                  0.029197393834499707
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.3675373134328358,
+                "ci95": [
+                  0.32879377431906615,
+                  0.40672057224001446
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.3694029850746269,
+                "ci95": [
+                  0.33079847908745247,
+                  0.40827338129496404
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.3694029850746269,
+                "ci95": [
+                  0.33079847908745247,
+                  0.40827338129496404
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.014925373134328358,
+                "ci95": [
+                  0.005952380952380952,
+                  0.026341650951867808
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.35261194029850745,
+                "ci95": [
+                  0.3117865130843212,
+                  0.3952205882352941
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.35447761194029853,
+                "ci95": [
+                  0.3143826486013986,
+                  0.39583713503649626
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9384328358208955,
+                "ci95": [
+                  0.9166666666666666,
+                  0.9583333333333334
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 174,
+              "reproduced": 156,
+              "repaired": 3
+            }
+          },
+          "description": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.23880597014925373,
+                "ci95": [
+                  0.20152020316667613,
+                  0.27692307692307694
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.011194029850746268,
+                "ci95": [
+                  0.0036231884057971015,
+                  0.020599250936329586
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.251865671641791,
+                "ci95": [
+                  0.21292682836264257,
+                  0.2908761807607212
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.2332089552238806,
+                "ci95": [
+                  0.19487875637736293,
+                  0.27257339015151505
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.2332089552238806,
+                "ci95": [
+                  0.19487875637736293,
+                  0.27257339015151505
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.01585820895522388,
+                "ci95": [
+                  0.008301819920772738,
+                  0.024123018695387112
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.22761194029850745,
+                "ci95": [
+                  0.18939254679144385,
+                  0.2660377358490566
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.22294776119402984,
+                "ci95": [
+                  0.18558931297709924,
+                  0.26118786288606516
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.8600746268656716,
+                "ci95": [
+                  0.825,
+                  0.8943396226415095
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 125,
+              "reproduced": 86,
+              "repaired": 7
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.13059701492537312,
+              "ci95": [
+                -0.17153697837763396,
+                -0.08844234444680406
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.11567164179104478,
+              "ci95": [
+                -0.15625,
+                -0.07480139826827699
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": true,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "canonical_both_correct": {
+          "canonical": {
+            "cases": 50,
+            "sources": 22,
+            "fraction_all": 0.09328358208955224,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.98,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.98,
+                "ci95": [
+                  0.9423076923076923,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.005,
+                "ci95": [
+                  0.0,
+                  0.016304347826086956
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.98,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.975,
+                "ci95": [
+                  0.9270833333333334,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.98,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 50,
+            "sources": 22,
+            "fraction_all": 0.09328358208955224,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.54,
+                "ci95": [
+                  0.4,
+                  0.6956521739130435
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.02,
+                "ci95": [
+                  0.0,
+                  0.06521739130434782
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.64,
+                "ci95": [
+                  0.5,
+                  0.782608695652174
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.56,
+                "ci95": [
+                  0.42,
+                  0.7
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.56,
+                "ci95": [
+                  0.42,
+                  0.7
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.02,
+                "ci95": [
+                  0.0,
+                  0.045
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.52,
+                "ci95": [
+                  0.36354545454545456,
+                  0.6875
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.52,
+                "ci95": [
+                  0.3706858066502463,
+                  0.6818181818181818
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.78,
+                "ci95": [
+                  0.66,
+                  0.8913043478260869
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 8,
+              "reproduced": 3,
+              "repaired": 1
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.44,
+              "ci95": [
+                -0.5892857142857143,
+                -0.2608695652173913
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.34,
+              "ci95": [
+                -0.5,
+                -0.1875
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "description_both_correct": {
+          "canonical": {
+            "cases": 30,
+            "sources": 15,
+            "fraction_all": 0.055970149253731345,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.7333333333333333,
+                "ci95": [
+                  0.5666666666666667,
+                  0.9
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.03333333333333333,
+                "ci95": [
+                  0.0,
+                  0.1
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.7333333333333333,
+                "ci95": [
+                  0.5666666666666667,
+                  0.9
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.7333333333333333,
+                "ci95": [
+                  0.5666666666666667,
+                  0.9
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.7333333333333333,
+                "ci95": [
+                  0.5666666666666667,
+                  0.9
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.041666666666666664,
+                "ci95": [
+                  0.0,
+                  0.11666666666666667
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.7,
+                "ci95": [
+                  0.4666666666666667,
+                  0.9
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.6916666666666667,
+                "ci95": [
+                  0.4666666666666667,
+                  0.8916666666666667
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 6,
+              "reproduced": 6,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 30,
+            "sources": 15,
+            "fraction_all": 0.055970149253731345,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.8666666666666667,
+                "ci95": [
+                  0.7,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9666666666666667,
+                "ci95": [
+                  0.9,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.008333333333333333,
+                "ci95": [
+                  0.0,
+                  0.025
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.8666666666666667,
+                "ci95": [
+                  0.7,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.8583333333333333,
+                "ci95": [
+                  0.7,
+                  0.9835416666666635
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.8666666666666667,
+                "ci95": [
+                  0.7,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": 0.13333333333333333,
+              "ci95": [
+                -0.03333333333333333,
+                0.3
+              ]
+            },
+            "same_A_retains_A": {
+              "value": 0.23333333333333334,
+              "ci95": [
+                0.06666666666666667,
+                0.43333333333333335
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": true
+          }
+        },
+        "both_families_correct": {
+          "canonical": {
+            "cases": 18,
+            "sources": 9,
+            "fraction_all": 0.033582089552238806,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.013888888888888888,
+                "ci95": [
+                  0.0,
+                  0.041666666666666664
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9861111111111112,
+                "ci95": [
+                  0.9583333333333334,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 18,
+            "sources": 9,
+            "fraction_all": 0.033582089552238806,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9444444444444444,
+                "ci95": [
+                  0.8333333333333334,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.013888888888888888,
+                "ci95": [
+                  0.0,
+                  0.041666666666666664
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9444444444444444,
+                "ci95": [
+                  0.8333333333333334,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9305555555555556,
+                "ci95": [
+                  0.8194444444444444,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9444444444444444,
+                "ci95": [
+                  0.8333333333333334,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.05555555555555555,
+              "ci95": [
+                -0.16666666666666666,
+                0.0
+              ]
+            },
+            "same_A_retains_A": {
+              "value": 0.0,
+              "ci95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      },
+      "29": {
+        "all": {
+          "canonical": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.3414179104477612,
+                "ci95": [
+                  0.3,
+                  0.3827845982142857
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.011194029850746268,
+                "ci95": [
+                  0.001937984496124031,
+                  0.022305631139897024
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.33955223880597013,
+                "ci95": [
+                  0.30036597677940435,
+                  0.37977284158825964
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.3414179104477612,
+                "ci95": [
+                  0.30223880597014924,
+                  0.3814825970548862
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.3414179104477612,
+                "ci95": [
+                  0.30223880597014924,
+                  0.3814825970548862
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.017257462686567165,
+                "ci95": [
+                  0.008489768052205986,
+                  0.026989007562559387
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.3302238805970149,
+                "ci95": [
+                  0.2873542319749216,
+                  0.3736059479553903
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.324160447761194,
+                "ci95": [
+                  0.28172121405380335,
+                  0.36713310250281206
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9514925373134329,
+                "ci95": [
+                  0.929149021980238,
+                  0.9718065872512606
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 158,
+              "reproduced": 148,
+              "repaired": 4
+            }
+          },
+          "description": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.21082089552238806,
+                "ci95": [
+                  0.17748091603053434,
+                  0.24436090225563908
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.009328358208955223,
+                "ci95": [
+                  0.0019011406844106464,
+                  0.017985611510791366
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.21641791044776118,
+                "ci95": [
+                  0.1830978984141067,
+                  0.25096543875726757
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.1958955223880597,
+                "ci95": [
+                  0.16296192259675407,
+                  0.22968317257186513
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.1958955223880597,
+                "ci95": [
+                  0.16296192259675407,
+                  0.22968317257186513
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.014458955223880597,
+                "ci95": [
+                  0.006756756756756757,
+                  0.02289452545724171
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.20149253731343283,
+                "ci95": [
+                  0.1686046511627907,
+                  0.23443681318681311
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.19636194029850745,
+                "ci95": [
+                  0.16287582859848485,
+                  0.2299201435371114
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.8992537313432836,
+                "ci95": [
+                  0.8698860556071871,
+                  0.9257965645111449
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 141,
+              "reproduced": 116,
+              "repaired": 6
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.13059701492537312,
+              "ci95": [
+                -0.16603791185581526,
+                -0.0950551603363452
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.12313432835820895,
+              "ci95": [
+                -0.15675073861661454,
+                -0.08969366938668072
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": true,
+            "switch_specificity": false,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "canonical_both_correct": {
+          "canonical": {
+            "cases": 48,
+            "sources": 22,
+            "fraction_all": 0.08955223880597014,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9583333333333334,
+                "ci95": [
+                  0.8913043478260869,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9791666666666666,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.015625,
+                "ci95": [
+                  0.0,
+                  0.04
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9583333333333334,
+                "ci95": [
+                  0.8913043478260869,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9427083333333334,
+                "ci95": [
+                  0.88,
+                  0.9945652173913043
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9583333333333334,
+                "ci95": [
+                  0.8913043478260869,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 48,
+            "sources": 22,
+            "fraction_all": 0.08955223880597014,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.5208333333333334,
+                "ci95": [
+                  0.43478260869565216,
+                  0.6136363636363636
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.5416666666666666,
+                "ci95": [
+                  0.42592592592592593,
+                  0.6590909090909091
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.5208333333333334,
+                "ci95": [
+                  0.40384615384615385,
+                  0.6521739130434783
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.5208333333333334,
+                "ci95": [
+                  0.40384615384615385,
+                  0.6521739130434783
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.5208333333333334,
+                "ci95": [
+                  0.43478260869565216,
+                  0.6136363636363636
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.5208333333333334,
+                "ci95": [
+                  0.43478260869565216,
+                  0.6136363636363636
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.8541666666666666,
+                "ci95": [
+                  0.7391304347826086,
+                  0.9545454545454546
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 7,
+              "reproduced": 5,
+              "repaired": 2
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.4375,
+              "ci95": [
+                -0.54,
+                -0.32608695652173914
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.4375,
+              "ci95": [
+                -0.56,
+                -0.3125
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "description_both_correct": {
+          "canonical": {
+            "cases": 12,
+            "sources": 6,
+            "fraction_all": 0.022388059701492536,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9166666666666666,
+                "ci95": [
+                  0.75,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9166666666666666,
+                "ci95": [
+                  0.75,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.9166666666666666,
+                "ci95": [
+                  0.75,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.9166666666666666,
+                "ci95": [
+                  0.75,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9166666666666666,
+                "ci95": [
+                  0.75,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9166666666666666,
+                "ci95": [
+                  0.75,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 12,
+            "sources": 6,
+            "fraction_all": 0.022388059701492536,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.6666666666666666,
+                "ci95": [
+                  0.5,
+                  0.8333333333333334
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.75,
+                "ci95": [
+                  0.5833333333333334,
+                  0.9166666666666666
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.020833333333333332,
+                "ci95": [
+                  0.0,
+                  0.0625
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.6666666666666666,
+                "ci95": [
+                  0.5,
+                  0.8333333333333334
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.6458333333333334,
+                "ci95": [
+                  0.4583333333333333,
+                  0.8333333333333334
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.6666666666666666,
+                "ci95": [
+                  0.5,
+                  0.8333333333333334
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.25,
+              "ci95": [
+                -0.4166666666666667,
+                -0.08333333333333333
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.16666666666666666,
+              "ci95": [
+                -0.3333333333333333,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "both_families_correct": {
+          "canonical": {
+            "cases": 10,
+            "sources": 5,
+            "fraction_all": 0.018656716417910446,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 10,
+            "sources": 5,
+            "fraction_all": 0.018656716417910446,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.7,
+                "ci95": [
+                  0.5,
+                  0.9
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.8,
+                "ci95": [
+                  0.6,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.7,
+                "ci95": [
+                  0.5,
+                  0.9
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.7,
+                "ci95": [
+                  0.5,
+                  0.9
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.7,
+                "ci95": [
+                  0.5,
+                  0.9
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.3,
+              "ci95": [
+                -0.5,
+                -0.1
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.2,
+              "ci95": [
+                -0.4,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      },
+      "43": {
+        "all": {
+          "canonical": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.31529850746268656,
+                "ci95": [
+                  0.2740194775091695,
+                  0.3568904083851138
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.011194029850746268,
+                "ci95": [
+                  0.001968503937007874,
+                  0.02214022140221402
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.3208955223880597,
+                "ci95": [
+                  0.27888350444376336,
+                  0.36363636363636365
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.31902985074626866,
+                "ci95": [
+                  0.2773962910312742,
+                  0.3607423550486955
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.31902985074626866,
+                "ci95": [
+                  0.2773962910312742,
+                  0.3607423550486955
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.013992537313432836,
+                "ci95": [
+                  0.0057251908396946565,
+                  0.024074074074074074
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.3041044776119403,
+                "ci95": [
+                  0.263057283029298,
+                  0.3454571779571779
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.30130597014925375,
+                "ci95": [
+                  0.26056792413589525,
+                  0.3424339294107593
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9365671641791045,
+                "ci95": [
+                  0.9152241493146833,
+                  0.9571442468037799
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 163,
+              "reproduced": 151,
+              "repaired": 3
+            }
+          },
+          "description": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.15485074626865672,
+                "ci95": [
+                  0.12547528517110265,
+                  0.18674812457376674
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.013059701492537313,
+                "ci95": [
+                  0.003745318352059925,
+                  0.024490758567577958
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.1455223880597015,
+                "ci95": [
+                  0.11640888514113261,
+                  0.17692607003891048
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.14365671641791045,
+                "ci95": [
+                  0.11507694541231125,
+                  0.17446166596134854
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.14365671641791045,
+                "ci95": [
+                  0.11507694541231125,
+                  0.17446166596134854
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.018190298507462687,
+                "ci95": [
+                  0.010496096144202374,
+                  0.02728217364532019
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.1417910447761194,
+                "ci95": [
+                  0.113716360354447,
+                  0.1722860387281855
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.13666044776119404,
+                "ci95": [
+                  0.10967410695210016,
+                  0.16546794592795513
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.914179104477612,
+                "ci95": [
+                  0.8857142857142857,
+                  0.9403297595841456
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 98,
+              "reproduced": 76,
+              "repaired": 2
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.16044776119402984,
+              "ci95": [
+                -0.19888668784811103,
+                -0.12177121771217712
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.17537313432835822,
+              "ci95": [
+                -0.2179930795847751,
+                -0.13272727272727272
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": true,
+            "switch_specificity": false,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "canonical_both_correct": {
+          "canonical": {
+            "cases": 46,
+            "sources": 22,
+            "fraction_all": 0.08582089552238806,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9130434782608695,
+                "ci95": [
+                  0.8333333333333334,
+                  0.9782608695652174
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9347826086956522,
+                "ci95": [
+                  0.8598541666666667,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.005434782608695652,
+                "ci95": [
+                  0.0,
+                  0.017045454545454544
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9130434782608695,
+                "ci95": [
+                  0.8333333333333334,
+                  0.9782608695652174
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.907608695652174,
+                "ci95": [
+                  0.83,
+                  0.9772727272727273
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9130434782608695,
+                "ci95": [
+                  0.8333333333333334,
+                  0.9782608695652174
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 46,
+            "sources": 22,
+            "fraction_all": 0.08582089552238806,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.41304347826086957,
+                "ci95": [
+                  0.2916666666666667,
+                  0.5454545454545454
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.021739130434782608,
+                "ci95": [
+                  0.0,
+                  0.06818181818181818
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.32608695652173914,
+                "ci95": [
+                  0.1956521739130435,
+                  0.45652173913043476
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.41304347826086957,
+                "ci95": [
+                  0.28,
+                  0.5454545454545454
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.41304347826086957,
+                "ci95": [
+                  0.28,
+                  0.5454545454545454
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.04891304347826087,
+                "ci95": [
+                  0.016287364130434787,
+                  0.09090909090909091
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.391304347826087,
+                "ci95": [
+                  0.2692307692307692,
+                  0.5227272727272727
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.3641304347826087,
+                "ci95": [
+                  0.23958333333333334,
+                  0.4943181818181818
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.8478260869565217,
+                "ci95": [
+                  0.717391304347826,
+                  0.9545454545454546
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 7,
+              "reproduced": 5,
+              "repaired": 1
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.5,
+              "ci95": [
+                -0.6136363636363636,
+                -0.38636363636363635
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.6086956521739131,
+              "ci95": [
+                -0.75,
+                -0.45454545454545453
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "description_both_correct": {
+          "canonical": {
+            "cases": 6,
+            "sources": 3,
+            "fraction_all": 0.011194029850746268,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 6,
+            "sources": 3,
+            "fraction_all": 0.011194029850746268,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.16666666666666666,
+              "ci95": [
+                -0.5,
+                0.0
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.16666666666666666,
+              "ci95": [
+                -0.5,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "both_families_correct": {
+          "canonical": {
+            "cases": 6,
+            "sources": 3,
+            "fraction_all": 0.011194029850746268,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 6,
+            "sources": 3,
+            "fraction_all": 0.011194029850746268,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.8333333333333334,
+                "ci95": [
+                  0.5,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.16666666666666666,
+              "ci95": [
+                -0.5,
+                0.0
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.16666666666666666,
+              "ci95": [
+                -0.5,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      }
+    },
+    "mixed": {
+      "17": {
+        "all": {
+          "canonical": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.3787313432835821,
+                "ci95": [
+                  0.33976833976833976,
+                  0.4154688662862813
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.013059701492537313,
+                "ci95": [
+                  0.0037313432835820895,
+                  0.024528301886792454
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.3805970149253731,
+                "ci95": [
+                  0.34274193548387094,
+                  0.4175829320492242
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.375,
+                "ci95": [
+                  0.33707761131918434,
+                  0.4107838796890841
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.375,
+                "ci95": [
+                  0.33707761131918434,
+                  0.4107838796890841
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.01166044776119403,
+                "ci95": [
+                  0.003412761782712049,
+                  0.021759785353535347
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.3656716417910448,
+                "ci95": [
+                  0.32656637247342624,
+                  0.40357250430292596
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.3670708955223881,
+                "ci95": [
+                  0.32794919947825857,
+                  0.4050023148148148
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9589552238805971,
+                "ci95": [
+                  0.9393925467914439,
+                  0.9761904761904762
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 154,
+              "reproduced": 143,
+              "repaired": 1
+            }
+          },
+          "description": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.35261194029850745,
+                "ci95": [
+                  0.3143939393939394,
+                  0.39122766140008275
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.009328358208955223,
+                "ci95": [
+                  0.0017921146953405018,
+                  0.019855595667870037
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.35261194029850745,
+                "ci95": [
+                  0.3148772907855953,
+                  0.39114584800428154
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.36007462686567165,
+                "ci95": [
+                  0.32168121645045855,
+                  0.3980419389978213
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.36007462686567165,
+                "ci95": [
+                  0.32168121645045855,
+                  0.3980419389978213
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.010727611940298507,
+                "ci95": [
+                  0.004572477827050998,
+                  0.01821961856889413
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.34328358208955223,
+                "ci95": [
+                  0.3047799677203594,
+                  0.382465513342379
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.341884328358209,
+                "ci95": [
+                  0.3027976092021804,
+                  0.3811103462882558
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9533582089552238,
+                "ci95": [
+                  0.9296028880866426,
+                  0.9742063492063492
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 175,
+              "reproduced": 163,
+              "repaired": 1
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.026119402985074626,
+              "ci95": [
+                -0.04489855707908163,
+                -0.0074899379506959685
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.027985074626865673,
+              "ci95": [
+                -0.048390105922002886,
+                -0.007518092985272179
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": true,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": true
+          }
+        },
+        "canonical_both_correct": {
+          "canonical": {
+            "cases": 52,
+            "sources": 26,
+            "fraction_all": 0.09701492537313433,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9807692307692307,
+                "ci95": [
+                  0.9423076923076923,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9807692307692307,
+                "ci95": [
+                  0.9423076923076923,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9807692307692307,
+                "ci95": [
+                  0.9423076923076923,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9807692307692307,
+                "ci95": [
+                  0.9423076923076923,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9807692307692307,
+                "ci95": [
+                  0.9423076923076923,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 52,
+            "sources": 26,
+            "fraction_all": 0.09701492537313433,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.8846153846153846,
+                "ci95": [
+                  0.8076923076923077,
+                  0.9615384615384616
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.8653846153846154,
+                "ci95": [
+                  0.7692307692307693,
+                  0.9423076923076923
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.9038461538461539,
+                "ci95": [
+                  0.8269230769230769,
+                  0.9807692307692307
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.9038461538461539,
+                "ci95": [
+                  0.8269230769230769,
+                  0.9807692307692307
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.004807692307692308,
+                "ci95": [
+                  0.0,
+                  0.014423076923076924
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.8846153846153846,
+                "ci95": [
+                  0.8076923076923077,
+                  0.9615384615384616
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.8798076923076923,
+                "ci95": [
+                  0.7932692307692307,
+                  0.9567307692307693
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9615384615384616,
+                "ci95": [
+                  0.9038461538461539,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 3,
+              "reproduced": 2,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.09615384615384616,
+              "ci95": [
+                -0.17307692307692307,
+                -0.019230769230769232
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.11538461538461539,
+              "ci95": [
+                -0.19230769230769232,
+                -0.038461538461538464
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "description_both_correct": {
+          "canonical": {
+            "cases": 56,
+            "sources": 28,
+            "fraction_all": 0.1044776119402985,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9285714285714286,
+                "ci95": [
+                  0.8571428571428571,
+                  0.9821428571428571
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9107142857142857,
+                "ci95": [
+                  0.8392857142857143,
+                  0.9642857142857143
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.8571428571428571,
+                "ci95": [
+                  0.75,
+                  0.9464285714285714
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.8571428571428571,
+                "ci95": [
+                  0.75,
+                  0.9464285714285714
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9285714285714286,
+                "ci95": [
+                  0.8571428571428571,
+                  0.9821428571428571
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9285714285714286,
+                "ci95": [
+                  0.8571428571428571,
+                  0.9821428571428571
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9285714285714286,
+                "ci95": [
+                  0.8392857142857143,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 1,
+              "reproduced": 1,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 56,
+            "sources": 28,
+            "fraction_all": 0.1044776119402985,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9642857142857143,
+                "ci95": [
+                  0.9107142857142857,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9642857142857143,
+                "ci95": [
+                  0.9107142857142857,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.004464285714285714,
+                "ci95": [
+                  0.0,
+                  0.013392857142857142
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9642857142857143,
+                "ci95": [
+                  0.9107142857142857,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9598214285714286,
+                "ci95": [
+                  0.90625,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9642857142857143,
+                "ci95": [
+                  0.9107142857142857,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": 0.03571428571428571,
+              "ci95": [
+                -0.03571428571428571,
+                0.10714285714285714
+              ]
+            },
+            "same_A_retains_A": {
+              "value": 0.05357142857142857,
+              "ci95": [
+                -0.03571428571428571,
+                0.14285714285714285
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": true
+          }
+        },
+        "both_families_correct": {
+          "canonical": {
+            "cases": 42,
+            "sources": 21,
+            "fraction_all": 0.07835820895522388,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 42,
+            "sources": 21,
+            "fraction_all": 0.07835820895522388,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9761904761904762,
+                "ci95": [
+                  0.9285714285714286,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9523809523809523,
+                "ci95": [
+                  0.8809523809523809,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.005952380952380952,
+                "ci95": [
+                  0.0,
+                  0.017857142857142856
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9761904761904762,
+                "ci95": [
+                  0.9285714285714286,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9702380952380952,
+                "ci95": [
+                  0.9166666666666666,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9761904761904762,
+                "ci95": [
+                  0.9285714285714286,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.023809523809523808,
+              "ci95": [
+                -0.07142857142857142,
+                0.0
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.047619047619047616,
+              "ci95": [
+                -0.11904761904761904,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      },
+      "29": {
+        "all": {
+          "canonical": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.3283582089552239,
+                "ci95": [
+                  0.29037511100814706,
+                  0.3669064748201439
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.020522388059701493,
+                "ci95": [
+                  0.009191176470588236,
+                  0.033582089552238806
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.3246268656716418,
+                "ci95": [
+                  0.2865606947400426,
+                  0.36363636363636365
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.3208955223880597,
+                "ci95": [
+                  0.2846153846153846,
+                  0.3579141668215243
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.3208955223880597,
+                "ci95": [
+                  0.2846153846153846,
+                  0.3579141668215243
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.018656716417910446,
+                "ci95": [
+                  0.008488976044095825,
+                  0.030633329415049138
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.30783582089552236,
+                "ci95": [
+                  0.26824559983517776,
+                  0.34815067012537826
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.30970149253731344,
+                "ci95": [
+                  0.2706096157694617,
+                  0.3492138705759889
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9738805970149254,
+                "ci95": [
+                  0.9593639575971732,
+                  0.9868421052631579
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 173,
+              "reproduced": 170,
+              "repaired": 1
+            }
+          },
+          "description": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.332089552238806,
+                "ci95": [
+                  0.2916629858657244,
+                  0.37272727272727274
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.014925373134328358,
+                "ci95": [
+                  0.005376344086021506,
+                  0.02707581227436823
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.333955223880597,
+                "ci95": [
+                  0.29330656492585067,
+                  0.37454545454545457
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.3283582089552239,
+                "ci95": [
+                  0.28825622775800713,
+                  0.36852088402270883
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.3283582089552239,
+                "ci95": [
+                  0.28825622775800713,
+                  0.36852088402270883
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.010727611940298507,
+                "ci95": [
+                  0.0041973710675248296,
+                  0.018450577616571616
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.31716417910447764,
+                "ci95": [
+                  0.2760598732372926,
+                  0.35862160350919947
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.32136194029850745,
+                "ci95": [
+                  0.2812470067049808,
+                  0.3626434223209982
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9402985074626866,
+                "ci95": [
+                  0.9163567006374829,
+                  0.9611116018845701
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 171,
+              "reproduced": 156,
+              "repaired": 1
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": 0.0037313432835820895,
+              "ci95": [
+                -0.02091655376367583,
+                0.027881040892193308
+              ]
+            },
+            "same_A_retains_A": {
+              "value": 0.009328358208955223,
+              "ci95": [
+                -0.0166682156133829,
+                0.03442185157421287
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": true,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": true
+          }
+        },
+        "canonical_both_correct": {
+          "canonical": {
+            "cases": 44,
+            "sources": 22,
+            "fraction_all": 0.08208955223880597,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.011363636363636364,
+                "ci95": [
+                  0.0,
+                  0.03409090909090909
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9886363636363636,
+                "ci95": [
+                  0.9659090909090909,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 44,
+            "sources": 22,
+            "fraction_all": 0.08208955223880597,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9090909090909091,
+                "ci95": [
+                  0.7954545454545454,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9090909090909091,
+                "ci95": [
+                  0.7954545454545454,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.9318181818181818,
+                "ci95": [
+                  0.8181818181818182,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.9318181818181818,
+                "ci95": [
+                  0.8181818181818182,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.005681818181818182,
+                "ci95": [
+                  0.0,
+                  0.017045454545454544
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9090909090909091,
+                "ci95": [
+                  0.7954545454545454,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9034090909090909,
+                "ci95": [
+                  0.7897727272727273,
+                  0.9886363636363636
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9772727272727273,
+                "ci95": [
+                  0.9318181818181818,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 1,
+              "reproduced": 1,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.09090909090909091,
+              "ci95": [
+                -0.20454545454545456,
+                0.0
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.09090909090909091,
+              "ci95": [
+                -0.20454545454545456,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "description_both_correct": {
+          "canonical": {
+            "cases": 54,
+            "sources": 27,
+            "fraction_all": 0.10074626865671642,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.8888888888888888,
+                "ci95": [
+                  0.8148148148148148,
+                  0.9629629629629629
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.018518518518518517,
+                "ci95": [
+                  0.0,
+                  0.05555555555555555
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.8888888888888888,
+                "ci95": [
+                  0.8148148148148148,
+                  0.9629629629629629
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.8703703703703703,
+                "ci95": [
+                  0.7777777777777778,
+                  0.9444444444444444
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.8703703703703703,
+                "ci95": [
+                  0.7777777777777778,
+                  0.9444444444444444
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.004629629629629629,
+                "ci95": [
+                  0.0,
+                  0.013888888888888888
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.8703703703703703,
+                "ci95": [
+                  0.7592592592592593,
+                  0.9629629629629629
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.8842592592592593,
+                "ci95": [
+                  0.8009259259259259,
+                  0.9629629629629629
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9629629629629629,
+                "ci95": [
+                  0.9074074074074074,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 4,
+              "reproduced": 2,
+              "repaired": 1
+            }
+          },
+          "description": {
+            "cases": 54,
+            "sources": 27,
+            "fraction_all": 0.10074626865671642,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9629629629629629,
+                "ci95": [
+                  0.9074074074074074,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9629629629629629,
+                "ci95": [
+                  0.9074074074074074,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.004629629629629629,
+                "ci95": [
+                  0.0,
+                  0.013888888888888888
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9629629629629629,
+                "ci95": [
+                  0.9074074074074074,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9583333333333334,
+                "ci95": [
+                  0.9027777777777778,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9629629629629629,
+                "ci95": [
+                  0.9074074074074074,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": 0.07407407407407407,
+              "ci95": [
+                -0.018518518518518517,
+                0.16666666666666666
+              ]
+            },
+            "same_A_retains_A": {
+              "value": 0.07407407407407407,
+              "ci95": [
+                -0.018518518518518517,
+                0.16666666666666666
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": true
+          }
+        },
+        "both_families_correct": {
+          "canonical": {
+            "cases": 40,
+            "sources": 20,
+            "fraction_all": 0.07462686567164178,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 40,
+            "sources": 20,
+            "fraction_all": 0.07462686567164178,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.975,
+                "ci95": [
+                  0.925,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.975,
+                "ci95": [
+                  0.925,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.00625,
+                "ci95": [
+                  0.0,
+                  0.01875
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.975,
+                "ci95": [
+                  0.925,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.96875,
+                "ci95": [
+                  0.9125,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.975,
+                "ci95": [
+                  0.925,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.025,
+              "ci95": [
+                -0.075,
+                0.0
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.025,
+              "ci95": [
+                -0.075,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      },
+      "43": {
+        "all": {
+          "canonical": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.3302238805970149,
+                "ci95": [
+                  0.29043976244343894,
+                  0.3700009025270758
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.013059701492537313,
+                "ci95": [
+                  0.003787878787878788,
+                  0.024714828897338403
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.332089552238806,
+                "ci95": [
+                  0.2918287937743191,
+                  0.3719308869058459
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.3358208955223881,
+                "ci95": [
+                  0.29444396051103366,
+                  0.3768946678321678
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.3358208955223881,
+                "ci95": [
+                  0.29444396051103366,
+                  0.3768946678321678
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.013526119402985074,
+                "ci95": [
+                  0.004940401561193988,
+                  0.02445765022389136
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.31716417910447764,
+                "ci95": [
+                  0.2769509579639691,
+                  0.357664935429534
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.31669776119402987,
+                "ci95": [
+                  0.27675434550398137,
+                  0.3561076672947881
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9645522388059702,
+                "ci95": [
+                  0.94921875,
+                  0.9785714285714285
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 157,
+              "reproduced": 149,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 536,
+            "sources": 182,
+            "fraction_all": 1.0,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.30783582089552236,
+                "ci95": [
+                  0.26556776556776557,
+                  0.351194498069498
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.011194029850746268,
+                "ci95": [
+                  0.0019157088122605363,
+                  0.022305631139897024
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.30223880597014924,
+                "ci95": [
+                  0.26069883682424044,
+                  0.3449612403100775
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.30783582089552236,
+                "ci95": [
+                  0.26779026217228463,
+                  0.348436043087795
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.30783582089552236,
+                "ci95": [
+                  0.26779026217228463,
+                  0.348436043087795
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.017257462686567165,
+                "ci95": [
+                  0.010416666666666666,
+                  0.024720277390519924
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.2966417910447761,
+                "ci95": [
+                  0.25375939849624063,
+                  0.3400018382352941
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.2905783582089552,
+                "ci95": [
+                  0.24954345260962627,
+                  0.3325112487784957
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9477611940298507,
+                "ci95": [
+                  0.9280105976324876,
+                  0.9657271479823377
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 148,
+              "reproduced": 135,
+              "repaired": 2
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.022388059701492536,
+              "ci95": [
+                -0.057971014492753624,
+                0.01119507798088209
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.029850746268656716,
+              "ci95": [
+                -0.06811017822948888,
+                0.0056179775280898875
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": true,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "canonical_both_correct": {
+          "canonical": {
+            "cases": 52,
+            "sources": 23,
+            "fraction_all": 0.09701492537313433,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9423076923076923,
+                "ci95": [
+                  0.8695652173913043,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9230769230769231,
+                "ci95": [
+                  0.8541666666666666,
+                  0.98
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.004807692307692308,
+                "ci95": [
+                  0.0,
+                  0.015625
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9423076923076923,
+                "ci95": [
+                  0.8695652173913043,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9375,
+                "ci95": [
+                  0.8653846153846154,
+                  0.9919417842741934
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9423076923076923,
+                "ci95": [
+                  0.8695652173913043,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 52,
+            "sources": 23,
+            "fraction_all": 0.09701492537313433,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.7692307692307693,
+                "ci95": [
+                  0.6071428571428571,
+                  0.9130434782608695
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.7692307692307693,
+                "ci95": [
+                  0.6071428571428571,
+                  0.9130434782608695
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.75,
+                "ci95": [
+                  0.5740740740740741,
+                  0.9347826086956522
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.75,
+                "ci95": [
+                  0.5740740740740741,
+                  0.9347826086956522
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.02403846153846154,
+                "ci95": [
+                  0.008620689655172414,
+                  0.04326923076923077
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.7692307692307693,
+                "ci95": [
+                  0.6071428571428571,
+                  0.9130434782608695
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.7451923076923077,
+                "ci95": [
+                  0.5865,
+                  0.890641983695652
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9423076923076923,
+                "ci95": [
+                  0.8666666666666667,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 2,
+              "reproduced": 2,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": -0.17307692307692307,
+              "ci95": [
+                -0.35,
+                0.0
+              ]
+            },
+            "same_A_retains_A": {
+              "value": -0.15384615384615385,
+              "ci95": [
+                -0.3333333333333333,
+                0.0
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "description_both_correct": {
+          "canonical": {
+            "cases": 46,
+            "sources": 23,
+            "fraction_all": 0.08582089552238806,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.8043478260869565,
+                "ci95": [
+                  0.6739130434782609,
+                  0.9130434782608695
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.021739130434782608,
+                "ci95": [
+                  0.0,
+                  0.06521739130434782
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.8043478260869565,
+                "ci95": [
+                  0.6739130434782609,
+                  0.9130434782608695
+                ]
+              },
+              "natural_A_correct": {
+                "value": 0.8260869565217391,
+                "ci95": [
+                  0.6956521739130435,
+                  0.9347826086956522
+                ]
+              },
+              "natural_B_correct": {
+                "value": 0.8260869565217391,
+                "ci95": [
+                  0.6956521739130435,
+                  0.9347826086956522
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.021739130434782608,
+                "ci95": [
+                  0.0,
+                  0.059782608695652176
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.782608695652174,
+                "ci95": [
+                  0.6304347826086957,
+                  0.9130434782608695
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.782608695652174,
+                "ci95": [
+                  0.6358695652173914,
+                  0.907608695652174
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9347826086956522,
+                "ci95": [
+                  0.8695652173913043,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 1,
+              "reproduced": 1,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 46,
+            "sources": 23,
+            "fraction_all": 0.08582089552238806,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9782608695652174,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9782608695652174,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.02717391304347826,
+                "ci95": [
+                  0.005434782608695652,
+                  0.04891304347826087
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9782608695652174,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9510869565217391,
+                "ci95": [
+                  0.8858695652173914,
+                  0.9891304347826086
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9782608695652174,
+                "ci95": [
+                  0.9347826086956522,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": 0.17391304347826086,
+              "ci95": [
+                0.043478260869565216,
+                0.30434782608695654
+              ]
+            },
+            "same_A_retains_A": {
+              "value": 0.17391304347826086,
+              "ci95": [
+                0.043478260869565216,
+                0.30434782608695654
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": true
+          }
+        },
+        "both_families_correct": {
+          "canonical": {
+            "cases": 34,
+            "sources": 17,
+            "fraction_all": 0.06343283582089553,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9411764705882353,
+                "ci95": [
+                  0.8529411764705882,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9411764705882353,
+                "ci95": [
+                  0.8529411764705882,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.007352941176470588,
+                "ci95": [
+                  0.0,
+                  0.022058823529411766
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9411764705882353,
+                "ci95": [
+                  0.8529411764705882,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9338235294117647,
+                "ci95": [
+                  0.8455882352941176,
+                  1.0
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9411764705882353,
+                "ci95": [
+                  0.8529411764705882,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description": {
+            "cases": 34,
+            "sources": 17,
+            "fraction_all": 0.06343283582089553,
+            "metrics": {
+              "cross_B_hits_B": {
+                "value": 0.9705882352941176,
+                "ci95": [
+                  0.9117647058823529,
+                  1.0
+                ]
+              },
+              "same_A_hits_B": {
+                "value": 0.0,
+                "ci95": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "same_A_retains_A": {
+                "value": 0.9705882352941176,
+                "ci95": [
+                  0.9117647058823529,
+                  1.0
+                ]
+              },
+              "natural_A_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "natural_B_correct": {
+                "value": 1.0,
+                "ci95": [
+                  1.0,
+                  1.0
+                ]
+              },
+              "random_hits_B": {
+                "value": 0.029411764705882353,
+                "ci95": [
+                  0.007352941176470588,
+                  0.058823529411764705
+                ]
+              },
+              "cross_minus_same_control": {
+                "value": 0.9705882352941176,
+                "ci95": [
+                  0.9117647058823529,
+                  1.0
+                ]
+              },
+              "cross_minus_random_control": {
+                "value": 0.9411764705882353,
+                "ci95": [
+                  0.8602941176470589,
+                  0.9926470588235294
+                ]
+              },
+              "agrees_with_natural_B": {
+                "value": 0.9705882352941176,
+                "ci95": [
+                  0.9117647058823529,
+                  1.0
+                ]
+              }
+            },
+            "nonempty_natural_B_errors": {
+              "n": 0,
+              "reproduced": 0,
+              "repaired": 0
+            }
+          },
+          "description_minus_canonical": {
+            "cross_B_hits_B": {
+              "value": 0.029411764705882353,
+              "ci95": [
+                -0.058823529411764705,
+                0.11764705882352941
+              ]
+            },
+            "same_A_retains_A": {
+              "value": 0.029411764705882353,
+              "ci95": [
+                -0.058823529411764705,
+                0.11764705882352941
+              ]
+            }
+          },
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      }
+    }
+  },
+  "training_differences": {
+    "canonical": {
+      "all": {
+        "cases": 536,
+        "sources": 182,
+        "metrics": {
+          "cross_B_hits_B": {
+            "17": {
+              "value": 0.009328358208955223,
+              "ci95": [
+                -0.016483516483516484,
+                0.03501945525291829
+              ]
+            },
+            "29": {
+              "value": -0.013059701492537313,
+              "ci95": [
+                -0.03091155743481325,
+                0.0038026441819289996
+              ]
+            },
+            "43": {
+              "value": 0.014925373134328358,
+              "ci95": [
+                -0.005928853754940711,
+                0.036843561856671175
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.0037313432835820895,
+              "ci95": [
+                -0.007364588465385705,
+                0.015208321725079379
+              ]
+            }
+          },
+          "natural_B_correct": {
+            "17": {
+              "value": 0.005597014925373134,
+              "ci95": [
+                -0.020994377175280046,
+                0.03249287660622153
+              ]
+            },
+            "29": {
+              "value": -0.020522388059701493,
+              "ci95": [
+                -0.041666666666666664,
+                0.0
+              ]
+            },
+            "43": {
+              "value": 0.016791044776119403,
+              "ci95": [
+                -0.005263157894736842,
+                0.039286717495987146
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.0006218905472636827,
+              "ci95": [
+                -0.013994910941475825,
+                0.01550457058709121
+              ]
+            }
+          },
+          "same_A_retains_A": {
+            "17": {
+              "value": 0.013059701492537313,
+              "ci95": [
+                -0.012821691176470588,
+                0.038314351036160745
+              ]
+            },
+            "29": {
+              "value": -0.014925373134328358,
+              "ci95": [
+                -0.03294573643410853,
+                0.0035974469521855394
+              ]
+            },
+            "43": {
+              "value": 0.011194029850746268,
+              "ci95": [
+                -0.008930177286742034,
+                0.031135531135531136
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.0031094527363184077,
+              "ci95": [
+                -0.008808357969943333,
+                0.014966368569899862
+              ]
+            }
+          },
+          "cross_minus_same_control": {
+            "17": {
+              "value": 0.013059701492537313,
+              "ci95": [
+                -0.012411347517730497,
+                0.038603118612309785
+              ]
+            },
+            "29": {
+              "value": -0.022388059701492536,
+              "ci95": [
+                -0.041353383458646614,
+                -0.0038314176245210726
+              ]
+            },
+            "43": {
+              "value": 0.013059701492537313,
+              "ci95": [
+                -0.008897591509913575,
+                0.035211267605633804
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.001243781094527363,
+              "ci95": [
+                -0.009913443382309553,
+                0.012419231037610758
+              ]
+            }
+          },
+          "cross_minus_random_control": {
+            "17": {
+              "value": 0.012593283582089552,
+              "ci95": [
+                -0.012900725203871255,
+                0.03871268656716418
+              ]
+            },
+            "29": {
+              "value": -0.014458955223880597,
+              "ci95": [
+                -0.03280141843971631,
+                0.003365709459459455
+              ]
+            },
+            "43": {
+              "value": 0.015391791044776119,
+              "ci95": [
+                -0.006705367074527253,
+                0.038023330302529336
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.004508706467661692,
+              "ci95": [
+                -0.006812564811614243,
+                0.01614448031980319
+              ]
+            }
+          }
+        }
+      },
+      "target_recipient": {
+        "cases": 110,
+        "sources": 87,
+        "metrics": {
+          "cross_B_hits_B": {
+            "17": {
+              "value": -0.00909090909090909,
+              "ci95": [
+                -0.05555555555555555,
+                0.038461538461538464
+              ]
+            },
+            "29": {
+              "value": 0.00909090909090909,
+              "ci95": [
+                -0.01904761904761905,
+                0.043478260869565216
+              ]
+            },
+            "43": {
+              "value": 0.01818181818181818,
+              "ci95": [
+                -0.017699115044247787,
+                0.056074766355140186
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.0060606060606060615,
+              "ci95": [
+                -0.017245127436281857,
+                0.028575533661740496
+              ]
+            }
+          },
+          "natural_B_correct": {
+            "17": {
+              "value": 0.00909090909090909,
+              "ci95": [
+                -0.05217391304347826,
+                0.07079646017699115
+              ]
+            },
+            "29": {
+              "value": 0.0,
+              "ci95": [
+                -0.04854368932038835,
+                0.05504587155963303
+              ]
+            },
+            "43": {
+              "value": 0.0,
+              "ci95": [
+                -0.044642857142857144,
+                0.045454545454545456
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.003030303030303031,
+              "ci95": [
+                -0.0297029702970297,
+                0.03395061728395062
+              ]
+            }
+          },
+          "same_A_retains_A": {
+            "17": {
+              "value": 0.00909090909090909,
+              "ci95": [
+                -0.0190521978021978,
+                0.04310344827586207
+              ]
+            },
+            "29": {
+              "value": 0.01818181818181818,
+              "ci95": [
+                -0.01818181818181818,
+                0.05357142857142857
+              ]
+            },
+            "43": {
+              "value": 0.00909090909090909,
+              "ci95": [
+                -0.029710396039603956,
+                0.049019607843137254
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.012121212121212121,
+              "ci95": [
+                -0.006230529595015576,
+                0.03055555555555555
+              ]
+            }
+          },
+          "cross_minus_same_control": {
+            "17": {
+              "value": -0.00909090909090909,
+              "ci95": [
+                -0.05555555555555555,
+                0.038461538461538464
+              ]
+            },
+            "29": {
+              "value": 0.0,
+              "ci95": [
+                -0.037037037037037035,
+                0.037383177570093455
+              ]
+            },
+            "43": {
+              "value": 0.01818181818181818,
+              "ci95": [
+                -0.017699115044247787,
+                0.056074766355140186
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.0030303030303030303,
+              "ci95": [
+                -0.019611997341309403,
+                0.024922118380062305
+              ]
+            }
+          },
+          "cross_minus_random_control": {
+            "17": {
+              "value": -0.004545454545454545,
+              "ci95": [
+                -0.05454545454545454,
+                0.048546911246670627
+              ]
+            },
+            "29": {
+              "value": 0.006818181818181818,
+              "ci95": [
+                -0.022732485404503754,
+                0.04090909090909091
+              ]
+            },
+            "43": {
+              "value": 0.01818181818181818,
+              "ci95": [
+                -0.017699115044247787,
+                0.056074766355140186
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.006818181818181818,
+              "ci95": [
+                -0.016949465026748663,
+                0.03017241379310345
+              ]
+            }
+          }
+        }
+      },
+      "target_place": {
+        "cases": 202,
+        "sources": 144,
+        "metrics": {
+          "cross_B_hits_B": {
+            "17": {
+              "value": 0.009900990099009901,
+              "ci95": [
+                -0.033179304897314375,
+                0.054455445544554455
+              ]
+            },
+            "29": {
+              "value": -0.01485148514851485,
+              "ci95": [
+                -0.03773584905660377,
+                0.005000628140703509
+              ]
+            },
+            "43": {
+              "value": 0.019801980198019802,
+              "ci95": [
+                -0.01507537688442211,
+                0.05612783845932731
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.00495049504950495,
+              "ci95": [
+                -0.014262594990149167,
+                0.024154589371980676
+              ]
+            }
+          },
+          "natural_B_correct": {
+            "17": {
+              "value": 0.009900990099009901,
+              "ci95": [
+                -0.03414634146341464,
+                0.051891705974842696
+              ]
+            },
+            "29": {
+              "value": -0.01485148514851485,
+              "ci95": [
+                -0.04464410415003991,
+                0.014705882352941176
+              ]
+            },
+            "43": {
+              "value": 0.019801980198019802,
+              "ci95": [
+                -0.018437466509484513,
+                0.058823529411764705
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.00495049504950495,
+              "ci95": [
+                -0.0155440414507772,
+                0.02463359020631123
+              ]
+            }
+          },
+          "same_A_retains_A": {
+            "17": {
+              "value": 0.0,
+              "ci95": [
+                -0.04020100502512563,
+                0.041666666666666664
+              ]
+            },
+            "29": {
+              "value": 0.009900990099009901,
+              "ci95": [
+                -0.015706806282722512,
+                0.038461538461538464
+              ]
+            },
+            "43": {
+              "value": 0.019801980198019802,
+              "ci95": [
+                -0.005235602094240838,
+                0.04807692307692308
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.009900990099009901,
+              "ci95": [
+                -0.00961538461538461,
+                0.029556650246305417
+              ]
+            }
+          },
+          "cross_minus_same_control": {
+            "17": {
+              "value": 0.009900990099009901,
+              "ci95": [
+                -0.033179304897314375,
+                0.054455445544554455
+              ]
+            },
+            "29": {
+              "value": -0.01485148514851485,
+              "ci95": [
+                -0.03773584905660377,
+                0.005000628140703509
+              ]
+            },
+            "43": {
+              "value": 0.01485148514851485,
+              "ci95": [
+                -0.020618556701030927,
+                0.05188679245283019
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.0033003300330032995,
+              "ci95": [
+                -0.016585820895522383,
+                0.02254628718823089
+              ]
+            }
+          },
+          "cross_minus_random_control": {
+            "17": {
+              "value": 0.007425742574257425,
+              "ci95": [
+                -0.03571428571428571,
+                0.05099502487562189
+              ]
+            },
+            "29": {
+              "value": -0.006188118811881188,
+              "ci95": [
+                -0.03042328042328042,
+                0.016666666666666666
+              ]
+            },
+            "43": {
+              "value": 0.017326732673267328,
+              "ci95": [
+                -0.018942099567099566,
+                0.05487876111237747
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.006188118811881187,
+              "ci95": [
+                -0.013749999999999998,
+                0.02570612844866574
+              ]
+            }
+          }
+        }
+      },
+      "both_arms_naturally_correct": {
+        "17": {
+          "cases": 42,
+          "sources": 21,
+          "mixed_minus_canonical_switch": {
+            "value": 0.0,
+            "ci95": [
+              -0.07142857142857142,
+              0.07142857142857142
+            ]
+          }
+        },
+        "29": {
+          "cases": 38,
+          "sources": 19,
+          "mixed_minus_canonical_switch": {
+            "value": 0.02631578947368421,
+            "ci95": [
+              0.0,
+              0.07894736842105263
+            ]
+          }
+        },
+        "43": {
+          "cases": 38,
+          "sources": 18,
+          "mixed_minus_canonical_switch": {
+            "value": 0.0,
+            "ci95": [
+              -0.08333333333333333,
+              0.07142857142857142
+            ]
+          }
+        }
+      }
+    },
+    "description": {
+      "all": {
+        "cases": 536,
+        "sources": 182,
+        "metrics": {
+          "cross_B_hits_B": {
+            "17": {
+              "value": 0.11380597014925373,
+              "ci95": [
+                0.08029197080291971,
+                0.14912535699714397
+              ]
+            },
+            "29": {
+              "value": 0.12126865671641791,
+              "ci95": [
+                0.08834586466165413,
+                0.15444015444015444
+              ]
+            },
+            "43": {
+              "value": 0.15298507462686567,
+              "ci95": [
+                0.11697327044025158,
+                0.18773234200743494
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.1293532338308458,
+              "ci95": [
+                0.10656453793901899,
+                0.15312294308182636
+              ]
+            }
+          },
+          "natural_B_correct": {
+            "17": {
+              "value": 0.12686567164179105,
+              "ci95": [
+                0.09621827914353688,
+                0.1579925650557621
+              ]
+            },
+            "29": {
+              "value": 0.13246268656716417,
+              "ci95": [
+                0.10071942446043165,
+                0.1655413641335141
+              ]
+            },
+            "43": {
+              "value": 0.16417910447761194,
+              "ci95": [
+                0.1310851984414643,
+                0.19708408051928367
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.1411691542288557,
+              "ci95": [
+                0.11982919664735778,
+                0.16301703163017028
+              ]
+            }
+          },
+          "same_A_retains_A": {
+            "17": {
+              "value": 0.10074626865671642,
+              "ci95": [
+                0.06851788432267884,
+                0.13476679154223548
+              ]
+            },
+            "29": {
+              "value": 0.11753731343283583,
+              "ci95": [
+                0.08745147438113217,
+                0.14901960784313725
+              ]
+            },
+            "43": {
+              "value": 0.15671641791044777,
+              "ci95": [
+                0.1198501872659176,
+                0.19259295287505404
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.125,
+              "ci95": [
+                0.10290168205038894,
+                0.1473169999855393
+              ]
+            }
+          },
+          "cross_minus_same_control": {
+            "17": {
+              "value": 0.11567164179104478,
+              "ci95": [
+                0.07992565055762081,
+                0.15314023486950193
+              ]
+            },
+            "29": {
+              "value": 0.11567164179104478,
+              "ci95": [
+                0.08134727831061754,
+                0.15076700208188754
+              ]
+            },
+            "43": {
+              "value": 0.15485074626865672,
+              "ci95": [
+                0.1168550695469386,
+                0.19188487084870845
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.1287313432835821,
+              "ci95": [
+                0.10305986829838419,
+                0.1541851372308052
+              ]
+            }
+          },
+          "cross_minus_random_control": {
+            "17": {
+              "value": 0.11893656716417911,
+              "ci95": [
+                0.08333333333333333,
+                0.15561344820947245
+              ]
+            },
+            "29": {
+              "value": 0.125,
+              "ci95": [
+                0.09188432835820895,
+                0.15848258928571426
+              ]
+            },
+            "43": {
+              "value": 0.15391791044776118,
+              "ci95": [
+                0.11712546622461666,
+                0.18890089348180966
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.1326181592039801,
+              "ci95": [
+                0.10912348272642391,
+                0.15687320479437342
+              ]
+            }
+          }
+        }
+      },
+      "target_recipient": {
+        "cases": 110,
+        "sources": 87,
+        "metrics": {
+          "cross_B_hits_B": {
+            "17": {
+              "value": 0.1,
+              "ci95": [
+                0.016803221288515406,
+                0.1875
+              ]
+            },
+            "29": {
+              "value": 0.09090909090909091,
+              "ci95": [
+                0.01886351613472051,
+                0.1682266123808642
+              ]
+            },
+            "43": {
+              "value": 0.17272727272727273,
+              "ci95": [
+                0.09090909090909091,
+                0.25862068965517243
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.1212121212121212,
+              "ci95": [
+                0.06432748538011696,
+                0.18380878207981002
+              ]
+            }
+          },
+          "natural_B_correct": {
+            "17": {
+              "value": 0.08181818181818182,
+              "ci95": [
+                0.008693778110944529,
+                0.15888884294103037
+              ]
+            },
+            "29": {
+              "value": 0.11818181818181818,
+              "ci95": [
+                0.045454545454545456,
+                0.2
+              ]
+            },
+            "43": {
+              "value": 0.2,
+              "ci95": [
+                0.11650485436893204,
+                0.2912621359223301
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.13333333333333333,
+              "ci95": [
+                0.08259587020648967,
+                0.19088383838383835
+              ]
+            }
+          },
+          "same_A_retains_A": {
+            "17": {
+              "value": 0.10909090909090909,
+              "ci95": [
+                0.04309423813734159,
+                0.17950450450450425
+              ]
+            },
+            "29": {
+              "value": 0.08181818181818182,
+              "ci95": [
+                0.02654867256637168,
+                0.14150943396226415
+              ]
+            },
+            "43": {
+              "value": 0.11818181818181818,
+              "ci95": [
+                0.05309734513274336,
+                0.19090909090909092
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.10303030303030304,
+              "ci95": [
+                0.05974281221922732,
+                0.14678899082568808
+              ]
+            }
+          },
+          "cross_minus_same_control": {
+            "17": {
+              "value": 0.1,
+              "ci95": [
+                0.00908886158886159,
+                0.19658119658119658
+              ]
+            },
+            "29": {
+              "value": 0.09090909090909091,
+              "ci95": [
+                0.01886351613472051,
+                0.1682266123808642
+              ]
+            },
+            "43": {
+              "value": 0.18181818181818182,
+              "ci95": [
+                0.0990990990990991,
+                0.2692499999999997
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.12424242424242424,
+              "ci95": [
+                0.06606606606606606,
+                0.188036303630363
+              ]
+            }
+          },
+          "cross_minus_random_control": {
+            "17": {
+              "value": 0.11818181818181818,
+              "ci95": [
+                0.026785714285714284,
+                0.21172552269250364
+              ]
+            },
+            "29": {
+              "value": 0.10454545454545454,
+              "ci95": [
+                0.030972924568057312,
+                0.18564697066036873
+              ]
+            },
+            "43": {
+              "value": 0.18409090909090908,
+              "ci95": [
+                0.10135135135135136,
+                0.27
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.1356060606060606,
+              "ci95": [
+                0.07614786356821589,
+                0.19897894546332
+              ]
+            }
+          }
+        }
+      },
+      "target_place": {
+        "cases": 202,
+        "sources": 144,
+        "metrics": {
+          "cross_B_hits_B": {
+            "17": {
+              "value": 0.07920792079207921,
+              "ci95": [
+                0.0371905281007752,
+                0.12264150943396226
+              ]
+            },
+            "29": {
+              "value": 0.039603960396039604,
+              "ci95": [
+                0.0,
+                0.0845771144278607
+              ]
+            },
+            "43": {
+              "value": 0.15346534653465346,
+              "ci95": [
+                0.09574468085106383,
+                0.2142944250871079
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.09075907590759075,
+              "ci95": [
+                0.059027362440191376,
+                0.12326388888888888
+              ]
+            }
+          },
+          "natural_B_correct": {
+            "17": {
+              "value": 0.1188118811881188,
+              "ci95": [
+                0.06635071090047394,
+                0.17308168316831676
+              ]
+            },
+            "29": {
+              "value": 0.07425742574257425,
+              "ci95": [
+                0.0297029702970297,
+                0.12376237623762376
+              ]
+            },
+            "43": {
+              "value": 0.16336633663366337,
+              "ci95": [
+                0.10499930939226519,
+                0.225
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.1188118811881188,
+              "ci95": [
+                0.08155660685688139,
+                0.15745393634840868
+              ]
+            }
+          },
+          "same_A_retains_A": {
+            "17": {
+              "value": 0.12871287128712872,
+              "ci95": [
+                0.07291413834951457,
+                0.1859382697802738
+              ]
+            },
+            "29": {
+              "value": 0.1485148514851485,
+              "ci95": [
+                0.09277873234058802,
+                0.20738019692276688
+              ]
+            },
+            "43": {
+              "value": 0.13861386138613863,
+              "ci95": [
+                0.08673469387755102,
+                0.1941876449866825
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.13861386138613863,
+              "ci95": [
+                0.09621993127147765,
+                0.18403025793650787
+              ]
+            }
+          },
+          "cross_minus_same_control": {
+            "17": {
+              "value": 0.0891089108910891,
+              "ci95": [
+                0.04411764705882353,
+                0.135
+              ]
+            },
+            "29": {
+              "value": 0.04455445544554455,
+              "ci95": [
+                0.0046723538361225815,
+                0.08955223880597014
+              ]
+            },
+            "43": {
+              "value": 0.16831683168316833,
+              "ci95": [
+                0.10679118821152235,
+                0.23232323232323232
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.10066006600660066,
+              "ci95": [
+                0.06805396487783592,
+                0.1347834138486312
+              ]
+            }
+          },
+          "cross_minus_random_control": {
+            "17": {
+              "value": 0.08415841584158416,
+              "ci95": [
+                0.04010663656543235,
+                0.13005179344465057
+              ]
+            },
+            "29": {
+              "value": 0.04455445544554455,
+              "ci95": [
+                0.0024271844660194173,
+                0.09042620014968458
+              ]
+            },
+            "43": {
+              "value": 0.15594059405940594,
+              "ci95": [
+                0.09653407782638729,
+                0.2173940217391304
+              ]
+            },
+            "three_fixed_seed_mean": {
+              "value": 0.09488448844884487,
+              "ci95": [
+                0.0619731883099709,
+                0.12916716507177034
+              ]
+            }
+          }
+        }
+      },
+      "both_arms_naturally_correct": {
+        "17": {
+          "cases": 26,
+          "sources": 13,
+          "mixed_minus_canonical_switch": {
+            "value": 0.11538461538461539,
+            "ci95": [
+              0.0,
+              0.3076923076923077
+            ]
+          }
+        },
+        "29": {
+          "cases": 10,
+          "sources": 5,
+          "mixed_minus_canonical_switch": {
+            "value": 0.3,
+            "ci95": [
+              0.1,
+              0.5
+            ]
+          }
+        },
+        "43": {
+          "cases": 6,
+          "sources": 3,
+          "mixed_minus_canonical_switch": {
+            "value": 0.16666666666666666,
+            "ci95": [
+              0.0,
+              0.5
+            ]
+          }
+        }
+      }
+    }
+  },
+  "headline": {
+    "all": {
+      "canonical": {
+        "canonical": {
+          "natural_B_correct": {
+            "value": 0.34328358208955223,
+            "ci95": [
+              0.30826643301480794,
+              0.3786807126696832
+            ]
+          },
+          "cross_B_hits_B": {
+            "value": 0.34203980099502485,
+            "ci95": [
+              0.30712100311262025,
+              0.3779158970869382
+            ]
+          },
+          "same_A_hits_B": {
+            "value": 0.013059701492537313,
+            "ci95": [
+              0.004369538077403245,
+              0.024174238622256247
+            ]
+          },
+          "same_A_retains_A": {
+            "value": 0.34266169154228854,
+            "ci95": [
+              0.3068849492842754,
+              0.3785723659542557
+            ]
+          },
+          "random_hits_B": {
+            "value": 0.015391791044776119,
+            "ci95": [
+              0.0073435504469987235,
+              0.025215953573769302
+            ]
+          }
+        },
+        "description": {
+          "natural_B_correct": {
+            "value": 0.19092039800995023,
+            "ci95": [
+              0.16290546769221906,
+              0.2209757539917209
+            ]
+          },
+          "cross_B_hits_B": {
+            "value": 0.20149253731343283,
+            "ci95": [
+              0.17355665950590762,
+              0.231419665027218
+            ]
+          },
+          "same_A_hits_B": {
+            "value": 0.011194029850746268,
+            "ci95": [
+              0.0050890585241730275,
+              0.01818181818181818
+            ]
+          },
+          "same_A_retains_A": {
+            "value": 0.20460199004975121,
+            "ci95": [
+              0.17589079040396705,
+              0.234102208388496
+            ]
+          },
+          "random_hits_B": {
+            "value": 0.01616915422885572,
+            "ci95": [
+              0.009913243369508735,
+              0.02316710440985732
+            ]
+          }
+        }
+      },
+      "mixed": {
+        "canonical": {
+          "natural_B_correct": {
+            "value": 0.34390547263681587,
+            "ci95": [
+              0.3099725270768522,
+              0.37804915411286466
+            ]
+          },
+          "cross_B_hits_B": {
+            "value": 0.34577114427860695,
+            "ci95": [
+              0.3116714155958523,
+              0.37994956968033394
+            ]
+          },
+          "same_A_hits_B": {
+            "value": 0.015547263681592038,
+            "ci95": [
+              0.006382437334199555,
+              0.026918781390430867
+            ]
+          },
+          "same_A_retains_A": {
+            "value": 0.34577114427860695,
+            "ci95": [
+              0.3117278060503251,
+              0.37951826030714625
+            ]
+          },
+          "random_hits_B": {
+            "value": 0.014614427860696517,
+            "ci95": [
+              0.006385367365336939,
+              0.024908477067725213
+            ]
+          }
+        },
+        "description": {
+          "natural_B_correct": {
+            "value": 0.332089552238806,
+            "ci95": [
+              0.29743521790341576,
+              0.367308967704729
+            ]
+          },
+          "cross_B_hits_B": {
+            "value": 0.33084577114427854,
+            "ci95": [
+              0.29506172839506173,
+              0.3675903859567542
+            ]
+          },
+          "same_A_hits_B": {
+            "value": 0.01181592039800995,
+            "ci95": [
+              0.0035454749775247225,
+              0.022556717314118624
+            ]
+          },
+          "same_A_retains_A": {
+            "value": 0.3296019900497512,
+            "ci95": [
+              0.29411289709682326,
+              0.36631601624748833
+            ]
+          },
+          "random_hits_B": {
+            "value": 0.012904228855721392,
+            "ci95": [
+              0.007372839892942231,
+              0.01930903581389828
+            ]
+          }
+        }
+      }
+    },
+    "description_switch_mixed_minus_canonical_training": {
+      "17": {
+        "value": 0.11380597014925373,
+        "ci95": [
+          0.08029197080291971,
+          0.14912535699714397
+        ]
+      },
+      "29": {
+        "value": 0.12126865671641791,
+        "ci95": [
+          0.08834586466165413,
+          0.15444015444015444
+        ]
+      },
+      "43": {
+        "value": 0.15298507462686567,
+        "ci95": [
+          0.11697327044025158,
+          0.18773234200743494
+        ]
+      },
+      "three_fixed_seed_mean": {
+        "value": 0.1293532338308458,
+        "ci95": [
+          0.10656453793901899,
+          0.15312294308182636
+        ]
+      }
+    },
+    "canonical_both_correct": {
+      "canonical": {
+        "17": {
+          "cases": 50,
+          "sources": 22,
+          "fraction_all": 0.09328358208955224,
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "29": {
+          "cases": 48,
+          "sources": 22,
+          "fraction_all": 0.08955223880597014,
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "43": {
+          "cases": 46,
+          "sources": 22,
+          "fraction_all": 0.08582089552238806,
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      },
+      "mixed": {
+        "17": {
+          "cases": 52,
+          "sources": 26,
+          "fraction_all": 0.09701492537313433,
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "29": {
+          "cases": 44,
+          "sources": 22,
+          "fraction_all": 0.08208955223880597,
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        },
+        "43": {
+          "cases": 52,
+          "sources": 23,
+          "fraction_all": 0.09701492537313433,
+          "criteria": {
+            "meets_population_size": false,
+            "switch_specificity": true,
+            "switch_and_preservation_noninferior": false
+          }
+        }
+      }
+    }
+  }
+}

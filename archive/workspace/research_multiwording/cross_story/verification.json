@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "raw_sets_redecoded_with_two_decoders": 51456,
+  "expected_sets": 51456,
+  "summary_sha256": "3f6a0ef5054868b06c728ca352d293e79d5035201c50a4648b45ee49387a4454",
+  "weight_and_hook_checks": "passed in each finalized run",
+  "reviewer": "AI; separate brute-force decoder from the prior wording audit"
+}

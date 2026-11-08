@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "arms": [
+    "canonical",
+    "mixed"
+  ],
+  "input_hashes": {
+    "split": "f36768cedc6c279ff0c6101b81f0218b19a2964565d77ea69eabd26c68a82adb",
+    "wording": "9cf6c40b1c2cc82475d1db49f41fb26c0c94f610b2ccf5a68d25cf5f0a803e2e",
+    "protocol": "2535ec9179d1315fd1cf4ffbcb4144513bbd70c7b565a72ab54dfde5ff42932b",
+    "runner": "7256a5dc3f72756917e0b537fc41919b9edae81272f8464bc2445be29086baaf",
+    "original_training_runner": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+    "original_preparation": "0c8d6723ef513d1aef1313fa244cf7309b3def9a4c0baf1ab22c2e21b1a71622",
+    "training_preparation": "b71c7780dbff13bcac6de3f9f003d0cb55d6a97459331e7be9e2dee02b2dfa1f"
+  },
+  "pretrained_model_name": "distilbert-base-uncased",
+  "original_split": "TRAIN",
+  "train_rows": 21965,
+  "train_sources": 2565,
+  "holdout_sources": 629,
+  "paired_batch_order_verified": true,
+  "paired_initial_state_verified": true,
+  "fixed_final_epoch": 3,
+  "threshold": 0.0
+}

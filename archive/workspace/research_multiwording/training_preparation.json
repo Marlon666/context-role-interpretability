@@ -1,0 +1,288 @@
+{
+  "input_hashes": {
+    "split": "f36768cedc6c279ff0c6101b81f0218b19a2964565d77ea69eabd26c68a82adb",
+    "wording": "9cf6c40b1c2cc82475d1db49f41fb26c0c94f610b2ccf5a68d25cf5f0a803e2e",
+    "protocol": "2535ec9179d1315fd1cf4ffbcb4144513bbd70c7b565a72ab54dfde5ff42932b",
+    "runner": "7256a5dc3f72756917e0b537fc41919b9edae81272f8464bc2445be29086baaf",
+    "original_training_runner": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+    "original_preparation": "0c8d6723ef513d1aef1313fa244cf7309b3def9a4c0baf1ab22c2e21b1a71622"
+  },
+  "data_hashes": {
+    "encoded_train.npz": "5aed5f730052b0e7c89831c8e5530bfdd91c83abeccfccfe5785056c8db378ca",
+    "rows_train.jsonl": "b86a7cb08949a50fa58ef51943e8422d3b77d811206db0f37a052b87a7d22f0d",
+    "queries_train.jsonl": "7732288c135769aa69855bf23d30f506227995c1f0ecc817da4caba2f3241b0c",
+    "events_train.jsonl": "0d9bafb0d093d7926e6ee0665fbe7d9b1965b8d1424690f783b61833687d7de0"
+  },
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "pretrained_sha256": {
+    "config.json": "69c94b0222d5d1f4b0ad027ca7416cdafb98378cbbb8305d0bf47c9365c60c83",
+    "model.safetensors": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063",
+    "tokenizer.json": "ce64fce797c24f68df90b40a3f74f579b336a493db14bd583fd520ea0d8c9a98",
+    "tokenizer_config.json": "a025160ef0431f1a392f6f050c1310f4c5d9fb6f275932dbccba73c4d214bf10",
+    "vocab.txt": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "hyperparameters": {
+    "epochs": 3,
+    "batch_size": 16,
+    "encoder_lr": 3e-05,
+    "head_lr": 3e-05,
+    "warmup_fraction": 0.1,
+    "weight_decay": 0.01,
+    "clip_norm": 1.0,
+    "threshold": 0.0
+  },
+  "tokenizer_ids": {
+    "recipient": {
+      "train": [
+        [
+          7799
+        ],
+        [
+          8393
+        ],
+        [
+          1996,
+          4909,
+          2283
+        ]
+      ],
+      "heldout": [
+        [
+          2283,
+          2006,
+          1996,
+          4909,
+          2203
+        ],
+        [
+          2040,
+          2030,
+          2054,
+          2363,
+          2009
+        ]
+      ]
+    },
+    "place": {
+      "train": [
+        [
+          2173
+        ],
+        [
+          3295
+        ],
+        [
+          2073,
+          2009,
+          3047
+        ]
+      ],
+      "heldout": [
+        [
+          1996,
+          2609,
+          1997,
+          1996,
+          2724
+        ],
+        [
+          2073,
+          2106,
+          2023,
+          4148
+        ]
+      ]
+    },
+    "origin": {
+      "train": [
+        [
+          4761
+        ],
+        [
+          3120
+        ],
+        [
+          3225,
+          3295
+        ]
+      ],
+      "heldout": [
+        [
+          1996,
+          2391,
+          2073,
+          2929,
+          2211
+        ],
+        [
+          2073,
+          2106,
+          2009,
+          2707,
+          2013
+        ]
+      ]
+    },
+    "money": {
+      "train": [
+        [
+          2769
+        ],
+        [
+          5029
+        ],
+        [
+          12194,
+          3643
+        ]
+      ],
+      "heldout": [
+        [
+          1996,
+          3361,
+          4219,
+          2012,
+          3277
+        ],
+        [
+          2054,
+          9598,
+          2030,
+          3815,
+          2001,
+          2920
+        ]
+      ]
+    },
+    "employee": {
+      "train": [
+        [
+          7904
+        ],
+        [
+          7309
+        ],
+        [
+          2711,
+          4846
+        ]
+      ],
+      "heldout": [
+        [
+          1996,
+          2711,
+          1999,
+          1996,
+          3105
+        ],
+        [
+          2040,
+          2218,
+          2030,
+          2165,
+          1996,
+          2597
+        ]
+      ]
+    },
+    "manufacturer": {
+      "train": [
+        [
+          7751
+        ],
+        [
+          3135
+        ],
+        [
+          2283,
+          5155,
+          1996,
+          8875
+        ]
+      ],
+      "heldout": [
+        [
+          1996,
+          9338,
+          1997,
+          1996,
+          8875
+        ],
+        [
+          2040,
+          2030,
+          2054,
+          2081,
+          2009
+        ]
+      ]
+    },
+    "instrument": {
+      "train": [
+        [
+          6602
+        ],
+        [
+          6994
+        ],
+        [
+          2965,
+          4846
+        ]
+      ],
+      "heldout": [
+        [
+          1996,
+          2965,
+          2109,
+          2005,
+          2023
+        ],
+        [
+          2054,
+          2001,
+          2109,
+          2000,
+          2079,
+          2009
+        ]
+      ]
+    },
+    "passenger": {
+      "train": [
+        [
+          4628
+        ],
+        [
+          20174
+        ],
+        [
+          2711,
+          2108,
+          9687
+        ]
+      ],
+      "heldout": [
+        [
+          1996,
+          2711,
+          2000,
+          2022,
+          9687
+        ],
+        [
+          2040,
+          2001,
+          2108,
+          2579,
+          4873
+        ]
+      ]
+    }
+  },
+  "gpu_outputs_at_freeze": false
+}

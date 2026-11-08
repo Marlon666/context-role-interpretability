@@ -1,0 +1,139 @@
+{
+  "created_epoch": 1794095631.655008,
+  "spec": {
+    "conditional_on": "positive natural primary point difference, all seeds then run",
+    "layer": 2,
+    "recipient_donor_split": "holdout and training respectively",
+    "families": [
+      "canonical",
+      "description"
+    ],
+    "design": "compare each family within itself on common opposite-order directed pairs. Both roles must have disjoint single gold spans visible in the recipient and donor, identical capacity, same event type, same active role mask within family, disjoint source and answer surfaces. Replace all active role positions. Same-role A, opposite-role B and four deterministic per-token norm matched random changes.",
+    "denominators": "all eligible primary; additional canonical/held-out natural both-correct subsets by arm with counts, and common-correct sensitivity",
+    "strength": "separate intervention specificity and noninferiority from training gains. For broad semantic-transfer interpretation require at least 100 both-correct directions and 30 sources per seed, target B success >=20 points above each of same-role and random controls with lower paired CI >0, and retained target switching and A preservation within a -5 point lower CI margin. Scope limited to fixed families and donor bank."
+  },
+  "input_hashes": {
+    "research_multiwording\\protocol.json": "2535ec9179d1315fd1cf4ffbcb4144513bbd70c7b565a72ab54dfde5ff42932b",
+    "research_multiwording\\wording.json": "9cf6c40b1c2cc82475d1db49f41fb26c0c94f610b2ccf5a68d25cf5f0a803e2e",
+    "research_multiwording\\split.json": "f36768cedc6c279ff0c6101b81f0218b19a2964565d77ea69eabd26c68a82adb",
+    "research_rams_roles\\cross_story_annotation_bank_train.jsonl": "623a63d4925ced17dd9130c1d4f8269fc5be9ad59a424ab66a2a14018406ede4",
+    "research_multiwording\\cross_multi.py": "ccc5b7f88d17442be99c85a6976e83ec1ec9e05390c940c30514494c88e89ad0",
+    "research_rams_roles\\causal_runner.py": "da596223e3cd56901d8f8e9e25f04dfb31b350bfea1008219c03a90f3552d23a",
+    "research_rams_roles\\cross_story_coverage.py": "4fad20725e059e3c70411f2d3ebe069a6a642b0b8d41ab194554ac3be5a70dd9",
+    "research_rams_roles\\cross_story_runner.py": "ad5b2a92fe59c1479f2c82ed066b8b0bd1c5b65ec957e033bae8c3959440e871",
+    "research_role_wording\\verify_wording.py": "24a8d6771682ecad49a69721e47ef4add2eb0bfdeaf901962394d54c45297f05",
+    "research_rams_roles\\training_runner.py": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+    "research_multiwording\\train_multi.py": "7256a5dc3f72756917e0b537fc41919b9edae81272f8464bc2445be29086baaf",
+    "research_rams_roles\\data\\encoded_train.npz": "5aed5f730052b0e7c89831c8e5530bfdd91c83abeccfccfe5785056c8db378ca",
+    "research_rams_roles\\data\\queries_train.jsonl": "7732288c135769aa69855bf23d30f506227995c1f0ecc817da4caba2f3241b0c",
+    "research_rams_roles\\data\\rows_train.jsonl": "b86a7cb08949a50fa58ef51943e8422d3b77d811206db0f37a052b87a7d22f0d",
+    "research_rams_roles\\data\\events_train.jsonl": "0d9bafb0d093d7926e6ee0665fbe7d9b1965b8d1424690f783b61833687d7de0"
+  },
+  "tokens": {
+    "canonical": {
+      "recipient": [
+        7799
+      ],
+      "place": [
+        2173
+      ],
+      "origin": [
+        4761
+      ],
+      "money": [
+        2769
+      ],
+      "employee": [
+        7904
+      ],
+      "manufacturer": [
+        7751
+      ],
+      "instrument": [
+        6602
+      ],
+      "passenger": [
+        4628
+      ]
+    },
+    "description": {
+      "recipient": [
+        2283,
+        2006,
+        1996,
+        4909,
+        2203
+      ],
+      "place": [
+        1996,
+        2609,
+        1997,
+        1996,
+        2724
+      ],
+      "origin": [
+        1996,
+        2391,
+        2073,
+        2929,
+        2211
+      ],
+      "money": [
+        1996,
+        3361,
+        4219,
+        2012,
+        3277
+      ],
+      "employee": [
+        1996,
+        2711,
+        1999,
+        1996,
+        3105
+      ],
+      "manufacturer": [
+        1996,
+        9338,
+        1997,
+        1996,
+        8875
+      ],
+      "instrument": [
+        1996,
+        2965,
+        2109,
+        2005,
+        2023
+      ],
+      "passenger": [
+        1996,
+        2711,
+        2000,
+        2022,
+        9687
+      ]
+    }
+  },
+  "cases_sha256": "c8cc89eb6239a67242e92b8e8c1d928bbf731ec9be3efd7a2945b1beab396b66",
+  "coverage": {
+    "eligible_directions": 536,
+    "base_unordered_holdout": 275,
+    "candidate_train_pairs": 980,
+    "recipient_sources": 182,
+    "donor_sources": 194,
+    "event_types": 61,
+    "targets_by_role": {
+      "place": 202,
+      "manufacturer": 8,
+      "recipient": 110,
+      "money": 33,
+      "instrument": 86,
+      "employee": 15,
+      "passenger": 41,
+      "origin": 41
+    },
+    "source_overlap": 0
+  },
+  "uses_model_predictions": false
+}

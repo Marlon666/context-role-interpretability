@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "checked_predictions": 30384,
+  "comparison": {
+    "all": {
+      "queries": 2532,
+      "sources": 627,
+      "canonical": 0.23572202915954577,
+      "mixed": 0.3471962323310977,
+      "difference": 0.11147420317155193,
+      "ci95": [
+        0.09589249370240346,
+        0.12707312665942164
+      ]
+    },
+    "no_shared_25words": {
+      "queries": 2453,
+      "sources": 613,
+      "canonical": 0.23724036990308464,
+      "mixed": 0.3488622754928397,
+      "difference": 0.11162190558975507,
+      "ci95": [
+        0.09551061303407936,
+        0.12715730144896345
+      ]
+    },
+    "recipient": {
+      "queries": 450,
+      "sources": 282,
+      "canonical": 0.24451404301723156,
+      "mixed": 0.2369461950773644,
+      "difference": -0.007567847939867173,
+      "ci95": [
+        -0.027661784538066662,
+        0.012522778532009615
+      ]
+    },
+    "place": {
+      "queries": 1246,
+      "sources": 572,
+      "canonical": 0.2212555283787633,
+      "mixed": 0.40911522153849106,
+      "difference": 0.18785969315972775,
+      "ci95": [
+        0.15943239179197402,
+        0.21720734011972928
+      ]
+    },
+    "recipient_contact": {
+      "queries": 213,
+      "sources": 162,
+      "canonical": 0.30547071903421275,
+      "mixed": 0.27010361699888413,
+      "difference": -0.03536710203532861,
+      "ci95": [
+        -0.06659581554975218,
+        -0.004700057215420346
+      ]
+    },
+    "recipient_transaction": {
+      "queries": 229,
+      "sources": 144,
+      "canonical": 0.19727518407422484,
+      "mixed": 0.21342387045562605,
+      "difference": 0.01614868638140121,
+      "ci95": [
+        -0.011010390436781753,
+        0.043642115405548174
+      ]
+    }
+  },
+  "train_events": 5873,
+  "holdout_events": 1456,
+  "source_overlap": 0,
+  "events_with_shared_25_words": 50,
+  "summary_sha256": "1624beebc5dc820ca3a345251f0aabf2811fb8dc30a5e113cb0b450b63cb6529",
+  "sensitivity": "Supplementary analysis designed before held-out predictions. Primary point estimates independently computed from original gold spans. Independently sampled source intervals, fixed seeds and wording inventory."
+}

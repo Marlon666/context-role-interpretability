@@ -1,0 +1,882 @@
+{
+  "status": "PASS",
+  "audit_source_sha256": "6e4917169f6077a1cde735771b490e87f5975ab05d1f19047f8de3737b72d15a",
+  "training_preparation_sha256": "b71c7780dbff13bcac6de3f9f003d0cb55d6a97459331e7be9e2dee02b2dfa1f",
+  "train_rows": 21965,
+  "holdout_rows": 5488,
+  "train_sources": 2565,
+  "holdout_sources": 629,
+  "source_url_intersection": 0,
+  "heldout_unique_wordings": 16,
+  "exact_role_field_token_sequence_overlap": 0,
+  "heldout_events_with_exact_casefolded_story_match_in_training": 0,
+  "heldout_focus_queries_in_those_events": 0,
+  "verified_paired_initialization_order_budget": true,
+  "verified_training_wording_exposure": true,
+  "verified_final_checkpoint_hashes": true,
+  "exposure_columns": [
+    "canonical",
+    "alias",
+    "short_phrase"
+  ],
+  "models": [
+    {
+      "seed": 17,
+      "arm": "canonical",
+      "steps": 4119,
+      "initial_state_sha256": "aebc6b863045e224ee9bc8c08128ac7dd13d5126dadd513ebc199aec697e2dc0",
+      "checkpoint_sha256": "a4b33ffc006e6abfeae4855b8a186d5887be31f45e33a9c584a05cea707e25bb",
+      "epoch_mean_losses": [
+        1.218185137673931,
+        0.6210148723995715,
+        0.4615645766638146
+      ],
+      "training_rows_by_role_and_form_by_epoch": [
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        },
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        },
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        }
+      ],
+      "total_active_input_tokens": 11331477,
+      "active_token_increase_fraction": 0.0,
+      "elapsed_seconds": 83.55
+    },
+    {
+      "seed": 17,
+      "arm": "mixed",
+      "steps": 4119,
+      "initial_state_sha256": "aebc6b863045e224ee9bc8c08128ac7dd13d5126dadd513ebc199aec697e2dc0",
+      "checkpoint_sha256": "0c1c8216bc7b25553c67174040ab55666a93456460c324b60dca5ce712f8fd2f",
+      "epoch_mean_losses": [
+        1.2502668836028328,
+        0.6349287439160594,
+        0.4784744784171506
+      ],
+      "training_rows_by_role_and_form_by_epoch": [
+        {
+          "employee": [
+            66,
+            79,
+            75
+          ],
+          "instrument": [
+            472,
+            423,
+            443
+          ],
+          "manufacturer": [
+            32,
+            16,
+            34
+          ],
+          "money": [
+            147,
+            111,
+            138
+          ],
+          "origin": [
+            274,
+            269,
+            273
+          ],
+          "passenger": [
+            125,
+            118,
+            144
+          ],
+          "place": [
+            1668,
+            1721,
+            1636
+          ],
+          "recipient": [
+            556,
+            556,
+            558
+          ]
+        },
+        {
+          "employee": [
+            75,
+            66,
+            79
+          ],
+          "instrument": [
+            443,
+            472,
+            423
+          ],
+          "manufacturer": [
+            34,
+            32,
+            16
+          ],
+          "money": [
+            138,
+            147,
+            111
+          ],
+          "origin": [
+            273,
+            274,
+            269
+          ],
+          "passenger": [
+            144,
+            125,
+            118
+          ],
+          "place": [
+            1636,
+            1668,
+            1721
+          ],
+          "recipient": [
+            558,
+            556,
+            556
+          ]
+        },
+        {
+          "employee": [
+            79,
+            75,
+            66
+          ],
+          "instrument": [
+            423,
+            443,
+            472
+          ],
+          "manufacturer": [
+            16,
+            34,
+            32
+          ],
+          "money": [
+            111,
+            138,
+            147
+          ],
+          "origin": [
+            269,
+            273,
+            274
+          ],
+          "passenger": [
+            118,
+            144,
+            125
+          ],
+          "place": [
+            1721,
+            1636,
+            1668
+          ],
+          "recipient": [
+            556,
+            558,
+            556
+          ]
+        }
+      ],
+      "total_active_input_tokens": 11348657,
+      "active_token_increase_fraction": 0.001516130686229165,
+      "elapsed_seconds": 82.68
+    },
+    {
+      "seed": 29,
+      "arm": "canonical",
+      "steps": 4119,
+      "initial_state_sha256": "221340f886d434b91fdcd743b1db04fa3f3d9aa7c199af15b9ef57dbc41da621",
+      "checkpoint_sha256": "e4a2c5c550ffc8042298e2b1b30ddd3806c0d2c0e7b1fc2f8ed8cd568fc168b0",
+      "epoch_mean_losses": [
+        1.199187724266838,
+        0.621299155564941,
+        0.4680307950838915
+      ],
+      "training_rows_by_role_and_form_by_epoch": [
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        },
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        },
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        }
+      ],
+      "total_active_input_tokens": 11331477,
+      "active_token_increase_fraction": 0.0,
+      "elapsed_seconds": 83.31
+    },
+    {
+      "seed": 29,
+      "arm": "mixed",
+      "steps": 4119,
+      "initial_state_sha256": "221340f886d434b91fdcd743b1db04fa3f3d9aa7c199af15b9ef57dbc41da621",
+      "checkpoint_sha256": "19476bc519bd128d784a3c6bfbc663d95aa18a294568a4f2d918ff698bf931b7",
+      "epoch_mean_losses": [
+        1.204831365944176,
+        0.6261224368941178,
+        0.47562083088399176
+      ],
+      "training_rows_by_role_and_form_by_epoch": [
+        {
+          "employee": [
+            68,
+            80,
+            72
+          ],
+          "instrument": [
+            453,
+            440,
+            445
+          ],
+          "manufacturer": [
+            22,
+            30,
+            30
+          ],
+          "money": [
+            124,
+            126,
+            146
+          ],
+          "origin": [
+            283,
+            279,
+            254
+          ],
+          "passenger": [
+            131,
+            132,
+            124
+          ],
+          "place": [
+            1608,
+            1709,
+            1708
+          ],
+          "recipient": [
+            578,
+            533,
+            559
+          ]
+        },
+        {
+          "employee": [
+            72,
+            68,
+            80
+          ],
+          "instrument": [
+            445,
+            453,
+            440
+          ],
+          "manufacturer": [
+            30,
+            22,
+            30
+          ],
+          "money": [
+            146,
+            124,
+            126
+          ],
+          "origin": [
+            254,
+            283,
+            279
+          ],
+          "passenger": [
+            124,
+            131,
+            132
+          ],
+          "place": [
+            1708,
+            1608,
+            1709
+          ],
+          "recipient": [
+            559,
+            578,
+            533
+          ]
+        },
+        {
+          "employee": [
+            80,
+            72,
+            68
+          ],
+          "instrument": [
+            440,
+            445,
+            453
+          ],
+          "manufacturer": [
+            30,
+            30,
+            22
+          ],
+          "money": [
+            126,
+            146,
+            124
+          ],
+          "origin": [
+            279,
+            254,
+            283
+          ],
+          "passenger": [
+            132,
+            124,
+            131
+          ],
+          "place": [
+            1709,
+            1708,
+            1608
+          ],
+          "recipient": [
+            533,
+            559,
+            578
+          ]
+        }
+      ],
+      "total_active_input_tokens": 11348657,
+      "active_token_increase_fraction": 0.001516130686229165,
+      "elapsed_seconds": 82.59
+    },
+    {
+      "seed": 43,
+      "arm": "canonical",
+      "steps": 4119,
+      "initial_state_sha256": "55533f747f956cc7b101991ac7cfdcf0a40a357515943768721aaff91ff46c5e",
+      "checkpoint_sha256": "4bf3364e6aa89a0fed065bfb0c6675fd2b8dbbb1c8f77abcc9c5a66f8d53586b",
+      "epoch_mean_losses": [
+        1.2710367715659945,
+        0.6810479059717038,
+        0.5080140419953943
+      ],
+      "training_rows_by_role_and_form_by_epoch": [
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        },
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        },
+        {
+          "employee": [
+            220,
+            0,
+            0
+          ],
+          "instrument": [
+            1338,
+            0,
+            0
+          ],
+          "manufacturer": [
+            82,
+            0,
+            0
+          ],
+          "money": [
+            396,
+            0,
+            0
+          ],
+          "origin": [
+            816,
+            0,
+            0
+          ],
+          "passenger": [
+            387,
+            0,
+            0
+          ],
+          "place": [
+            5025,
+            0,
+            0
+          ],
+          "recipient": [
+            1670,
+            0,
+            0
+          ]
+        }
+      ],
+      "total_active_input_tokens": 11331477,
+      "active_token_increase_fraction": 0.0,
+      "elapsed_seconds": 88.46
+    },
+    {
+      "seed": 43,
+      "arm": "mixed",
+      "steps": 4119,
+      "initial_state_sha256": "55533f747f956cc7b101991ac7cfdcf0a40a357515943768721aaff91ff46c5e",
+      "checkpoint_sha256": "0dfc13c964b0c1d29d84f68d55c95ede6b72816485b7e7968bde0f8ad926f9e1",
+      "epoch_mean_losses": [
+        1.2708609806115498,
+        0.6716994034940063,
+        0.5043020652470979
+      ],
+      "training_rows_by_role_and_form_by_epoch": [
+        {
+          "employee": [
+            71,
+            76,
+            73
+          ],
+          "instrument": [
+            460,
+            446,
+            432
+          ],
+          "manufacturer": [
+            30,
+            28,
+            24
+          ],
+          "money": [
+            124,
+            125,
+            147
+          ],
+          "origin": [
+            278,
+            247,
+            291
+          ],
+          "passenger": [
+            117,
+            148,
+            122
+          ],
+          "place": [
+            1672,
+            1718,
+            1635
+          ],
+          "recipient": [
+            573,
+            544,
+            553
+          ]
+        },
+        {
+          "employee": [
+            73,
+            71,
+            76
+          ],
+          "instrument": [
+            432,
+            460,
+            446
+          ],
+          "manufacturer": [
+            24,
+            30,
+            28
+          ],
+          "money": [
+            147,
+            124,
+            125
+          ],
+          "origin": [
+            291,
+            278,
+            247
+          ],
+          "passenger": [
+            122,
+            117,
+            148
+          ],
+          "place": [
+            1635,
+            1672,
+            1718
+          ],
+          "recipient": [
+            553,
+            573,
+            544
+          ]
+        },
+        {
+          "employee": [
+            76,
+            73,
+            71
+          ],
+          "instrument": [
+            446,
+            432,
+            460
+          ],
+          "manufacturer": [
+            28,
+            24,
+            30
+          ],
+          "money": [
+            125,
+            147,
+            124
+          ],
+          "origin": [
+            247,
+            291,
+            278
+          ],
+          "passenger": [
+            148,
+            122,
+            117
+          ],
+          "place": [
+            1718,
+            1635,
+            1672
+          ],
+          "recipient": [
+            544,
+            553,
+            573
+          ]
+        }
+      ],
+      "total_active_input_tokens": 11348657,
+      "active_token_increase_fraction": 0.001516130686229165,
+      "elapsed_seconds": 87.66
+    }
+  ]
+}
