@@ -1,0 +1,33 @@
+{
+  "frozen_protocol_commit": "a355691c4a60ade7e62c1ecd0d5806ce90f4e9b3",
+  "scientific_sources_and_evidence_sha256": {
+    "archive/workspace/research_multiwording/protocol.json": "2535ec9179d1315fd1cf4ffbcb4144513bbd70c7b565a72ab54dfde5ff42932b",
+    "archive/workspace/research_multiwording/wording.json": "9cf6c40b1c2cc82475d1db49f41fb26c0c94f610b2ccf5a68d25cf5f0a803e2e",
+    "archive/workspace/research_multiwording/train_multi.py": "7256a5dc3f72756917e0b537fc41919b9edae81272f8464bc2445be29086baaf",
+    "archive/workspace/research_multiwording/audit_multi.py": "7c36800f7b265f2a590ff7dbaf85e39f0993f321d88678a58240e537c6374f2c",
+    "archive/workspace/research_multiwording/audit_training.py": "6e4917169f6077a1cde735771b490e87f5975ab05d1f19047f8de3737b72d15a",
+    "archive/workspace/research_multiwording/evaluate_multi.py": "34069d530de6d53d830d940786c24a00eb38cc0dd3995f487b8590be1a8fcd85",
+    "archive/workspace/research_multiwording/cross_multi.py": "ccc5b7f88d17442be99c85a6976e83ec1ec9e05390c940c30514494c88e89ad0",
+    "archive/workspace/research_multiwording/cross_fidelity.py": "be32e98d20efbb0a3e7d2377cd6269f018e593623e2e7f0a5c8497ae02b0b5dc",
+    "archive/workspace/research_multiwording/training_preparation.json": "b71c7780dbff13bcac6de3f9f003d0cb55d6a97459331e7be9e2dee02b2dfa1f",
+    "archive/workspace/research_multiwording/training/audit.json": "74d6ce9841bc5ba5afb26071af14800cbb10e9702f3c098c81eee33533eae952",
+    "archive/workspace/research_multiwording/training/completion.json": "9b47c30fd34bc0095cd08d31aa70c2f424252d4df5db97cedb42b60bd4ca9750",
+    "archive/workspace/research_multiwording/evaluation/preparation.json": "06fd195453657ffb23541a71d9cf67b92f2396315eeaf0c6927161adeaf42988",
+    "archive/workspace/research_multiwording/evaluation/summary.json": "1624beebc5dc820ca3a345251f0aabf2811fb8dc30a5e113cb0b450b63cb6529",
+    "archive/workspace/research_multiwording/natural_reconciliation.json": "69a070aae509483876f667e146bec627e220ab6f4d009c6cb18ce1abb9c72013",
+    "archive/workspace/research_multiwording/cross_story/preparation.json": "b2fc8e278ed16f8cc4ac44798194a9aa49a905fa34b8a9904423c09fdc31cc61",
+    "archive/workspace/research_multiwording/cross_story/summary.json": "3f6a0ef5054868b06c728ca352d293e79d5035201c50a4648b45ee49387a4454",
+    "archive/workspace/research_multiwording/cross_story/verification.json": "6c4df419ff5160b162c2fc7c0262a892b965ee8f54123e89557d1d0b607be35d",
+    "archive/workspace/research_multiwording/cross_story/fidelity.json": "7c860c3ea431527857d4d7a1e1c15acc174c1ea1b1ecf9921fb267870c53a3d8",
+    "reports/cs230-multiwording-training-2026-11-07.pdf": "1ab345feb1e0a5b18b83080936c66a7f97b077fad6156937407793549ec33663"
+  },
+  "split_sha256": "f36768cedc6c279ff0c6101b81f0218b19a2964565d77ea69eabd26c68a82adb",
+  "weights": {
+    "canonical_s17": "a4b33ffc006e6abfeae4855b8a186d5887be31f45e33a9c584a05cea707e25bb",
+    "canonical_s29": "e4a2c5c550ffc8042298e2b1b30ddd3806c0d2c0e7b1fc2f8ed8cd568fc168b0",
+    "canonical_s43": "4bf3364e6aa89a0fed065bfb0c6675fd2b8dbbb1c8f77abcc9c5a66f8d53586b",
+    "mixed_s17": "0c1c8216bc7b25553c67174040ab55666a93456460c324b60dca5ce712f8fd2f",
+    "mixed_s29": "19476bc519bd128d784a3c6bfbc663d95aa18a294568a4f2d918ff698bf931b7",
+    "mixed_s43": "0dfc13c964b0c1d29d84f68d55c95ede6b72816485b7e7968bde0f8ad926f9e1"
+  }
+}

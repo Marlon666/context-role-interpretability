@@ -4,6 +4,10 @@
 
 This private collaboration repository contains our research code, measured benchmarks, unsuccessful experiments, and next-study plans. The project began with empathy-expression classification and now uses event argument extraction to give “who did what” a testable definition. Snapshot: **31 October 2026**.
 
+## November 7 matched training study
+
+Three matched pairs of trained models were evaluated on two held-out wording families and disjoint news sources. Eight-role F1 changed from 23.57 to 34.72. [Stage report, conditional block-2 experiment and evidence](docs/multiwording-training-2026-11-07.md)
+
 ## November 1 wording experiment
 
 On 1,605 development queries covering eight roles, changing a single role word reduced mean exact span F1 from 45.29 to 31.22 across three trained models. Restoring the canonical role state at block 2 recovered F1 to 45.44. Matched random changes averaged 31.01. The study used the previously inspected development split and a known canonical reference. [Experiment, audit and Chinese review report](docs/wording-study-2026-11-01.md)
@@ -59,4 +63,4 @@ This uses only the Python standard library. For mathematical checks and training
 
 **Not included in Git:** downloaded datasets, pretrained or trained weights, raw prediction texts/logits, caches, and machine-specific report binaries. They remain in the original local research workspace. See [artifact handling](docs/artifacts-and-data.md); this repository is a collaboration snapshot, not a complete backup of all experiment bytes.
 
-The next study compares canonical-only training with training on multiple expressions for each role, then evaluates held-out wording families. The November 1 diagnostic used the existing checkpoints.
+The November 1 diagnostic used existing checkpoints. The November 7 extension trained six fresh models on a source-grouped split.
