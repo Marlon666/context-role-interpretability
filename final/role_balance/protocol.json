@@ -1,0 +1,13 @@
+{
+  "version": "2026-12-01",
+  "design": "Secondary sensitivity analysis of the previously inspected, overlap-filtered RAMS TEST; no fitting, threshold selection or new human labels.",
+  "reference": "Micro exact-span F1 for each seed and prompt family, averaged over 3 paired seeds and the two unseen families. F1 = 200 * matched spans / (predicted spans + gold spans), zero if both counts are zero.",
+  "evaluation": ["all roles pooled", "seven roles pooled with place removed", "equal-weight mean of eight individual role F1 scores"],
+  "diagnostics": ["each role separately", "original standard wording", "each paired seed"],
+  "roles": ["place", "recipient", "origin", "money", "employee", "manufacturer", "instrument", "passenger"],
+  "arms": ["canonical", "mixed"],
+  "seeds": [17, 29, 43],
+  "frames": ["description", "question", "canonical"],
+  "resampling": "5000 paired bootstrap draws of the full set of article clusters with replacement. Apply the same article weights to all roles, arms, frames and seeds. Percentile 95% intervals condition on these seeds and wording. Single-role intervals are descriptive and unadjusted.",
+  "bootstrap_seed": 20261201
+}
