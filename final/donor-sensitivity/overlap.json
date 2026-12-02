@@ -1,0 +1,20 @@
+{
+  "identity_only_post_run_overlap_with_48": {
+    "prior_252": {
+      "shared_doc_keys": 16,
+      "shared_article_urls": 22,
+      "shared_target_queries": 16,
+      "directions_from_shared_urls": 64
+    },
+    "locked_214": {
+      "shared_doc_keys": 12,
+      "shared_article_urls": 19,
+      "shared_target_queries": 12,
+      "directions_from_shared_urls": 46
+    }
+  },
+  "input_sha256": "1eaf53e33767c3e5281abe98aa66a76ce51075f64b6fef1d2bc2028e544d286b",
+  "experiment_lock_sha256": "cea8129aa7aebc68a29d914e87632a05d3d0d7a1fcb76e1ca709f85860873e43",
+  "results_sha256": "deddb4fa0b14f762492f8bb7a161b36be503870b32354cad4ad09f490ca145e0",
+  "use": "Post-run disclosure only. No human answers used and no model results reselected."
+}

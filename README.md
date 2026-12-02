@@ -60,3 +60,7 @@ This uses only the Python standard library. For mathematical checks and training
 **Not included in Git:** downloaded datasets, pretrained or trained weights, raw prediction texts/logits, caches, and machine-specific report binaries. They remain in the original local research workspace. See [artifact handling](docs/artifacts-and-data.md); this repository is a collaboration snapshot, not a complete backup of all experiment bytes.
 
 The next study compares canonical-only training with training on multiple expressions for each role, then evaluates held-out wording families. The November 1 diagnostic used the existing checkpoints.
+
+## December 4 final project materials
+
+[Final experiments, verification and report working draft](final/README.md). The filtered RAMS test replication, role-frequency analysis, multiple-donor intervention and human-label continuation are reported with their denominators and limitations. CPU replay is included in the code package.

@@ -1,0 +1,134 @@
+{
+  "inputs": {
+    "research_final_validation/mechanism/protocol.json": "1ee736312d600bd581e193c68f4e3b4a0ba7d8176a856503f19198ce89f6df2d",
+    "research_final_validation/mechanism/run.py": "d38a9da4f3408118e41148635970c2efca910f30ea3b3591d0be6ccbacf790c4",
+    "research_milestone_extension/protocol.json": "caac4173c8e5cfda6789627aa4df83b2498e7e79e3fe5e02faa6e10a35adcf1c",
+    "research_milestone_extension/training/A_s17/completion.json": "3c94b28826962b6e29bae6744f37af8f899ec0ebf48be30eb591547fe1783385",
+    "research_milestone_extension/training/A_s29/completion.json": "432caf5f9b8d5e22c6023566f86cef332af497c6e9e61429ef9980faa7147fe8",
+    "research_milestone_extension/training/A_s43/completion.json": "d3cbcebbbd01166977c71d093df40b71bebb096dddd29b142e4f54acdbccb74f",
+    "research_milestone_extension/training/B_s17/completion.json": "831f9eb0d4b85a6d0754b6fa561bc927a698c4a83e3e9a72dd11c54ff83a3ab4",
+    "research_milestone_extension/training/B_s29/completion.json": "3043f546d7b7c45fcb90c74774a7ecc7cba5553132e51e4c24d782a73623831d",
+    "research_milestone_extension/training/B_s43/completion.json": "de3478913224e188fec92785d8f7c161803c29e0c441746e6ff3a30916089844",
+    "research_milestone_extension/training_lock.json": "80c8c97a82e5ee028c4bfe419c95591e2fc0c78292df4cb723bd2a5aa0bce9db",
+    "research_milestone_transfer/cases.jsonl": "f6cc93896fba6c1152c5580802198e4933d40e45c3bef2a450497452bda728f6",
+    "research_milestone_transfer/lock.json": "435ca92cf18a6dbcff1ea3404d0c0b7cf7a114732175a16b0c574adea92c43af",
+    "research_milestone_transfer/protocol.json": "170476e77f19b6426472ddfa1b7763c534755add1943da2d35d83be985ed2511",
+    "research_milestone_transfer/transfer.py": "eb45a32bc246ac2f9bb7e2df2b1c6dec94973c49660d7aef9e5820cf47860dbe",
+    "research_multiwording/audit_multi.py": "7c36800f7b265f2a590ff7dbaf85e39f0993f321d88678a58240e537c6374f2c",
+    "research_multiwording/cross_multi.py": "ccc5b7f88d17442be99c85a6976e83ec1ec9e05390c940c30514494c88e89ad0",
+    "research_multiwording/cross_story/preparation.json": "b2fc8e278ed16f8cc4ac44798194a9aa49a905fa34b8a9904423c09fdc31cc61",
+    "research_multiwording/split.json": "f36768cedc6c279ff0c6101b81f0218b19a2964565d77ea69eabd26c68a82adb",
+    "research_multiwording/train_multi.py": "7256a5dc3f72756917e0b537fc41919b9edae81272f8464bc2445be29086baaf",
+    "research_rams_roles/causal_runner.py": "da596223e3cd56901d8f8e9e25f04dfb31b350bfea1008219c03a90f3552d23a",
+    "research_rams_roles/cross_story_annotation_bank_train.jsonl": "623a63d4925ced17dd9130c1d4f8269fc5be9ad59a424ab66a2a14018406ede4",
+    "research_rams_roles/data/confirmation_test/encoded_test.npz": "89252407a3273c9426dc71477e686a980185fcb3c00747e246748ce8cedff7d5",
+    "research_rams_roles/data/confirmation_test/queries_test.jsonl": "18ce667546c0b8ed9976b1722f7104c836e7660c18dcc6bf8575a2c7a056ff9c",
+    "research_rams_roles/data/confirmation_test/rows_test.jsonl": "2650bb0c024692d5e1303f220e9f8a34a4aad78fa0cd934cfcb18dab5977635b",
+    "research_rams_roles/data/encoded_train.npz": "5aed5f730052b0e7c89831c8e5530bfdd91c83abeccfccfe5785056c8db378ca",
+    "research_rams_roles/data/queries_train.jsonl": "7732288c135769aa69855bf23d30f506227995c1f0ecc817da4caba2f3241b0c",
+    "research_rams_roles/data/rows_train.jsonl": "b86a7cb08949a50fa58ef51943e8422d3b77d811206db0f37a052b87a7d22f0d",
+    "research_rams_roles/results/cross_story_confirmation/eligible_recipients.jsonl": "5444ab074243fdd05b619b9ab52e3202ffcfbf7b709680dfd5ccc9dc8000071e",
+    "research_rams_roles/training_runner.py": "3418ad9ef24c017d130525465f9148b04f8b68865185b022a06ad798f7e7ad8a",
+    "research_role_wording/verify_wording.py": "24a8d6771682ecad49a69721e47ef4add2eb0bfdeaf901962394d54c45297f05",
+    "research_final_validation/mechanism/donor_sensitivity_20261201/run.py": "d284be240b879ba47cbeb0a4452255625d3cfe02ecd137088fd29db8047a02ea",
+    "research_final_validation/mechanism/donor_sensitivity_20261201/protocol.json": "7e1832003b51ea63d1be9146f9fd1272a7864fef747d6ff570bf8442e64adcfb",
+    "research_final_validation/mechanism/lock.json": "3acf809bab50dcf2a5d01996fefdfa83a7da0b8d821d470adfa4e41afab71a2f"
+  },
+  "checkpoints": {
+    "A_s17": "0ab99c3dc96d8182e07f15e7052fb5b53dbc9ab99774b2f298ba152c7752a48c",
+    "A_s29": "4f42794672b0f3bd4b5351924220e2ecda2c78fa008067b96ba5bb26bc8179dc",
+    "A_s43": "5bb55398ab00cc3cda8f9e83419ba41466b9aa2c41671a1afa728f827efdd937",
+    "B_s17": "3084aac8a56076b5d6b16781e25c4b4def699ce0efb8987450902862791bdf02",
+    "B_s29": "4fe97e12dd04e7c1ea7d7f9e2f7c7b34073c4cca6e9178d47f17aa754114dc5f",
+    "B_s43": "295d9c8d132ff0318493379bad71db3b0959ac4e92249e1c9544e424664f71c9"
+  },
+  "coverage": {
+    "original_directions": 252,
+    "included_directions": 214,
+    "included_sources": 87,
+    "additional_article_availability": {
+      "3": 192,
+      "1": 22,
+      "0": 16,
+      "2": 22
+    },
+    "target_roles": {
+      "recipient": 47,
+      "place": 81,
+      "employee": 13,
+      "passenger": 17,
+      "origin": 17,
+      "money": 13,
+      "instrument": 24,
+      "manufacturer": 2
+    },
+    "donor_sources": {
+      "original": 90,
+      "additional_1": 90,
+      "additional_2": 93
+    }
+  },
+  "case_files": {
+    "original": "0e5fb3b10763aa457a354b2b52f409ebebb705958584c774466424ccee5922df",
+    "additional_1": "826b426fa1286d3ee2c43a276a8576d2b7034abc032a05b01f6e54ddbe95d659",
+    "additional_2": "820f555068d46ab1de309d735d3deab48b251bcc807cb85d1d9d8dc07fe5fba4"
+  },
+  "description_tokens": {
+    "recipient": [
+      2283,
+      2006,
+      1996,
+      4909,
+      2203
+    ],
+    "place": [
+      1996,
+      2609,
+      1997,
+      1996,
+      2724
+    ],
+    "origin": [
+      1996,
+      2391,
+      2073,
+      2929,
+      2211
+    ],
+    "money": [
+      1996,
+      3361,
+      4219,
+      2012,
+      3277
+    ],
+    "employee": [
+      1996,
+      2711,
+      1999,
+      1996,
+      3105
+    ],
+    "manufacturer": [
+      1996,
+      9338,
+      1997,
+      1996,
+      8875
+    ],
+    "instrument": [
+      1996,
+      2965,
+      2109,
+      2005,
+      2023
+    ],
+    "passenger": [
+      1996,
+      2711,
+      2000,
+      2022,
+      9687
+    ]
+  }
+}
