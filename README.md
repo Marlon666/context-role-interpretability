@@ -63,4 +63,4 @@ The next study compares canonical-only training with training on multiple expres
 
 ## December 4 final project materials
 
-[Final experiments, verification and report working draft](final/README.md). The filtered RAMS test replication, role-frequency analysis, multiple-donor intervention and human-label continuation are reported with their denominators and limitations. CPU replay is included in the code package.
+[Final experiments, verification and English report for author review](final/README.md). The filtered RAMS test replication, role-frequency analysis, multiple-donor intervention and human-label continuation are reported with their denominators and limitations. CPU replay is included in the code package.
