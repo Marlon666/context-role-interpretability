@@ -63,4 +63,4 @@ The next study compares canonical-only training with training on multiple expres
 
 ## December 4 final project materials
 
-[Final experiments, verification and English report for author review](final/README.md). The report covers held-out wording, joint correctness across two prompt forms, model controls on DEV and three-donor transfers across all six encoder blocks. The code package includes CPU checks using aggregate counts.
+[Final experiments, verification and English report for author review](final/README.md). The report compares two encoders trained on RAMS, tests both on WikiEvents without adaptation, and measures how the effect of a familiar role word changes with intervention depth. The code package includes CPU checks on anonymous aggregate counts.
