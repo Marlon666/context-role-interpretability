@@ -63,4 +63,4 @@ The next study compares canonical-only training with training on multiple expres
 
 ## December 4 final project materials
 
-[Final experiments, verification and English report for author review](final/README.md). The report compares two encoders trained on RAMS, tests both on WikiEvents without adaptation, and measures how the effect of a familiar role word changes with intervention depth. The code package includes CPU checks on anonymous aggregate counts.
+[Final experiments, verification and English report for author review](final/README.md). The report compares two encoders trained on RAMS, tests both on WikiEvents without adaptation, and measures how the effect of a familiar role word changes with intervention depth. The revised report illustrates the extraction model and the transfer between articles, and compares recipient descriptions with direct questions for both encoders. The code package includes CPU checks on anonymous aggregate counts.

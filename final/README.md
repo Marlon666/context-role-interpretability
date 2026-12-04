@@ -10,7 +10,9 @@ The task is to identify the exact text span that fills an event role in a news a
 | WikiEvents transfer without adaptation | After mixed-wording training, joint correctness under both prompts increased by **14.47 percentage points** [6.63, 22.97] for DistilBERT and **+12.27** [7.52, 17.12] for BERT-Small. | 182 answer-bearing event–role queries from 33 documents. Place accounted for 120 queries. Excluding place, both intervals included zero. |
 | Role frequency | Without place, **+4.44** [2.22, 6.77]. With equal weight on each of eight roles, **+6.48** [4.38, 8.60] | Secondary analysis of the same frozen predictions |
 | Original wording, DistilBERT | **−0.82** [−2.05, 0.42] F1 points | The lower bound missed the prespecified −2.00-point retention threshold |
+| Recipient F1 by prompt format | Mixed training improved description F1 by **11.01** points for DistilBERT and **6.56** for BERT-Small. Direct questions lost **10.65** and **7.42** points, respectively. | Same 254 RAMS recipient questions in both formats, including questions with empty annotations. |
 | Recipient omissions | The question-minus-description change in omission rate was **45.74 percentage points** greater under mixed training [38.48, 52.85] | 172 questions with an annotated recipient |
+| Why the decoder omitted recipients | In the mixed models, moving from descriptions to direct questions shifted the mean best-span margin from +2.11 to −1.88 for DistilBERT and from +2.34 to −2.08 for BERT-Small. | On 172 answer-bearing recipient questions, zero separated the best span from an empty prediction. The exploratory margin check reproduced all 4,128 decisions across encoders, training regimes, prompts and seeds. |
 | All-role DEV model controls | Mean selected exact-span F1 was **46.03** with the trainable encoder and role input, **22.36** with role information removed, and **1.30** with the encoder frozen. | Three matched seeds. The same DEV split was used to select the checkpoint and decoding threshold. |
 | Six-role vocabulary test | Familiar-alias gain exceeded unseen-term gain by **7.51 F1 points** [4.22, 10.76] | 438 queries, 205 sources, two new instruction frames |
 | Layer-2 donor sensitivity | Across two additional donors, exact target hits were **20.56–21.96%** across A/B model groups. The average matched-word advantage for patching over direct answering was **+1.15 percentage points** [−0.27, 2.69] across all three donor choices | 214 common transfer directions, 87 evaluated sources. The matched-word comparison uses 128 focal directions and separately trained A/B models |
@@ -30,6 +32,7 @@ Intervals use paired resampling of source articles and condition on the fixed tr
   ```sh
   python research_final_validation/paired_answers/analyze.py
   python research_final_validation/paired_answers/verify.py
+  python research_final_validation/errors/decoder_margin/inspect_decoder.py
   python research_final_validation/dev_controls/recompute.py
   python research_final_validation/mechanism/layer_profile_20261204/recompute.py
   python research_final_validation/encoder_replication_20261204/verify.py
@@ -38,4 +41,4 @@ Intervals use paired resampling of source articles and condition on the fixed tr
   python research_final_validation/mechanism/cue_by_layer_20261204/verify.py
   ```
 
-- The [December 4 English report for author review](cs230-final-report-working-draft.pdf) and its [editable Overleaf source](cs230-final-report-overleaf.zip) include the team’s interpretation, contributions and AI disclosure in the course template. Before submission, the authors still need to confirm whether they used any additional AI tools and which parts of the work they personally verified.
+- The [December 4 English report for author review](cs230-final-report-working-draft.pdf) and its [editable Overleaf source](cs230-final-report-overleaf.zip) include the team’s interpretation, contributions and AI disclosure in the course template. Both authors confirmed the contribution statement. Muzi Li confirmed her tool use and personal verification. Yuanxin Ma’s tool use and verification details and final author review remain pending.
