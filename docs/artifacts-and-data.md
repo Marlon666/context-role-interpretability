@@ -30,7 +30,7 @@ Use each original manifest's exact paths and hashes to locate its dependencies. 
 - **Synthetic role questions:** generator code is archived. Generated examples, splits, and hashes belong to their particular protocols; do not regenerate a different split and call it the original evaluation.
 - **Models:** DistilBERT for current RAMS, Qwen-family generative models for historical stages. Download weights separately and retain their upstream licenses and immutable revisions/hashes. Names alone are insufficient provenance.
 
-No project-wide open-source license has been chosen. This repository is private for collaboration; existing third-party materials retain their own terms.
+No project-wide open-source license has been chosen. Existing third-party materials retain their own terms.
 
 ## Status and timing
 

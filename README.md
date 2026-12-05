@@ -2,7 +2,7 @@
 
 **Research question:** When a neural model answers a question about an event, what internal information determines which participant it selects?
 
-This private collaboration repository contains our research code, measured benchmarks, unsuccessful experiments, and next-study plans. The project began with empathy-expression classification and now uses event argument extraction to give “who did what” a testable definition. Snapshot: **31 October 2026**.
+This repository contains our research code, measured benchmarks, unsuccessful experiments, and next-study plans. The project began with empathy-expression classification and now uses event argument extraction to give “who did what” a testable definition. Snapshot: **31 October 2026**.
 
 ## November 1 wording experiment
 
@@ -63,4 +63,4 @@ The next study compares canonical-only training with training on multiple expres
 
 ## December 4 final project materials
 
-[Final experiments, verification and English report for author review](final/README.md). The report compares two encoders trained on RAMS, tests both on WikiEvents without adaptation, and measures how the effect of a familiar role word changes with intervention depth. The revised report illustrates the extraction model and the transfer between articles, and compares recipient descriptions with direct questions for both encoders. The code package includes CPU checks on anonymous aggregate counts.
+[Final report, experimental results and verification instructions](final/README.md). The report compares two encoders trained on RAMS, tests both on WikiEvents without adaptation, and measures how the effect of a familiar role word changes with intervention depth. The revised report illustrates the extraction model and the transfer between articles, and compares recipient descriptions with direct questions for both encoders. The code package includes CPU checks on anonymous aggregate counts.
