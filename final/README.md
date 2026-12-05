@@ -41,4 +41,4 @@ Intervals use paired resampling of source articles and condition on the fixed tr
   python research_final_validation/mechanism/cue_by_layer_20261204/verify.py
   ```
 
-- The [December 4 English report for author review](cs230-final-report-working-draft.pdf) and its [editable Overleaf source](cs230-final-report-overleaf.zip) include the team’s interpretation, contributions and AI disclosure in the course template. Both authors approved the earlier, shorter contribution statement. Muzi Li supplied and confirmed the expanded account in Section 7 and confirmed his own tool use and verification. Yuanxin Ma’s review of the expanded wording, her individual tool and verification disclosures, and final author review remain pending.
+- The [December 4 final report](cs230-final-report.pdf) and its [editable Overleaf source](cs230-final-report-overleaf.zip) include the authors’ contribution statement and AI disclosure. Muzi Li used OpenAI Codex. Yuanxin Ma used ChatGPT and Factory AI to assist her research.
